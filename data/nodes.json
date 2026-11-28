@@ -29066,6 +29066,19 @@
  },
  {
   "proto": "ss",
+  "server": "20.238.51.38",
+  "port": 443,
+  "cipher": "chacha20-ietf-poly1305",
+  "password": "i7Tu4lelgmoMDEVd",
+  "name": "filembad-35",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "bed12fcfb88826d9",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "ss",
   "server": "20.87.107.99",
   "port": 443,
   "name": "南非 - 约翰内斯堡 - 1",
@@ -36162,6 +36175,19 @@
   "fp": "3dbf10224d1c6cb8",
   "sources": [
    "go4sharing/arch"
+  ]
+ },
+ {
+  "proto": "ss",
+  "server": "51.102.206.254",
+  "port": 443,
+  "cipher": "2022-blake3-chacha20-poly1305",
+  "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
+  "name": "filembad-5",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "8e7ec641b1b3ca12",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -51336,6 +51362,23 @@
   "fp": "051de2a73adcc490",
   "sources": [
    "go4sharing/arch"
+  ]
+ },
+ {
+  "proto": "trojan",
+  "server": "199.232.78.160",
+  "port": 443,
+  "password": "MiTiVPN",
+  "sni": "ssl.fastly.com",
+  "network": "ws",
+  "path": "@mehrosaboran",
+  "host": "mitivpn---ss--s---mitivpn-44.global.ssl.fastly.net",
+  "skipCertVerify": false,
+  "name": "canfingV2rayNG-64",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "39a4b88bf47c2896",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -70404,7 +70447,8 @@
   "source": "tg:@oneclickvpnkeys",
   "fp": "ab5d72ae1f193f3c",
   "sources": [
-   "tg:@oneclickvpnkeys"
+   "tg:@oneclickvpnkeys",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -74319,6 +74363,28 @@
    "ermaozi",
    "tg:@oneclickvpnkeys",
    "anaer/Sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "188.225.35.83",
+  "port": 443,
+  "uuid": "f7331345-aac5-4e81-b8ac-8b8aa3ee2068",
+  "tls": true,
+  "sni": "pinemetrics.net",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "YZtDA-Mz6GSlPnrhnQkSpzj8TSaGDcMjukrGI_xFg1Y",
+  "sid": "d9c79602",
+  "utls": "ios",
+  "reality": true,
+  "name": "canfingV2rayNG-390",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "ccecf5d36beb9a03",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -78392,6 +78458,28 @@
  },
  {
   "proto": "vless",
+  "server": "31.76.240.210",
+  "port": 443,
+  "uuid": "848951d4-c5a5-484c-897d-d777929bcdc2",
+  "tls": true,
+  "sni": "gateway.icloud.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "aykMwW19tGa685HLa9yI8FDTH567ovT4KipCSUHEySk",
+  "sid": "54325343",
+  "utls": "firefox",
+  "reality": true,
+  "name": "filembad-249",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "81fc919af53d096b",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "31.76.3.51",
   "port": 443,
   "name": "🇩🇪DE_97|139KB/s|M003-260806 [da130dd09ae6]",
@@ -80045,6 +80133,28 @@
  },
  {
   "proto": "vless",
+  "server": "45.154.96.24",
+  "port": 443,
+  "uuid": "b92fa8ab-5a4b-4202-8e2d-af8e8b332193",
+  "tls": true,
+  "sni": "firmwaresign.partners.nvidia.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "o2KcQK-yk3JFACI2IuGoYLa23sClJ2_Az_mKzIj2PhY",
+  "sid": "40c55f20dfbf097c",
+  "utls": "firefox",
+  "reality": true,
+  "name": "filembad-320",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "f43c16dde2c01fbc",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "45.155.52.231",
   "port": 443,
   "name": "🇺🇸 美國節點丨yoyapai.com",
@@ -80695,6 +80805,28 @@
   "fp": "99deddeac95f2dc4",
   "sources": [
    "Auto_proxy"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "47.253.226.114",
+  "port": 443,
+  "uuid": "055a1ce8-2a16-4a0d-a2c2-22826c9b2413",
+  "tls": true,
+  "sni": "www.cloudflare.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc",
+  "sid": "",
+  "utls": "chrome",
+  "reality": true,
+  "name": "filembad-84",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "c0f1022df6591f15",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
