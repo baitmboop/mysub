@@ -1,4 +1,4 @@
-# nodepool  生成于 2026-11-29 04:51:57 (北京时间)
+# nodepool  生成于 2026-11-29 07:41:09 (北京时间)
 # 节点数 80  (自建 0 / 免费额度 0 / 免费池 80)
 # 节点选择 = select, 下设"自动选择"(url-test, 每 120s 全测一遍, 取延迟最低)
 # 想改成按顺序降级, 在节点选择里切到「③ 免费池」(fallback, 成员相同)
@@ -487,21 +487,14 @@ proxies:
     cipher: chacha20-ietf-poly1305
     password: eDfN7SODQceIOmIAbtJJtK
     udp: true
-  - name: N74 142.44.210.129
-    type: http
-    server: 142.44.210.129
-    port: 443
-    udp: false
-    tls: true
-    skip-cert-verify: true
-  - name: N75 15.204.246.132
+  - name: N74 15.204.246.132
     type: ss
     server: 15.204.246.132
     port: 7307
     cipher: aes-256-gcm
     password: FoOiGlkAA9yPEGP
     udp: true
-  - name: N76 216.107.139.82
+  - name: N75 216.107.139.82
     type: http
     server: 216.107.139.82
     port: 443
@@ -509,21 +502,14 @@ proxies:
     tls: true
     skip-cert-verify: true
     sni: 991cc80f13caf81d3426ddebb2da7f49-92ff472ddc24e5b7.apache-iv.com
-  - name: N77 135.148.42.13
+  - name: N76 135.148.42.13
     type: ss
     server: 135.148.42.13
     port: 8388
     cipher: aes-256-gcm
     password: "itzvpn@321"
     udp: true
-  - name: N78 51.222.136.236
-    type: ss
-    server: 51.222.136.236
-    port: 8882
-    cipher: aes-256-gcm
-    password: kDWvXYZoTBcGkC4
-    udp: true
-  - name: N79 67.220.95.49
+  - name: N77 67.220.95.49
     type: vmess
     server: 67.220.95.49
     port: 1270
@@ -534,6 +520,20 @@ proxies:
     tls: true
     servername: xmfhlpy.com
     skipCertVerify: true
+  - name: N78 172.111.38.72
+    type: ss
+    server: 172.111.38.72
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: N79 162.217.114.50
+    type: http
+    server: 162.217.114.50
+    port: 443
+    udp: false
+    tls: true
+    skip-cert-verify: true
   - name: N80 15.204.233.41
     type: ss
     server: 15.204.233.41
@@ -620,12 +620,12 @@ proxy-groups:
       - N71 15.204.247.244
       - N72 193.151.163.18
       - N73 198.98.53.130
-      - N74 142.44.210.129
-      - N75 15.204.246.132
-      - N76 216.107.139.82
-      - N77 135.148.42.13
-      - N78 51.222.136.236
-      - N79 67.220.95.49
+      - N74 15.204.246.132
+      - N75 216.107.139.82
+      - N76 135.148.42.13
+      - N77 67.220.95.49
+      - N78 172.111.38.72
+      - N79 162.217.114.50
       - N80 15.204.233.41
   - name: 自动选择
     type: url-test
@@ -651,10 +651,10 @@ proxy-groups:
       - N71 15.204.247.244
       - N72 193.151.163.18
       - N73 198.98.53.130
-      - N75 15.204.246.132
-      - N77 135.148.42.13
-      - N78 51.222.136.236
-      - N79 67.220.95.49
+      - N74 15.204.246.132
+      - N76 135.148.42.13
+      - N77 67.220.95.49
+      - N78 172.111.38.72
       - N80 15.204.233.41
   - name: ③ 免费池
     type: fallback
@@ -734,12 +734,12 @@ proxy-groups:
       - N71 15.204.247.244
       - N72 193.151.163.18
       - N73 198.98.53.130
-      - N74 142.44.210.129
-      - N75 15.204.246.132
-      - N76 216.107.139.82
-      - N77 135.148.42.13
-      - N78 51.222.136.236
-      - N79 67.220.95.49
+      - N74 15.204.246.132
+      - N75 216.107.139.82
+      - N76 135.148.42.13
+      - N77 67.220.95.49
+      - N78 172.111.38.72
+      - N79 162.217.114.50
       - N80 15.204.233.41
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
