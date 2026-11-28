@@ -1,4 +1,4 @@
-# nodepool  生成于 2026-11-29 01:43:49 (北京时间)
+# nodepool  生成于 2026-11-29 04:51:57 (北京时间)
 # 节点数 80  (自建 0 / 免费额度 0 / 免费池 80)
 # 节点选择 = select, 下设"自动选择"(url-test, 每 120s 全测一遍, 取延迟最低)
 # 想改成按顺序降级, 在节点选择里切到「③ 免费池」(fallback, 成员相同)
@@ -466,35 +466,42 @@ proxies:
     server: 147.161.246.34
     port: 12327
     udp: false
-  - name: N71 193.151.163.18
+  - name: N71 15.204.247.244
+    type: ss
+    server: 15.204.247.244
+    port: 443
+    cipher: aes-256-gcm
+    password: pKEW8JPByTVTLtM
+    udp: true
+  - name: N72 193.151.163.18
     type: ss
     server: 193.151.163.18
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: N72 198.98.53.130
+  - name: N73 198.98.53.130
     type: ss
     server: 198.98.53.130
     port: 443
     cipher: chacha20-ietf-poly1305
     password: eDfN7SODQceIOmIAbtJJtK
     udp: true
-  - name: N73 142.44.210.129
+  - name: N74 142.44.210.129
     type: http
     server: 142.44.210.129
     port: 443
     udp: false
     tls: true
     skip-cert-verify: true
-  - name: N74 15.204.246.132
+  - name: N75 15.204.246.132
     type: ss
     server: 15.204.246.132
     port: 7307
     cipher: aes-256-gcm
     password: FoOiGlkAA9yPEGP
     udp: true
-  - name: N75 216.107.139.82
+  - name: N76 216.107.139.82
     type: http
     server: 216.107.139.82
     port: 443
@@ -502,21 +509,21 @@ proxies:
     tls: true
     skip-cert-verify: true
     sni: 991cc80f13caf81d3426ddebb2da7f49-92ff472ddc24e5b7.apache-iv.com
-  - name: N76 135.148.42.13
+  - name: N77 135.148.42.13
     type: ss
     server: 135.148.42.13
     port: 8388
     cipher: aes-256-gcm
     password: "itzvpn@321"
     udp: true
-  - name: N77 51.222.136.236
+  - name: N78 51.222.136.236
     type: ss
     server: 51.222.136.236
     port: 8882
     cipher: aes-256-gcm
     password: kDWvXYZoTBcGkC4
     udp: true
-  - name: N78 67.220.95.49
+  - name: N79 67.220.95.49
     type: vmess
     server: 67.220.95.49
     port: 1270
@@ -527,13 +534,6 @@ proxies:
     tls: true
     servername: xmfhlpy.com
     skipCertVerify: true
-  - name: N79 209.148.53.153
-    type: http
-    server: 209.148.53.153
-    port: 8090
-    udp: false
-    tls: true
-    skip-cert-verify: true
   - name: N80 15.204.233.41
     type: ss
     server: 15.204.233.41
@@ -617,15 +617,15 @@ proxy-groups:
       - N68 fan.365747.xyz
       - N69 twmoon1-cdn-route.couldflare-cdn.com
       - N70 147.161.246.34
-      - N71 193.151.163.18
-      - N72 198.98.53.130
-      - N73 142.44.210.129
-      - N74 15.204.246.132
-      - N75 216.107.139.82
-      - N76 135.148.42.13
-      - N77 51.222.136.236
-      - N78 67.220.95.49
-      - N79 209.148.53.153
+      - N71 15.204.247.244
+      - N72 193.151.163.18
+      - N73 198.98.53.130
+      - N74 142.44.210.129
+      - N75 15.204.246.132
+      - N76 216.107.139.82
+      - N77 135.148.42.13
+      - N78 51.222.136.236
+      - N79 67.220.95.49
       - N80 15.204.233.41
   - name: 自动选择
     type: url-test
@@ -648,12 +648,13 @@ proxy-groups:
       - N54 13.141.51.2
       - N64 188.225.33.67
       - N66 free.fugui.lol
-      - N71 193.151.163.18
-      - N72 198.98.53.130
-      - N74 15.204.246.132
-      - N76 135.148.42.13
-      - N77 51.222.136.236
-      - N78 67.220.95.49
+      - N71 15.204.247.244
+      - N72 193.151.163.18
+      - N73 198.98.53.130
+      - N75 15.204.246.132
+      - N77 135.148.42.13
+      - N78 51.222.136.236
+      - N79 67.220.95.49
       - N80 15.204.233.41
   - name: ③ 免费池
     type: fallback
@@ -730,15 +731,15 @@ proxy-groups:
       - N68 fan.365747.xyz
       - N69 twmoon1-cdn-route.couldflare-cdn.com
       - N70 147.161.246.34
-      - N71 193.151.163.18
-      - N72 198.98.53.130
-      - N73 142.44.210.129
-      - N74 15.204.246.132
-      - N75 216.107.139.82
-      - N76 135.148.42.13
-      - N77 51.222.136.236
-      - N78 67.220.95.49
-      - N79 209.148.53.153
+      - N71 15.204.247.244
+      - N72 193.151.163.18
+      - N73 198.98.53.130
+      - N74 142.44.210.129
+      - N75 15.204.246.132
+      - N76 216.107.139.82
+      - N77 135.148.42.13
+      - N78 51.222.136.236
+      - N79 67.220.95.49
       - N80 15.204.233.41
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
