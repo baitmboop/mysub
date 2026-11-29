@@ -1,4 +1,4 @@
-# nodepool  生成于 2026-11-30 04:55:19 (北京时间)
+# nodepool  生成于 2026-11-30 07:43:02 (北京时间)
 # 节点数 83  (自建 0 / 免费额度 0 / 免费池 83)
 # 节点选择 = select, 下设"自动选择"(url-test, 每 120s 全测一遍, 取延迟最低)
 # 想改成按顺序降级, 在节点选择里切到「③ 免费池」(fallback, 成员相同)
@@ -495,49 +495,42 @@ proxies:
     udp: false
     tls: true
     skip-cert-verify: true
-  - name: N76 138.199.35.196
-    type: http
-    server: 138.199.35.196
-    port: 9002
-    udp: false
-    tls: true
-    skip-cert-verify: true
-  - name: N77 138.199.35.204
+  - name: N76 138.199.35.204
     type: http
     server: 138.199.35.204
     port: 9002
     udp: false
     tls: true
     skip-cert-verify: true
-  - name: N78 138.199.35.205
+  - name: N77 138.199.35.205
     type: http
     server: 138.199.35.205
     port: 9002
     udp: false
     tls: true
     skip-cert-verify: true
-  - name: N79 138.199.35.220
+  - name: N78 138.199.35.220
     type: http
     server: 138.199.35.220
     port: 9002
     udp: false
     tls: true
     skip-cert-verify: true
-  - name: N80 138.199.35.199
+  - name: N79 138.199.35.199
     type: http
     server: 138.199.35.199
     port: 9002
     udp: false
     tls: true
     skip-cert-verify: true
-  - name: N81 138.199.35.219
+  - name: N80 138.199.35.219
     type: http
     server: 138.199.35.219
     port: 9002
     udp: false
     tls: true
     skip-cert-verify: true
-  - name: N82 38.145.220.193
+  - name: N81 38.145.220.193
     type: vless
     server: 38.145.220.193
     port: 443
@@ -551,13 +544,20 @@ proxies:
       public-key: vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY
       short-id: 446efed1ff571486
     client-fingerprint: chrome
-  - name: N83 15.204.247.244
+  - name: N82 15.204.247.244
     type: ss
     server: 15.204.247.244
     port: 443
     cipher: aes-256-gcm
     password: pKEW8JPByTVTLtM
     udp: true
+  - name: N83 162.217.114.50
+    type: http
+    server: 162.217.114.50
+    port: 443
+    udp: false
+    tls: true
+    skip-cert-verify: true
 proxy-groups:
   - name: 节点选择
     type: select
@@ -639,14 +639,14 @@ proxy-groups:
       - N73 147.161.246.34
       - N74 138.199.35.203
       - N75 138.199.35.200
-      - N76 138.199.35.196
-      - N77 138.199.35.204
-      - N78 138.199.35.205
-      - N79 138.199.35.220
-      - N80 138.199.35.199
-      - N81 138.199.35.219
-      - N82 38.145.220.193
-      - N83 15.204.247.244
+      - N76 138.199.35.204
+      - N77 138.199.35.205
+      - N78 138.199.35.220
+      - N79 138.199.35.199
+      - N80 138.199.35.219
+      - N81 38.145.220.193
+      - N82 15.204.247.244
+      - N83 162.217.114.50
   - name: 自动选择
     type: url-test
     url: "https://www.gstatic.com/generate_204"
@@ -668,8 +668,8 @@ proxy-groups:
       - N56 13.141.51.2
       - N67 188.225.33.67
       - N69 free.fugui.lol
-      - N82 38.145.220.193
-      - N83 15.204.247.244
+      - N81 38.145.220.193
+      - N82 15.204.247.244
   - name: ③ 免费池
     type: fallback
     url: "https://www.gstatic.com/generate_204"
@@ -750,14 +750,14 @@ proxy-groups:
       - N73 147.161.246.34
       - N74 138.199.35.203
       - N75 138.199.35.200
-      - N76 138.199.35.196
-      - N77 138.199.35.204
-      - N78 138.199.35.205
-      - N79 138.199.35.220
-      - N80 138.199.35.199
-      - N81 138.199.35.219
-      - N82 38.145.220.193
-      - N83 15.204.247.244
+      - N76 138.199.35.204
+      - N77 138.199.35.205
+      - N78 138.199.35.220
+      - N79 138.199.35.199
+      - N80 138.199.35.219
+      - N81 38.145.220.193
+      - N82 15.204.247.244
+      - N83 162.217.114.50
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
