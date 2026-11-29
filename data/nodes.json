@@ -39268,7 +39268,8 @@
    "mahdibland",
    "xinshoucun",
    "clashnode",
-   "tg:@byxiaoxi→blog"
+   "tg:@byxiaoxi→blog",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -42272,6 +42273,19 @@
   "fp": "3439bb7cbf442a2a",
   "sources": [
    "go4sharing/arch"
+  ]
+ },
+ {
+  "proto": "ss",
+  "server": "octpus.qavmuk.ir",
+  "port": 2095,
+  "cipher": "chacha20-ietf-poly1305",
+  "password": "RdpmEdDEtVowNqPjcv1Vs2VW1M74NMLr",
+  "name": "filembad-17",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "b9c79ffb65701cca",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -68517,6 +68531,28 @@
  },
  {
   "proto": "vless",
+  "server": "146.75.59.186",
+  "port": 443,
+  "uuid": "97e0ea78-67ae-4984-8a14-a7d1a51e58de",
+  "tls": true,
+  "sni": "cdn.akamai.steamstatic.com",
+  "network": "ws",
+  "path": "",
+  "host": "copy_az_channel_NUFiLTER_6i.global.ssl.fastly.net.",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "",
+  "reality": false,
+  "name": "canfingV2rayNG-264",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "343f55a44cc301d2",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "147.224.54.25",
   "port": 2053,
   "uuid": "cdb7fa1d-6e7a-467c-da9c-da363c7bf779",
@@ -73021,6 +73057,28 @@
  },
  {
   "proto": "vless",
+  "server": "188.132.174.62",
+  "port": 443,
+  "uuid": "d63b4d0c-dbec-403a-8597-8b4ab557337d",
+  "tls": false,
+  "sni": "",
+  "network": "ws",
+  "path": "/",
+  "host": "188.132.174.62",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "",
+  "reality": false,
+  "name": "filembad-349",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "27be627018ed004a",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "188.164.248.110",
   "port": 443,
   "name": "NL荷兰(mibei77.com 米贝节点分享)",
@@ -73592,6 +73650,28 @@
   "fp": "25a4d45abbe7c47d",
   "sources": [
    "tg:@byxiaoxi→blog"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "193.84.71.77",
+  "port": 443,
+  "uuid": "81f705b5-9039-4adf-8671-783095bba0e8",
+  "tls": true,
+  "sni": "md4.sky-vault.top",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "_KTsOFhGnC0W28ZqO8_FApozMp7tJ9cVBTLKLAA_OR0",
+  "sid": "ae64c9b46bff174a",
+  "utls": "firefox",
+  "reality": true,
+  "name": "filembad-241",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "de999014864688bd",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -80715,6 +80795,28 @@
   "fp": "57f6c78b56bad79d",
   "sources": [
    "clashnode"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "80cb66x.nl13.h1clayd.click",
+  "port": 443,
+  "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+  "tls": true,
+  "sni": "80cb66x.nl13.h1clayd.click",
+  "network": "xhttp",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0",
+  "sid": "f72d4a2c7cbbacb1",
+  "utls": "chrome",
+  "reality": true,
+  "name": "canfingV2rayNG-338",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "542f127dfe32b736",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -89368,6 +89470,28 @@
  },
  {
   "proto": "vless",
+  "server": "teain.org",
+  "port": 1005,
+  "uuid": "19f6900b-e716-4efc-55bb-c43b3cb4acfc",
+  "tls": true,
+  "sni": "knox.cdn-apple.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "ECxm-BdHYhxYK9MtN33NkkrFSdFZXp-OB-yhN8AleRY",
+  "sid": "a62d513cd709744a",
+  "utls": "ios",
+  "reality": true,
+  "name": "canfingV2rayNG-105",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "958f674245b1b08c",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "try.cloudflare.182682.xyz",
   "port": 443,
   "uuid": "531d9e93-53be-4f05-a9c1-33490d4da2f3",
@@ -90481,6 +90605,28 @@
   "fp": "0248e542cd523a5f",
   "sources": [
    "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "www.speedtest.net",
+  "port": 443,
+  "uuid": "2d0f4a5d-fe76-448f-8810-5f8b0d2cd237",
+  "tls": true,
+  "sni": "kijuyjfjydhy14.mamadfkl.workers.dev",
+  "network": "ws",
+  "path": "/V2rayNGSelllBoT--V2rayNGSelllBoT--V2rayNGSelllBoT--V2rayNGSelllBoT--V2rayNGSelllBoT--",
+  "host": "kijuyjfjydhy14.mamadfkl.workers.dev",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "canfingV2rayNG-124",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "70390199b72aeef8",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
