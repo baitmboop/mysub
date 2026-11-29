@@ -1,5 +1,5 @@
-# nodepool  生成于 2026-11-29 13:58:53 (北京时间)
-# 节点数 80  (自建 0 / 免费额度 0 / 免费池 80)
+# nodepool  生成于 2026-11-29 16:53:24 (北京时间)
+# 节点数 81  (自建 0 / 免费额度 0 / 免费池 81)
 # 节点选择 = select, 下设"自动选择"(url-test, 每 120s 全测一遍, 取延迟最低)
 # 想改成按顺序降级, 在节点选择里切到「③ 免费池」(fallback, 成员相同)
 proxies:
@@ -370,44 +370,49 @@ proxies:
     server: 185.78.113.230
     port: 81
     udp: false
-  - name: N57 102.244.78.61
+  - name: N57 189.51.168.165
+    type: http
+    server: 189.51.168.165
+    port: 999
+    udp: false
+  - name: N58 102.244.78.61
     type: http
     server: 102.244.78.61
     port: 8086
     udp: false
-  - name: N58 111.192.19.3
+  - name: N59 111.192.19.3
     type: http
     server: 111.192.19.3
     port: 8888
     udp: false
-  - name: N59 114.246.201.27
+  - name: N60 114.246.201.27
     type: http
     server: 114.246.201.27
     port: 8888
     udp: false
-  - name: N60 202.47.189.15
+  - name: N61 202.47.189.15
     type: http
     server: 202.47.189.15
     port: 1111
     udp: false
-  - name: N61 154.26.192.123
+  - name: N62 154.26.192.123
     type: http
     server: 154.26.192.123
     port: 10988
     udp: false
     username: fQ67Dpe5dU
     password: gs4BXwT6SW
-  - name: N62 103.144.54.71
+  - name: N63 103.144.54.71
     type: http
     server: 103.144.54.71
     port: 8082
     udp: false
-  - name: N63 103.38.101.194
+  - name: N64 103.38.101.194
     type: http
     server: 103.38.101.194
     port: 1111
     udp: false
-  - name: N64 188.225.33.67
+  - name: N65 188.225.33.67
     type: vless
     server: 188.225.33.67
     port: 443
@@ -421,12 +426,12 @@ proxies:
       headers:
         Host: e2.cdnwh.icu
     network: ws
-  - name: N65 157.20.239.237
+  - name: N66 157.20.239.237
     type: http
     server: 157.20.239.237
     port: 9090
     udp: false
-  - name: N66 free.fugui.lol
+  - name: N67 free.fugui.lol
     type: vless
     server: free.fugui.lol
     port: 51283
@@ -440,19 +445,19 @@ proxies:
       public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
       short-id: fa514b83
     client-fingerprint: chrome
-  - name: N67 103.109.173.171
+  - name: N68 103.109.173.171
     type: http
     server: 103.109.173.171
     port: 80
     udp: false
-  - name: N68 fan.365747.xyz
+  - name: N69 fan.365747.xyz
     type: http
     server: fan.365747.xyz
     port: 443
     udp: false
     tls: true
     skip-cert-verify: true
-  - name: N69 twmoon1-cdn-route.couldflare-cdn.com
+  - name: N70 twmoon1-cdn-route.couldflare-cdn.com
     type: http
     server: twmoon1-cdn-route.couldflare-cdn.com
     port: 1443
@@ -461,12 +466,12 @@ proxies:
     password: mrwdfNTD8M79LCukCieldrqZWqs=
     tls: true
     skip-cert-verify: true
-  - name: N70 147.161.246.34
+  - name: N71 147.161.246.34
     type: http
     server: 147.161.246.34
     port: 12327
     udp: false
-  - name: N71 216.107.139.82
+  - name: N72 216.107.139.82
     type: http
     server: 216.107.139.82
     port: 443
@@ -474,35 +479,35 @@ proxies:
     tls: true
     skip-cert-verify: true
     sni: 991cc80f13caf81d3426ddebb2da7f49-92ff472ddc24e5b7.apache-iv.com
-  - name: N72 15.204.247.244
+  - name: N73 15.204.247.244
     type: ss
     server: 15.204.247.244
     port: 443
     cipher: aes-256-gcm
     password: pKEW8JPByTVTLtM
     udp: true
-  - name: N73 37.19.198.243
+  - name: N74 37.19.198.243
     type: ss
     server: 37.19.198.243
     port: 443
     cipher: aes-128-gcm
     password: shadowsocks
     udp: true
-  - name: N74 193.151.163.18
+  - name: N75 193.151.163.18
     type: ss
     server: 193.151.163.18
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: N75 198.98.53.130
+  - name: N76 198.98.53.130
     type: ss
     server: 198.98.53.130
     port: 443
     cipher: chacha20-ietf-poly1305
     password: eDfN7SODQceIOmIAbtJJtK
     udp: true
-  - name: N76 67.220.95.49
+  - name: N77 67.220.95.49
     type: vmess
     server: 67.220.95.49
     port: 1270
@@ -513,28 +518,28 @@ proxies:
     tls: true
     servername: xmfhlpy.com
     skipCertVerify: true
-  - name: N77 172.111.38.72
+  - name: N78 172.111.38.72
     type: ss
     server: 172.111.38.72
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: N78 45.86.51.18
+  - name: N79 45.86.51.18
     type: ss
     server: 45.86.51.18
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: N79 15.204.246.132
+  - name: N80 15.204.246.132
     type: ss
     server: 15.204.246.132
     port: 7307
     cipher: aes-256-gcm
     password: FoOiGlkAA9yPEGP
     udp: true
-  - name: N80 135.148.42.13
+  - name: N81 135.148.42.13
     type: ss
     server: 135.148.42.13
     port: 8388
@@ -603,30 +608,31 @@ proxy-groups:
       - N54 13.141.51.2
       - N55 34.65.99.32
       - N56 185.78.113.230
-      - N57 102.244.78.61
-      - N58 111.192.19.3
-      - N59 114.246.201.27
-      - N60 202.47.189.15
-      - N61 154.26.192.123
-      - N62 103.144.54.71
-      - N63 103.38.101.194
-      - N64 188.225.33.67
-      - N65 157.20.239.237
-      - N66 free.fugui.lol
-      - N67 103.109.173.171
-      - N68 fan.365747.xyz
-      - N69 twmoon1-cdn-route.couldflare-cdn.com
-      - N70 147.161.246.34
-      - N71 216.107.139.82
-      - N72 15.204.247.244
-      - N73 37.19.198.243
-      - N74 193.151.163.18
-      - N75 198.98.53.130
-      - N76 67.220.95.49
-      - N77 172.111.38.72
-      - N78 45.86.51.18
-      - N79 15.204.246.132
-      - N80 135.148.42.13
+      - N57 189.51.168.165
+      - N58 102.244.78.61
+      - N59 111.192.19.3
+      - N60 114.246.201.27
+      - N61 202.47.189.15
+      - N62 154.26.192.123
+      - N63 103.144.54.71
+      - N64 103.38.101.194
+      - N65 188.225.33.67
+      - N66 157.20.239.237
+      - N67 free.fugui.lol
+      - N68 103.109.173.171
+      - N69 fan.365747.xyz
+      - N70 twmoon1-cdn-route.couldflare-cdn.com
+      - N71 147.161.246.34
+      - N72 216.107.139.82
+      - N73 15.204.247.244
+      - N74 37.19.198.243
+      - N75 193.151.163.18
+      - N76 198.98.53.130
+      - N77 67.220.95.49
+      - N78 172.111.38.72
+      - N79 45.86.51.18
+      - N80 15.204.246.132
+      - N81 135.148.42.13
   - name: 自动选择
     type: url-test
     url: "https://www.gstatic.com/generate_204"
@@ -646,17 +652,17 @@ proxy-groups:
       - N50 172.67.190.164
       - N51 213.183.45.23
       - N54 13.141.51.2
-      - N64 188.225.33.67
-      - N66 free.fugui.lol
-      - N72 15.204.247.244
-      - N73 37.19.198.243
-      - N74 193.151.163.18
-      - N75 198.98.53.130
-      - N76 67.220.95.49
-      - N77 172.111.38.72
-      - N78 45.86.51.18
-      - N79 15.204.246.132
-      - N80 135.148.42.13
+      - N65 188.225.33.67
+      - N67 free.fugui.lol
+      - N73 15.204.247.244
+      - N74 37.19.198.243
+      - N75 193.151.163.18
+      - N76 198.98.53.130
+      - N77 67.220.95.49
+      - N78 172.111.38.72
+      - N79 45.86.51.18
+      - N80 15.204.246.132
+      - N81 135.148.42.13
   - name: ③ 免费池
     type: fallback
     url: "https://www.gstatic.com/generate_204"
@@ -718,30 +724,31 @@ proxy-groups:
       - N54 13.141.51.2
       - N55 34.65.99.32
       - N56 185.78.113.230
-      - N57 102.244.78.61
-      - N58 111.192.19.3
-      - N59 114.246.201.27
-      - N60 202.47.189.15
-      - N61 154.26.192.123
-      - N62 103.144.54.71
-      - N63 103.38.101.194
-      - N64 188.225.33.67
-      - N65 157.20.239.237
-      - N66 free.fugui.lol
-      - N67 103.109.173.171
-      - N68 fan.365747.xyz
-      - N69 twmoon1-cdn-route.couldflare-cdn.com
-      - N70 147.161.246.34
-      - N71 216.107.139.82
-      - N72 15.204.247.244
-      - N73 37.19.198.243
-      - N74 193.151.163.18
-      - N75 198.98.53.130
-      - N76 67.220.95.49
-      - N77 172.111.38.72
-      - N78 45.86.51.18
-      - N79 15.204.246.132
-      - N80 135.148.42.13
+      - N57 189.51.168.165
+      - N58 102.244.78.61
+      - N59 111.192.19.3
+      - N60 114.246.201.27
+      - N61 202.47.189.15
+      - N62 154.26.192.123
+      - N63 103.144.54.71
+      - N64 103.38.101.194
+      - N65 188.225.33.67
+      - N66 157.20.239.237
+      - N67 free.fugui.lol
+      - N68 103.109.173.171
+      - N69 fan.365747.xyz
+      - N70 twmoon1-cdn-route.couldflare-cdn.com
+      - N71 147.161.246.34
+      - N72 216.107.139.82
+      - N73 15.204.247.244
+      - N74 37.19.198.243
+      - N75 193.151.163.18
+      - N76 198.98.53.130
+      - N77 67.220.95.49
+      - N78 172.111.38.72
+      - N79 45.86.51.18
+      - N80 15.204.246.132
+      - N81 135.148.42.13
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
