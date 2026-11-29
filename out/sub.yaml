@@ -1,4 +1,4 @@
-# nodepool  生成于 2026-11-29 10:55:26 (北京时间)
+# nodepool  生成于 2026-11-29 13:58:53 (北京时间)
 # 节点数 80  (自建 0 / 免费额度 0 / 免费池 80)
 # 节点选择 = select, 下设"自动选择"(url-test, 每 120s 全测一遍, 取延迟最低)
 # 想改成按顺序降级, 在节点选择里切到「③ 免费池」(fallback, 成员相同)
@@ -466,35 +466,7 @@ proxies:
     server: 147.161.246.34
     port: 12327
     udp: false
-  - name: N71 15.204.247.244
-    type: ss
-    server: 15.204.247.244
-    port: 443
-    cipher: aes-256-gcm
-    password: pKEW8JPByTVTLtM
-    udp: true
-  - name: N72 193.151.163.18
-    type: ss
-    server: 193.151.163.18
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-  - name: N73 198.98.53.130
-    type: ss
-    server: 198.98.53.130
-    port: 443
-    cipher: chacha20-ietf-poly1305
-    password: eDfN7SODQceIOmIAbtJJtK
-    udp: true
-  - name: N74 15.204.246.132
-    type: ss
-    server: 15.204.246.132
-    port: 7307
-    cipher: aes-256-gcm
-    password: FoOiGlkAA9yPEGP
-    udp: true
-  - name: N75 216.107.139.82
+  - name: N71 216.107.139.82
     type: http
     server: 216.107.139.82
     port: 443
@@ -502,14 +474,35 @@ proxies:
     tls: true
     skip-cert-verify: true
     sni: 991cc80f13caf81d3426ddebb2da7f49-92ff472ddc24e5b7.apache-iv.com
-  - name: N76 135.148.42.13
+  - name: N72 15.204.247.244
     type: ss
-    server: 135.148.42.13
-    port: 8388
+    server: 15.204.247.244
+    port: 443
     cipher: aes-256-gcm
-    password: "itzvpn@321"
+    password: pKEW8JPByTVTLtM
     udp: true
-  - name: N77 67.220.95.49
+  - name: N73 37.19.198.243
+    type: ss
+    server: 37.19.198.243
+    port: 443
+    cipher: aes-128-gcm
+    password: shadowsocks
+    udp: true
+  - name: N74 193.151.163.18
+    type: ss
+    server: 193.151.163.18
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: N75 198.98.53.130
+    type: ss
+    server: 198.98.53.130
+    port: 443
+    cipher: chacha20-ietf-poly1305
+    password: eDfN7SODQceIOmIAbtJJtK
+    udp: true
+  - name: N76 67.220.95.49
     type: vmess
     server: 67.220.95.49
     port: 1270
@@ -520,26 +513,33 @@ proxies:
     tls: true
     servername: xmfhlpy.com
     skipCertVerify: true
-  - name: N78 172.111.38.72
+  - name: N77 172.111.38.72
     type: ss
     server: 172.111.38.72
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: N79 162.217.114.50
-    type: http
-    server: 162.217.114.50
-    port: 443
-    udp: false
-    tls: true
-    skip-cert-verify: true
-  - name: N80 15.204.233.41
+  - name: N78 45.86.51.18
     type: ss
-    server: 15.204.233.41
-    port: 8882
+    server: 45.86.51.18
+    port: 19999
     cipher: aes-256-gcm
-    password: kDWvXYZoTBcGkC4
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: N79 15.204.246.132
+    type: ss
+    server: 15.204.246.132
+    port: 7307
+    cipher: aes-256-gcm
+    password: FoOiGlkAA9yPEGP
+    udp: true
+  - name: N80 135.148.42.13
+    type: ss
+    server: 135.148.42.13
+    port: 8388
+    cipher: aes-256-gcm
+    password: "itzvpn@321"
     udp: true
 proxy-groups:
   - name: 节点选择
@@ -617,16 +617,16 @@ proxy-groups:
       - N68 fan.365747.xyz
       - N69 twmoon1-cdn-route.couldflare-cdn.com
       - N70 147.161.246.34
-      - N71 15.204.247.244
-      - N72 193.151.163.18
-      - N73 198.98.53.130
-      - N74 15.204.246.132
-      - N75 216.107.139.82
-      - N76 135.148.42.13
-      - N77 67.220.95.49
-      - N78 172.111.38.72
-      - N79 162.217.114.50
-      - N80 15.204.233.41
+      - N71 216.107.139.82
+      - N72 15.204.247.244
+      - N73 37.19.198.243
+      - N74 193.151.163.18
+      - N75 198.98.53.130
+      - N76 67.220.95.49
+      - N77 172.111.38.72
+      - N78 45.86.51.18
+      - N79 15.204.246.132
+      - N80 135.148.42.13
   - name: 自动选择
     type: url-test
     url: "https://www.gstatic.com/generate_204"
@@ -648,14 +648,15 @@ proxy-groups:
       - N54 13.141.51.2
       - N64 188.225.33.67
       - N66 free.fugui.lol
-      - N71 15.204.247.244
-      - N72 193.151.163.18
-      - N73 198.98.53.130
-      - N74 15.204.246.132
-      - N76 135.148.42.13
-      - N77 67.220.95.49
-      - N78 172.111.38.72
-      - N80 15.204.233.41
+      - N72 15.204.247.244
+      - N73 37.19.198.243
+      - N74 193.151.163.18
+      - N75 198.98.53.130
+      - N76 67.220.95.49
+      - N77 172.111.38.72
+      - N78 45.86.51.18
+      - N79 15.204.246.132
+      - N80 135.148.42.13
   - name: ③ 免费池
     type: fallback
     url: "https://www.gstatic.com/generate_204"
@@ -731,16 +732,16 @@ proxy-groups:
       - N68 fan.365747.xyz
       - N69 twmoon1-cdn-route.couldflare-cdn.com
       - N70 147.161.246.34
-      - N71 15.204.247.244
-      - N72 193.151.163.18
-      - N73 198.98.53.130
-      - N74 15.204.246.132
-      - N75 216.107.139.82
-      - N76 135.148.42.13
-      - N77 67.220.95.49
-      - N78 172.111.38.72
-      - N79 162.217.114.50
-      - N80 15.204.233.41
+      - N71 216.107.139.82
+      - N72 15.204.247.244
+      - N73 37.19.198.243
+      - N74 193.151.163.18
+      - N75 198.98.53.130
+      - N76 67.220.95.49
+      - N77 172.111.38.72
+      - N78 45.86.51.18
+      - N79 15.204.246.132
+      - N80 135.148.42.13
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
