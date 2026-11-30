@@ -1,4 +1,4 @@
-# nodepool  生成于 2026-11-30 14:10:13 (北京时间)
+# nodepool  生成于 2026-11-30 17:31:35 (北京时间)
 # 节点数 83  (自建 0 / 免费额度 0 / 免费池 83)
 # 节点选择 = select, 下设"自动选择"(url-test, 每 120s 全测一遍, 取延迟最低)
 # 想改成按顺序降级, 在节点选择里切到「③ 免费池」(fallback, 成员相同)
@@ -551,10 +551,10 @@ proxies:
     cipher: aes-256-gcm
     password: pKEW8JPByTVTLtM
     udp: true
-  - name: N83 162.217.114.50
+  - name: N83 138.199.35.201
     type: http
-    server: 162.217.114.50
-    port: 443
+    server: 138.199.35.201
+    port: 9002
     udp: false
     tls: true
     skip-cert-verify: true
@@ -646,7 +646,7 @@ proxy-groups:
       - N80 138.199.35.219
       - N81 38.145.220.193
       - N82 15.204.247.244
-      - N83 162.217.114.50
+      - N83 138.199.35.201
   - name: 自动选择
     type: url-test
     url: "https://www.gstatic.com/generate_204"
@@ -757,7 +757,7 @@ proxy-groups:
       - N80 138.199.35.219
       - N81 38.145.220.193
       - N82 15.204.247.244
-      - N83 162.217.114.50
+      - N83 138.199.35.201
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
