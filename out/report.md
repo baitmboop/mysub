@@ -1,12 +1,12 @@
 # 节点池日报
 
-- 生成时间: 2026-11-30 18:06:43 (UTC)
-- 国内实测: **3763** 条有效 / 共 7567 条, 最新 2026-11-26 22:18 UTC (3.8 天前)
-- 采集去重: **7828** 个
-- 云端延迟存活: **1055** 个 (本轮送多站点复检的)
-- 免筛放行: **673** 个 (http/socks5 + 国内实测已知, 不送云端复检)
-- 复检通过: **97** 个 (送检 1055)
-- 进候选: **712** 个 (97 复检 + 673 免筛)
+- 生成时间: 2026-11-30 20:52:30 (UTC)
+- 国内实测: **3763** 条有效 / 共 7567 条, 最新 2026-11-26 22:18 UTC (3.9 天前)
+- 采集去重: **7642** 个
+- 云端延迟存活: **1070** 个 (本轮送多站点复检的)
+- 免筛放行: **638** 个 (http/socks5 + 国内实测已知, 不送云端复检)
+- 复检通过: **115** 个 (送检 1070)
+- 进候选: **677** 个 (115 复检 + 638 免筛)
 - 历史池: **300** 个 (含 7 天内可用过的)
 - 最终订阅: **51** 个节点
 - 订阅内可用率: **80.4%** (能传数据 41 / 未测后备 10 / 共 51)
@@ -54,15 +54,15 @@
 | 39 | http | 103.109.173.171:80 | -ms | ✓ 能传数据 | 105 KB/s | extra:raw.githubusercontent.com/http.txt |
 | 40 | http | fan.365747.xyz:443 | -ms | ✓ 能传数据 | 99 KB/s | go4sharing/arch |
 | 41 | http | twmoon1-cdn-route.couldflare-cdn.com:1443 | -ms | ✓ 能传数据 | 93 KB/s | go4sharing/arch |
-| 42 | http | 141.94.22.37:3128 | -ms | 未测 | 1203 KB/s | extra:raw.githubusercontent.com/http.txt |
-| 43 | http | 111.192.60.106:8888 | -ms | 未测 | 803 KB/s | extra:raw.githubusercontent.com/http.txt |
-| 44 | http | 138.199.35.219:9002 | 26ms | 未测 | - | clashnode |
-| 45 | http | 138.199.35.214:9002 | 26ms | 未测 | - | go4sharing/arch |
-| 46 | http | tzoa.fun:443 | 28ms | 未测 | - | clashnode |
-| 47 | http | jewelscollecti.icu:443 | 27ms | 未测 | - | clashnode |
-| 48 | http | purecambogiasl.live:443 | 27ms | 未测 | - | clashnode |
-| 49 | http | 137.31.55.11:9443 | 30ms | 未测 | - | extra:raw.githubusercontent.com/http.txt |
-| 50 | http | 137.31.55.11:80 | 31ms | 未测 | - | extra:raw.githubusercontent.com/http.txt |
-| 51 | socks5 | 23.230.200.250:62000 | 32ms | 未测 | - | clashnode |
+| 42 | http | 138.199.35.219:9002 | 26ms | 未测 | - | clashnode |
+| 43 | http | tzoa.fun:443 | 28ms | 未测 | - | clashnode |
+| 44 | http | jewelscollecti.icu:443 | 27ms | 未测 | - | clashnode |
+| 45 | http | 137.31.55.11:9443 | 30ms | 未测 | - | extra:raw.githubusercontent.com/http.txt |
+| 46 | http | 137.31.55.11:80 | 31ms | 未测 | - | extra:raw.githubusercontent.com/http.txt |
+| 47 | socks5 | 23.230.200.250:62000 | 32ms | 未测 | - | clashnode |
+| 48 | ss | 49.51.39.148:443 | 33ms | 未测 | - | clashnode |
+| 49 | ss | 216.105.168.18:443 | 34ms | 未测 | - | clashnode |
+| 50 | ss | 167.88.63.39:19999 | 36ms | 未测 | - | clashnode |
+| 51 | ss | 185.215.132.18:19999 | 36ms | 未测 | - | clashnode |
 
 > 排序依据是中国网络实测下载速度; 手机端的 url-test 会在当场再择优一次。

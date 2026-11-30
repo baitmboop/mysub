@@ -1,4 +1,4 @@
-# nodepool  生成于 2026-12-01 02:06:43 (北京时间)
+# nodepool  生成于 2026-12-01 04:52:30 (北京时间)
 # 节点数 51  (自建 0 / 免费额度 0 / 免费池 51)
 # 节点选择 = select, 下设"自动选择"(url-test, 每 120s 全测一遍, 取延迟最低)
 # 想改成按顺序降级, 在节点选择里切到「③ 免费池」(fallback, 成员相同)
@@ -285,31 +285,14 @@ proxies:
     password: mrwdfNTD8M79LCukCieldrqZWqs=
     tls: true
     skip-cert-verify: true
-  - name: N42 141.94.22.37
-    type: http
-    server: 141.94.22.37
-    port: 3128
-    udp: false
-  - name: N43 111.192.60.106
-    type: http
-    server: 111.192.60.106
-    port: 8888
-    udp: false
-  - name: N44 138.199.35.219
+  - name: N42 138.199.35.219
     type: http
     server: 138.199.35.219
     port: 9002
     udp: false
     tls: true
     skip-cert-verify: true
-  - name: N45 138.199.35.214
-    type: http
-    server: 138.199.35.214
-    port: 9002
-    udp: false
-    tls: true
-    skip-cert-verify: true
-  - name: N46 tzoa.fun
+  - name: N43 tzoa.fun
     type: http
     server: tzoa.fun
     port: 443
@@ -317,7 +300,7 @@ proxies:
     tls: true
     skip-cert-verify: true
     sni: tzoa.fun
-  - name: N47 jewelscollecti.icu
+  - name: N44 jewelscollecti.icu
     type: http
     server: jewelscollecti.icu
     port: 443
@@ -325,31 +308,51 @@ proxies:
     tls: true
     skip-cert-verify: true
     sni: jewelscollecti.icu
-  - name: N48 purecambogiasl.live
-    type: http
-    server: purecambogiasl.live
-    port: 443
-    udp: false
-    tls: true
-    skip-cert-verify: true
-    sni: purecambogiasl.live
-  - name: N49 137.31.55.11
+  - name: N45 137.31.55.11
     type: http
     server: 137.31.55.11
     port: 9443
     udp: false
-  - name: N50 137.31.55.11
+  - name: N46 137.31.55.11
     type: http
     server: 137.31.55.11
     port: 80
     udp: false
-  - name: N51 23.230.200.250
+  - name: N47 23.230.200.250
     type: socks5
     server: 23.230.200.250
     port: 62000
     udp: false
     username: kingstar123
     password: kingstar123++
+  - name: N48 49.51.39.148
+    type: ss
+    server: 49.51.39.148
+    port: 443
+    cipher: chacha20-ietf-poly1305
+    password: LCvps-199-168-136-193-bak8443
+    udp: true
+  - name: N49 216.105.168.18
+    type: ss
+    server: 216.105.168.18
+    port: 443
+    cipher: chacha20-ietf-poly1305
+    password: bQZl7HDxSabr1FurTYQHFU
+    udp: true
+  - name: N50 167.88.63.39
+    type: ss
+    server: 167.88.63.39
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: N51 185.215.132.18
+    type: ss
+    server: 185.215.132.18
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
 proxy-groups:
   - name: 节点选择
     type: select
@@ -397,16 +400,16 @@ proxy-groups:
       - N39 103.109.173.171
       - N40 fan.365747.xyz
       - N41 twmoon1-cdn-route.couldflare-cdn.com
-      - N42 141.94.22.37
-      - N43 111.192.60.106
-      - N44 138.199.35.219
-      - N45 138.199.35.214
-      - N46 tzoa.fun
-      - N47 jewelscollecti.icu
-      - N48 purecambogiasl.live
-      - N49 137.31.55.11
-      - N50 137.31.55.11
-      - N51 23.230.200.250
+      - N42 138.199.35.219
+      - N43 tzoa.fun
+      - N44 jewelscollecti.icu
+      - N45 137.31.55.11
+      - N46 137.31.55.11
+      - N47 23.230.200.250
+      - N48 49.51.39.148
+      - N49 216.105.168.18
+      - N50 167.88.63.39
+      - N51 185.215.132.18
   - name: 自动选择
     type: url-test
     url: "https://www.gstatic.com/generate_204"
@@ -424,7 +427,11 @@ proxy-groups:
       - N28 13.141.51.2
       - N36 188.225.33.67
       - N38 free.fugui.lol
-      - N51 23.230.200.250
+      - N47 23.230.200.250
+      - N48 49.51.39.148
+      - N49 216.105.168.18
+      - N50 167.88.63.39
+      - N51 185.215.132.18
   - name: ③ 免费池
     type: fallback
     url: "https://www.gstatic.com/generate_204"
@@ -471,16 +478,16 @@ proxy-groups:
       - N39 103.109.173.171
       - N40 fan.365747.xyz
       - N41 twmoon1-cdn-route.couldflare-cdn.com
-      - N42 141.94.22.37
-      - N43 111.192.60.106
-      - N44 138.199.35.219
-      - N45 138.199.35.214
-      - N46 tzoa.fun
-      - N47 jewelscollecti.icu
-      - N48 purecambogiasl.live
-      - N49 137.31.55.11
-      - N50 137.31.55.11
-      - N51 23.230.200.250
+      - N42 138.199.35.219
+      - N43 tzoa.fun
+      - N44 jewelscollecti.icu
+      - N45 137.31.55.11
+      - N46 137.31.55.11
+      - N47 23.230.200.250
+      - N48 49.51.39.148
+      - N49 216.105.168.18
+      - N50 167.88.63.39
+      - N51 185.215.132.18
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
