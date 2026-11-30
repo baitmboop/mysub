@@ -32,7 +32,7 @@
   "server": "123.121.120.25",
   "port": 8888,
   "tls": false,
-  "name": "n7668",
+  "name": "n7683",
   "source": "extra:raw.githubusercontent.com/http.txt",
   "fp": "123.121.120.25:8888:http",
   "sources": [
@@ -75,36 +75,6 @@
   "cn_speed": 2.0797
  },
  {
-  "proto": "vless",
-  "server": "2a14:7586:6109:1::a125",
-  "port": 25680,
-  "uuid": "1582f5d8-f535-4b99-af49-9d2a1d025069",
-  "tls": true,
-  "sni": "apple.com",
-  "network": "tcp",
-  "path": "",
-  "host": "",
-  "flow": "xtls-rprx-vision",
-  "pbk": "hARhHGV09mnEUWA1a7pG6_K4lztUhKCK3iGeboGGP2g",
-  "sid": "7ce8c8e1",
-  "utls": "chrome",
-  "reality": true,
-  "name": "n7671",
-  "source": "tg:@wxdy666→sub",
-  "fp": "1294863934c5b5a0",
-  "sources": [
-   "tg:@wxdy666→sub"
-  ],
-  "latency": null,
-  "jitter": null,
-  "score": 0.0,
-  "speed": 0.0,
-  "cn_ok": 1,
-  "cn_by": "verify",
-  "cn_latency": 915,
-  "cn_speed": 1.5419
- },
- {
   "proto": "http",
   "server": "4.144.146.21",
   "port": 80,
@@ -128,7 +98,7 @@
   "server": "124.64.9.117",
   "port": 8888,
   "tls": false,
-  "name": "n7615",
+  "name": "n7689",
   "source": "extra:raw.githubusercontent.com/http.txt",
   "fp": "124.64.9.117:8888:http",
   "sources": [
@@ -145,69 +115,10 @@
  },
  {
   "proto": "http",
-  "server": "114.244.212.147",
-  "port": 8888,
-  "tls": false,
-  "name": "n0151",
-  "source": "extra:raw.githubusercontent.com/http.txt",
-  "fp": "9759d61719e992b4",
-  "sources": [
-   "extra:raw.githubusercontent.com/http.txt"
-  ],
-  "latency": null,
-  "jitter": null,
-  "score": 0.0,
-  "speed": 0.0,
-  "cn_ok": 1,
-  "cn_by": "verify",
-  "cn_speed": 1.1862
- },
- {
-  "proto": "http",
-  "server": "123.121.121.123",
-  "port": 8888,
-  "tls": false,
-  "name": "n7676",
-  "source": "extra:raw.githubusercontent.com/http.txt",
-  "fp": "443f736151928893",
-  "sources": [
-   "extra:raw.githubusercontent.com/http.txt"
-  ],
-  "latency": null,
-  "jitter": null,
-  "score": 0.0,
-  "speed": 0.0,
-  "cn_ok": 1,
-  "cn_by": "verify",
-  "cn_speed": 1.1797
- },
- {
-  "cn_at": 1795428577,
-  "cn_latency": null,
-  "cn_speed": 1.1748,
-  "fp": "f1cf96300a2e5f91",
-  "name": "n7378",
-  "port": 3128,
-  "proto": "http",
-  "server": "141.94.22.37",
-  "source": "extra:raw.githubusercontent.com/http.txt",
-  "sources": [
-   "extra:raw.githubusercontent.com/http.txt"
-  ],
-  "tls": false,
-  "latency": null,
-  "jitter": null,
-  "score": 0.0,
-  "speed": 0.0,
-  "cn_ok": 1,
-  "cn_by": "verify"
- },
- {
-  "proto": "http",
   "server": "160.25.196.30",
   "port": 8090,
   "tls": false,
-  "name": "n7678",
+  "name": "n7693",
   "source": "extra:raw.githubusercontent.com/http.txt",
   "fp": "160.25.196.30:8090:http",
   "sources": [
@@ -224,39 +135,9 @@
  },
  {
   "proto": "vless",
-  "server": "2a0e:97c0:3f0:1::598",
-  "port": 24685,
-  "uuid": "1582f5d8-f535-4b99-af49-9d2a1d025069",
-  "tls": true,
-  "sni": "apple.com",
-  "network": "tcp",
-  "path": "",
-  "host": "",
-  "flow": "xtls-rprx-vision",
-  "pbk": "FrBq4UHHiaXWDFC2X0Mag16onOfX6lPBuaCSYVgHQ1Q",
-  "sid": "6a5291c5",
-  "utls": "chrome",
-  "reality": true,
-  "name": "n7680",
-  "source": "tg:@wxdy666→sub",
-  "fp": "b9dfb0ecfc9628d7",
-  "sources": [
-   "tg:@wxdy666→sub"
-  ],
-  "latency": null,
-  "jitter": null,
-  "score": 0.0,
-  "speed": 0.0,
-  "cn_ok": 1,
-  "cn_by": "verify",
-  "cn_latency": 2833,
-  "cn_speed": 0.9814
- },
- {
-  "proto": "vless",
   "server": "5d0319t.nl7.h1clayd.click",
   "port": 443,
-  "name": "n7682",
+  "name": "n7697",
   "source": "clashnode",
   "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
   "tls": true,
@@ -283,25 +164,6 @@
   "cn_speed": 0.962
  },
  {
-  "proto": "http",
-  "server": "114.246.207.179",
-  "port": 8888,
-  "tls": false,
-  "name": "n0153",
-  "source": "extra:raw.githubusercontent.com/http.txt",
-  "fp": "fe202905dc4e29ef",
-  "sources": [
-   "extra:raw.githubusercontent.com/http.txt"
-  ],
-  "latency": null,
-  "jitter": null,
-  "score": 0.0,
-  "speed": 0.0,
-  "cn_ok": 1,
-  "cn_by": "verify",
-  "cn_speed": 0.9577
- },
- {
   "proto": "socks5",
   "server": "183.106.215.208",
   "port": 1080,
@@ -322,7 +184,7 @@
   "proto": "socks5",
   "server": "121.169.46.116",
   "port": 1090,
-  "name": "n1131",
+  "name": "n1132",
   "source": "go4sharing/arch",
   "username": "Og%3D%3D",
   "password": "",
@@ -343,70 +205,11 @@
   "cn_speed": 0.8434
  },
  {
-  "cn_at": 1795428577,
-  "cn_latency": null,
-  "cn_speed": 0.7837,
-  "fp": "d29cdea5d8bc0718",
-  "name": "n7687",
-  "port": 8888,
-  "proto": "http",
-  "server": "111.192.60.106",
-  "source": "extra:raw.githubusercontent.com/http.txt",
-  "sources": [
-   "extra:raw.githubusercontent.com/http.txt"
-  ],
-  "tls": false,
-  "latency": null,
-  "jitter": null,
-  "score": 0.0,
-  "speed": 0.0,
-  "cn_ok": 1,
-  "cn_by": "verify"
- },
- {
-  "proto": "http",
-  "server": "111.201.98.99",
-  "port": 8888,
-  "tls": false,
-  "name": "n7688",
-  "source": "extra:raw.githubusercontent.com/http.txt",
-  "fp": "9ca6f564d7d56d68",
-  "sources": [
-   "extra:raw.githubusercontent.com/http.txt"
-  ],
-  "latency": null,
-  "jitter": null,
-  "score": 0.0,
-  "speed": 0.0,
-  "cn_ok": 1,
-  "cn_by": "verify",
-  "cn_speed": 0.776
- },
- {
-  "proto": "http",
-  "server": "114.249.231.192",
-  "port": 8888,
-  "tls": false,
-  "name": "n7689",
-  "source": "extra:raw.githubusercontent.com/http.txt",
-  "fp": "c27dc9e87d5fd3da",
-  "sources": [
-   "extra:raw.githubusercontent.com/http.txt"
-  ],
-  "latency": null,
-  "jitter": null,
-  "score": 0.0,
-  "speed": 0.0,
-  "cn_ok": 1,
-  "cn_by": "verify",
-  "cn_speed": 0.7732
- },
- {
   "proto": "http",
   "server": "123.121.130.181",
   "port": 8888,
   "tls": false,
-  "name": "n7690",
+  "name": "n7705",
   "source": "extra:raw.githubusercontent.com/http.txt",
   "fp": "0d649bec5365b790",
   "sources": [
@@ -422,48 +225,10 @@
  },
  {
   "proto": "http",
-  "server": "123.121.135.227",
-  "port": 8888,
-  "tls": false,
-  "name": "n7633",
-  "source": "extra:raw.githubusercontent.com/http.txt",
-  "fp": "4646ba9d807627cc",
-  "sources": [
-   "extra:raw.githubusercontent.com/http.txt"
-  ],
-  "latency": null,
-  "jitter": null,
-  "score": 0.0,
-  "speed": 0.0,
-  "cn_ok": 1,
-  "cn_by": "verify",
-  "cn_speed": 0.7614
- },
- {
-  "proto": "http",
-  "server": "123.115.235.98",
-  "port": 8888,
-  "tls": false,
-  "name": "n0185",
-  "source": "extra:raw.githubusercontent.com/http.txt",
-  "fp": "1319bc735abdf6b2",
-  "sources": [
-   "extra:raw.githubusercontent.com/http.txt"
-  ],
-  "latency": null,
-  "jitter": null,
-  "score": 0.0,
-  "speed": 0.0,
-  "cn_ok": 1,
-  "cn_by": "verify",
-  "cn_speed": 0.733
- },
- {
-  "proto": "http",
   "server": "usgp1-cdn-route.couldflare-cdn.com",
   "port": 443,
   "tls": true,
-  "name": "n7693",
+  "name": "n7708",
   "source": "NoMoreWalls",
   "username": "mrwdfNTD8M79LCukCieldrqZWqs=",
   "password": "exaxgqkKkd0TAMrCxeonWg==",
@@ -508,32 +273,11 @@
   "cn_speed": 0.6755
  },
  {
-  "cn_at": 1795428577,
-  "cn_latency": null,
-  "cn_speed": 0.6586,
-  "fp": "acd7f3b6d023b86e",
-  "name": "n7696",
-  "port": 8888,
-  "proto": "http",
-  "server": "114.244.213.90",
-  "source": "extra:raw.githubusercontent.com/http.txt",
-  "sources": [
-   "extra:raw.githubusercontent.com/http.txt"
-  ],
-  "tls": false,
-  "latency": null,
-  "jitter": null,
-  "score": 0.0,
-  "speed": 0.0,
-  "cn_ok": 1,
-  "cn_by": "verify"
- },
- {
   "proto": "http",
   "server": "179.253.66.78",
   "port": 3128,
   "tls": false,
-  "name": "n7697",
+  "name": "n7712",
   "source": "extra:raw.githubusercontent.com/http.txt",
   "fp": "179.253.66.78:3128:http",
   "sources": [
@@ -550,50 +294,10 @@
  },
  {
   "proto": "http",
-  "server": "111.192.21.154",
-  "port": 8888,
-  "tls": false,
-  "name": "n7699",
-  "source": "extra:raw.githubusercontent.com/http.txt",
-  "fp": "d1107c2b12de8149",
-  "sources": [
-   "extra:raw.githubusercontent.com/http.txt"
-  ],
-  "latency": null,
-  "jitter": null,
-  "score": 0.0,
-  "speed": 0.0,
-  "cn_ok": 1,
-  "cn_by": "verify",
-  "cn_speed": 0.6237
- },
- {
-  "cn_at": 1795428577,
-  "cn_latency": null,
-  "cn_speed": 0.5717,
-  "fp": "fe5c0129c66a0fbd",
-  "name": "n6441",
-  "port": 3128,
-  "proto": "http",
-  "server": "45.155.226.177",
-  "source": "extra:raw.githubusercontent.com/http.txt",
-  "sources": [
-   "extra:raw.githubusercontent.com/http.txt"
-  ],
-  "tls": false,
-  "latency": null,
-  "jitter": null,
-  "score": 0.0,
-  "speed": 0.0,
-  "cn_ok": 1,
-  "cn_by": "verify"
- },
- {
-  "proto": "http",
   "server": "34.105.252.3",
   "port": 3128,
   "tls": false,
-  "name": "n7700",
+  "name": "n7715",
   "source": "extra:raw.githubusercontent.com/http.txt",
   "fp": "34.105.252.3:3128:http",
   "sources": [
@@ -610,111 +314,10 @@
  },
  {
   "proto": "http",
-  "server": "43.99.60.244",
-  "port": 8089,
-  "tls": false,
-  "name": "n0658",
-  "source": "extra:raw.githubusercontent.com/http.txt",
-  "fp": "fdff55f91df765d3",
-  "sources": [
-   "extra:raw.githubusercontent.com/http.txt"
-  ],
-  "latency": null,
-  "jitter": null,
-  "score": 0.0,
-  "speed": 0.0,
-  "cn_ok": 1,
-  "cn_by": "verify",
-  "cn_speed": 0.544
- },
- {
-  "proto": "http",
-  "server": "114.249.231.103",
-  "port": 8888,
-  "tls": false,
-  "name": "n7702",
-  "source": "extra:raw.githubusercontent.com/http.txt",
-  "fp": "356e7ebf1d0219a8",
-  "sources": [
-   "extra:raw.githubusercontent.com/http.txt"
-  ],
-  "latency": null,
-  "jitter": null,
-  "score": 0.0,
-  "speed": 0.0,
-  "cn_ok": 1,
-  "cn_by": "verify",
-  "cn_speed": 0.5391
- },
- {
-  "proto": "http",
-  "server": "222.128.169.173",
-  "port": 8888,
-  "tls": false,
-  "name": "n7703",
-  "source": "extra:raw.githubusercontent.com/http.txt",
-  "fp": "3b4c7f053ff36f32",
-  "sources": [
-   "extra:raw.githubusercontent.com/http.txt"
-  ],
-  "latency": null,
-  "jitter": null,
-  "score": 0.0,
-  "speed": 0.0,
-  "cn_ok": 1,
-  "cn_by": "verify",
-  "cn_speed": 0.5222
- },
- {
-  "proto": "http",
-  "server": "20.98.234.24",
-  "port": 8080,
-  "tls": false,
-  "name": "n7704",
-  "source": "extra:raw.githubusercontent.com/http.txt",
-  "fp": "859ec375c371d121",
-  "sources": [
-   "extra:raw.githubusercontent.com/http.txt"
-  ],
-  "latency": 12,
-  "jitter": 1,
-  "verify_ok": 3,
-  "verify": {
-   "gstatic": "ok",
-   "github": "ok",
-   "cf-trace": "ok"
-  },
-  "score": 0.8737,
-  "speed": 0.0,
-  "cn_ok": 1,
-  "cn_by": "verify",
-  "cn_speed": 0.5191
- },
- {
-  "proto": "http",
-  "server": "114.246.207.138",
-  "port": 8888,
-  "tls": false,
-  "name": "n7705",
-  "source": "extra:raw.githubusercontent.com/http.txt",
-  "fp": "dda4540ab48ff076",
-  "sources": [
-   "extra:raw.githubusercontent.com/http.txt"
-  ],
-  "latency": null,
-  "jitter": null,
-  "score": 0.0,
-  "speed": 0.0,
-  "cn_ok": 1,
-  "cn_by": "verify",
-  "cn_speed": 0.5025
- },
- {
-  "proto": "http",
   "server": "114.249.234.70",
   "port": 8888,
   "tls": false,
-  "name": "n7706",
+  "name": "n7721",
   "source": "extra:raw.githubusercontent.com/http.txt",
   "fp": "114.249.234.70:8888:http",
   "sources": [
@@ -728,44 +331,6 @@
   "cn_ok": 1,
   "cn_by": "verify",
   "cn_speed": 0.4894
- },
- {
-  "proto": "http",
-  "server": "114.249.221.91",
-  "port": 8888,
-  "tls": false,
-  "name": "n7707",
-  "source": "extra:raw.githubusercontent.com/http.txt",
-  "fp": "812586301db4be43",
-  "sources": [
-   "extra:raw.githubusercontent.com/http.txt"
-  ],
-  "latency": null,
-  "jitter": null,
-  "score": 0.0,
-  "speed": 0.0,
-  "cn_ok": 1,
-  "cn_by": "verify",
-  "cn_speed": 0.4804
- },
- {
-  "proto": "http",
-  "server": "114.246.192.104",
-  "port": 8888,
-  "tls": false,
-  "name": "n7708",
-  "source": "extra:raw.githubusercontent.com/http.txt",
-  "fp": "8e8db3d2fbf47566",
-  "sources": [
-   "extra:raw.githubusercontent.com/http.txt"
-  ],
-  "latency": null,
-  "jitter": null,
-  "score": 0.0,
-  "speed": 0.0,
-  "cn_ok": 1,
-  "cn_by": "verify",
-  "cn_speed": 0.4479
  },
  {
   "proto": "vless",
@@ -799,7 +364,7 @@
   "server": "124.128.149.84",
   "port": 8090,
   "tls": false,
-  "name": "n7710",
+  "name": "n7725",
   "source": "extra:raw.githubusercontent.com/http.txt",
   "fp": "124.128.149.84:8090:http",
   "sources": [
@@ -819,7 +384,7 @@
   "server": "111.192.28.24",
   "port": 8888,
   "tls": false,
-  "name": "n7711",
+  "name": "n7726",
   "source": "extra:raw.githubusercontent.com/http.txt",
   "fp": "111.192.28.24:8888:http",
   "sources": [
@@ -839,7 +404,7 @@
   "server": "123.121.142.252",
   "port": 8888,
   "tls": false,
-  "name": "n7713",
+  "name": "n7728",
   "source": "extra:raw.githubusercontent.com/http.txt",
   "fp": "4bc76de2eb3859d4",
   "sources": [
@@ -858,7 +423,7 @@
   "server": "103.176.97.195",
   "port": 8082,
   "tls": false,
-  "name": "n7715",
+  "name": "n7730",
   "source": "extra:raw.githubusercontent.com/http.txt",
   "fp": "103.176.97.195:8082:http",
   "sources": [
@@ -874,110 +439,11 @@
   "cn_speed": 0.366
  },
  {
-  "proto": "vless",
-  "server": "47.111.78.144",
-  "port": 24685,
-  "uuid": "1582f5d8-f535-4b99-af49-9d2a1d025069",
-  "tls": true,
-  "sni": "apple.com",
-  "network": "tcp",
-  "path": "",
-  "host": "",
-  "flow": "xtls-rprx-vision",
-  "pbk": "FrBq4UHHiaXWDFC2X0Mag16onOfX6lPBuaCSYVgHQ1Q",
-  "sid": "6a5291c5",
-  "utls": "chrome",
-  "reality": true,
-  "name": "n7717",
-  "source": "tg:@wxdy666→sub",
-  "fp": "7326cfb5a876958a",
-  "sources": [
-   "tg:@wxdy666→sub"
-  ],
-  "latency": null,
-  "jitter": null,
-  "score": 0.0,
-  "speed": 0.0,
-  "cn_ok": 1,
-  "cn_by": "verify",
-  "cn_latency": 610,
-  "cn_speed": 0.3346
- },
- {
-  "cn_at": 1795428577,
-  "cn_latency": 2343,
-  "cn_speed": 0.3322,
-  "flow": "xtls-rprx-vision",
-  "fp": "56956beee12fbf62",
-  "host": "",
-  "name": "n7718",
-  "network": "tcp",
-  "path": "",
-  "pbk": "hARhHGV09mnEUWA1a7pG6_K4lztUhKCK3iGeboGGP2g",
-  "port": 25680,
-  "proto": "vless",
-  "reality": true,
-  "server": "77.67.18.110",
-  "sid": "7ce8c8e1",
-  "sni": "apple.com",
-  "source": "tg:@wxdy666→sub",
-  "sources": [
-   "tg:@wxdy666→sub"
-  ],
-  "tls": true,
-  "utls": "chrome",
-  "uuid": "1582f5d8-f535-4b99-af49-9d2a1d025069",
-  "latency": null,
-  "jitter": null,
-  "score": 0.0,
-  "speed": 0.0,
-  "cn_ok": 1,
-  "cn_by": "verify"
- },
- {
-  "proto": "http",
-  "server": "114.249.232.231",
-  "port": 8888,
-  "tls": false,
-  "name": "n7719",
-  "source": "extra:raw.githubusercontent.com/http.txt",
-  "fp": "c290acba4c9d4c23",
-  "sources": [
-   "extra:raw.githubusercontent.com/http.txt"
-  ],
-  "latency": null,
-  "jitter": null,
-  "score": 0.0,
-  "speed": 0.0,
-  "cn_ok": 1,
-  "cn_by": "verify",
-  "cn_speed": 0.3269
- },
- {
-  "proto": "http",
-  "server": "165.99.192.105",
-  "port": 1111,
-  "tls": false,
-  "name": "n7720",
-  "source": "extra:raw.githubusercontent.com/http.txt",
-  "fp": "4706a45b368a6781",
-  "sources": [
-   "extra:raw.githubusercontent.com/http.txt"
-  ],
-  "latency": null,
-  "jitter": null,
-  "score": 0.0,
-  "speed": 0.0,
-  "cn_ok": 1,
-  "cn_by": "verify",
-  "cn_speed": 0.3255
- },
- {
   "proto": "http",
   "server": "103.162.17.203",
   "port": 8080,
   "tls": false,
-  "name": "n7692",
+  "name": "n7736",
   "source": "extra:raw.githubusercontent.com/http.txt",
   "fp": "103.162.17.203:8080:http",
   "sources": [
@@ -1015,44 +481,6 @@
   "cn_ok": 1,
   "cn_by": "verify",
   "cn_speed": 0.3189
- },
- {
-  "proto": "http",
-  "server": "123.121.139.50",
-  "port": 8888,
-  "tls": false,
-  "name": "n7724",
-  "source": "extra:raw.githubusercontent.com/http.txt",
-  "fp": "86d616f5b1e4ed56",
-  "sources": [
-   "extra:raw.githubusercontent.com/http.txt"
-  ],
-  "latency": null,
-  "jitter": null,
-  "score": 0.0,
-  "speed": 0.0,
-  "cn_ok": 1,
-  "cn_by": "verify",
-  "cn_speed": 0.3033
- },
- {
-  "proto": "http",
-  "server": "114.249.219.234",
-  "port": 8888,
-  "tls": false,
-  "name": "n7725",
-  "source": "extra:raw.githubusercontent.com/http.txt",
-  "fp": "eac6f576620b2122",
-  "sources": [
-   "extra:raw.githubusercontent.com/http.txt"
-  ],
-  "latency": null,
-  "jitter": null,
-  "score": 0.0,
-  "speed": 0.0,
-  "cn_ok": 1,
-  "cn_by": "verify",
-  "cn_speed": 0.2997
  },
  {
   "proto": "http",
@@ -1136,7 +564,7 @@
   "sid": "",
   "utls": "firefox",
   "reality": false,
-  "name": "n7730",
+  "name": "n7745",
   "source": "ermaozi",
   "fp": "213.183.45.23:8454:vless",
   "sources": [
@@ -1154,29 +582,10 @@
  },
  {
   "proto": "http",
-  "server": "114.253.67.30",
-  "port": 8888,
-  "tls": false,
-  "name": "n7731",
-  "source": "extra:raw.githubusercontent.com/http.txt",
-  "fp": "e8b70ce4860474ca",
-  "sources": [
-   "extra:raw.githubusercontent.com/http.txt"
-  ],
-  "latency": null,
-  "jitter": null,
-  "score": 0.0,
-  "speed": 0.0,
-  "cn_ok": 1,
-  "cn_by": "verify",
-  "cn_speed": 0.2414
- },
- {
-  "proto": "http",
   "server": "103.185.48.50",
   "port": 8080,
   "tls": false,
-  "name": "n7732",
+  "name": "n7747",
   "source": "extra:raw.githubusercontent.com/http.txt",
   "fp": "103.185.48.50:8080:http",
   "sources": [
@@ -1224,7 +633,7 @@
   "server": "34.65.99.32",
   "port": 3128,
   "tls": false,
-  "name": "n7736",
+  "name": "n7751",
   "source": "extra:raw.githubusercontent.com/http.txt",
   "fp": "34.65.99.32:3128:http",
   "sources": [
@@ -1244,7 +653,7 @@
   "server": "185.78.113.230",
   "port": 81,
   "tls": false,
-  "name": "n7738",
+  "name": "n7753",
   "source": "extra:raw.githubusercontent.com/http.txt",
   "fp": "185.78.113.230:81:http",
   "sources": [
@@ -1258,25 +667,6 @@
   "cn_ok": 1,
   "cn_by": "verify",
   "cn_speed": 0.1919
- },
- {
-  "proto": "http",
-  "server": "189.51.168.165",
-  "port": 999,
-  "tls": false,
-  "name": "n0485",
-  "source": "extra:raw.githubusercontent.com/http.txt",
-  "fp": "dbe06ed03dd61f2d",
-  "sources": [
-   "extra:raw.githubusercontent.com/http.txt"
-  ],
-  "latency": null,
-  "jitter": null,
-  "score": 0.0,
-  "speed": 0.0,
-  "cn_ok": 1,
-  "cn_by": "verify",
-  "cn_speed": 0.1907
  },
  {
   "proto": "http",
@@ -1303,53 +693,11 @@
   "cn_speed": 0.1855
  },
  {
-  "cn_at": 1795428577,
-  "cn_latency": null,
-  "cn_speed": 0.1822,
-  "fp": "218bbabeceb6a2e7",
-  "name": "n7742",
-  "port": 8888,
-  "proto": "http",
-  "server": "111.192.19.3",
-  "source": "extra:raw.githubusercontent.com/http.txt",
-  "sources": [
-   "extra:raw.githubusercontent.com/http.txt"
-  ],
-  "tls": false,
-  "latency": null,
-  "jitter": null,
-  "score": 0.0,
-  "speed": 0.0,
-  "cn_ok": 1,
-  "cn_by": "verify"
- },
- {
-  "cn_at": 1795428577,
-  "cn_latency": null,
-  "cn_speed": 0.1821,
-  "fp": "3e368d9f00dd6d24",
-  "name": "n7743",
-  "port": 8888,
-  "proto": "http",
-  "server": "114.246.201.27",
-  "source": "extra:raw.githubusercontent.com/http.txt",
-  "sources": [
-   "extra:raw.githubusercontent.com/http.txt"
-  ],
-  "tls": false,
-  "latency": null,
-  "jitter": null,
-  "score": 0.0,
-  "speed": 0.0,
-  "cn_ok": 1,
-  "cn_by": "verify"
- },
- {
   "proto": "http",
   "server": "202.47.189.15",
   "port": 1111,
   "tls": false,
-  "name": "n7744",
+  "name": "n7759",
   "source": "extra:raw.githubusercontent.com/http.txt",
   "fp": "202.47.189.15:1111:http",
   "sources": [
@@ -1419,7 +767,7 @@
   "server": "103.38.101.194",
   "port": 1111,
   "tls": false,
-  "name": "n7749",
+  "name": "n7764",
   "source": "extra:raw.githubusercontent.com/http.txt",
   "fp": "103.38.101.194:1111:http",
   "sources": [
@@ -1449,7 +797,7 @@
   "sid": "",
   "utls": "safari",
   "reality": false,
-  "name": "n7751",
+  "name": "n7766",
   "source": "tg:@oneclickvpnkeys",
   "fp": "188.225.33.67:443:vless",
   "sources": [
@@ -1470,7 +818,7 @@
   "server": "157.20.239.237",
   "port": 9090,
   "tls": false,
-  "name": "n7753",
+  "name": "n7768",
   "source": "extra:raw.githubusercontent.com/http.txt",
   "fp": "157.20.239.237:9090:http",
   "sources": [
@@ -1489,7 +837,7 @@
   "proto": "vless",
   "server": "free.fugui.lol",
   "port": 51283,
-  "name": "n6041",
+  "name": "n6054",
   "source": "clashnode",
   "uuid": "ead3595f-4020-4e76-a3ec-c248e1a2f2f7",
   "tls": true,
@@ -1518,7 +866,7 @@
   "server": "103.109.173.171",
   "port": 80,
   "tls": false,
-  "name": "n7758",
+  "name": "n7773",
   "source": "extra:raw.githubusercontent.com/http.txt",
   "fp": "103.109.173.171:80:http",
   "sources": [
@@ -1589,12 +937,12 @@
  {
   "cn_at": 1795428577,
   "cn_latency": null,
-  "cn_speed": 0.0573,
-  "fp": "c133db2b80cd04e4",
-  "name": "n7762",
-  "port": 12327,
+  "cn_speed": 1.1748,
+  "fp": "f1cf96300a2e5f91",
+  "name": "n7378",
+  "port": 3128,
   "proto": "http",
-  "server": "147.161.246.34",
+  "server": "141.94.22.37",
   "source": "extra:raw.githubusercontent.com/http.txt",
   "sources": [
    "extra:raw.githubusercontent.com/http.txt"
@@ -1604,170 +952,65 @@
   "jitter": null,
   "score": 0.0,
   "speed": 0.0,
-  "cn_ok": 1,
-  "cn_by": "verify"
+  "cn_ok": null
  },
  {
+  "cn_at": 1795428577,
+  "cn_latency": null,
+  "cn_speed": 0.7837,
+  "fp": "d29cdea5d8bc0718",
+  "name": "n7702",
+  "port": 8888,
   "proto": "http",
-  "server": "138.199.35.203",
-  "port": 9002,
-  "name": "n0247",
-  "source": "clashnode",
-  "username": "",
-  "password": "",
-  "tls": true,
-  "sni": "",
-  "skipCertVerify": true,
-  "fp": "8e698c69f27b4602",
+  "server": "111.192.60.106",
+  "source": "extra:raw.githubusercontent.com/http.txt",
   "sources": [
-   "clashnode"
+   "extra:raw.githubusercontent.com/http.txt"
   ],
-  "latency": 10,
-  "jitter": 3,
-  "verify_ok": 3,
-  "verify": {
-   "gstatic": "ok",
-   "github": "ok",
-   "cf-trace": "ok"
-  },
-  "score": 0.931,
+  "tls": false,
+  "latency": null,
+  "jitter": null,
+  "score": 0.0,
   "speed": 0.0,
   "cn_ok": null
  },
  {
+  "cn_at": 1795428577,
+  "cn_latency": null,
+  "cn_speed": 0.6586,
+  "fp": "acd7f3b6d023b86e",
+  "name": "n7711",
+  "port": 8888,
   "proto": "http",
-  "server": "138.199.35.200",
-  "port": 9002,
-  "tls": true,
-  "name": "n0244",
-  "source": "NoMoreWalls",
-  "fp": "6f5856dcc416dcaf",
+  "server": "114.244.213.90",
+  "source": "extra:raw.githubusercontent.com/http.txt",
   "sources": [
-   "NoMoreWalls",
-   "ermaozi",
-   "clashnode"
+   "extra:raw.githubusercontent.com/http.txt"
   ],
-  "latency": 10,
-  "jitter": 1,
-  "verify_ok": 3,
-  "verify": {
-   "gstatic": "ok",
-   "github": "ok",
-   "cf-trace": "ok"
-  },
-  "score": 0.931,
+  "tls": false,
+  "latency": null,
+  "jitter": null,
+  "score": 0.0,
   "speed": 0.0,
   "cn_ok": null
  },
  {
+  "cn_at": 1795428577,
+  "cn_latency": null,
+  "cn_speed": 0.5717,
+  "fp": "fe5c0129c66a0fbd",
+  "name": "n6441",
+  "port": 3128,
   "proto": "http",
-  "server": "138.199.35.204",
-  "port": 9002,
-  "name": "n0248",
-  "source": "go4sharing/arch",
-  "username": "",
-  "password": "",
-  "tls": true,
-  "sni": "",
-  "skipCertVerify": true,
-  "fp": "81359b1902b2035f",
+  "server": "45.155.226.177",
+  "source": "extra:raw.githubusercontent.com/http.txt",
   "sources": [
-   "go4sharing/arch",
-   "clashnode"
+   "extra:raw.githubusercontent.com/http.txt"
   ],
-  "latency": 11,
-  "jitter": 5,
-  "verify_ok": 3,
-  "verify": {
-   "gstatic": "ok",
-   "github": "ok",
-   "cf-trace": "ok"
-  },
-  "score": 0.9241,
-  "speed": 0.0,
-  "cn_ok": null
- },
- {
-  "proto": "http",
-  "server": "138.199.35.205",
-  "port": 9002,
-  "name": "n0249",
-  "source": "go4sharing/arch",
-  "username": "",
-  "password": "",
-  "tls": true,
-  "sni": "",
-  "skipCertVerify": true,
-  "fp": "0866dab6393ffca8",
-  "sources": [
-   "go4sharing/arch",
-   "clashnode"
-  ],
-  "latency": 11,
-  "jitter": 12,
-  "verify_ok": 3,
-  "verify": {
-   "gstatic": "ok",
-   "github": "ok",
-   "cf-trace": "ok"
-  },
-  "score": 0.9241,
-  "speed": 0.0,
-  "cn_ok": null
- },
- {
-  "proto": "http",
-  "server": "138.199.35.220",
-  "port": 9002,
-  "name": "n0265",
-  "source": "go4sharing/arch",
-  "username": "",
-  "password": "",
-  "tls": true,
-  "sni": "",
-  "skipCertVerify": true,
-  "fp": "209a5155aad9c7a0",
-  "sources": [
-   "go4sharing/arch",
-   "clashnode"
-  ],
-  "latency": 11,
-  "jitter": 7,
-  "verify_ok": 3,
-  "verify": {
-   "gstatic": "ok",
-   "github": "ok",
-   "cf-trace": "ok"
-  },
-  "score": 0.9241,
-  "speed": 0.0,
-  "cn_ok": null
- },
- {
-  "proto": "http",
-  "server": "138.199.35.199",
-  "port": 9002,
-  "name": "n0243",
-  "source": "go4sharing/arch",
-  "username": "",
-  "password": "",
-  "tls": true,
-  "sni": "",
-  "skipCertVerify": true,
-  "fp": "8478b5048dd1483b",
-  "sources": [
-   "go4sharing/arch",
-   "clashnode"
-  ],
-  "latency": 11,
-  "jitter": 7,
-  "verify_ok": 3,
-  "verify": {
-   "gstatic": "ok",
-   "github": "ok",
-   "cf-trace": "ok"
-  },
-  "score": 0.9241,
+  "tls": false,
+  "latency": null,
+  "jitter": null,
+  "score": 0.0,
   "speed": 0.0,
   "cn_ok": null
  },
@@ -1786,40 +1029,7 @@
   "sources": [
    "clashnode"
   ],
-  "latency": 11,
-  "jitter": 3,
-  "verify_ok": 3,
-  "verify": {
-   "gstatic": "ok",
-   "github": "ok",
-   "cf-trace": "ok"
-  },
-  "score": 0.9241,
-  "speed": 0.0,
-  "cn_ok": null
- },
- {
-  "proto": "vless",
-  "server": "38.145.220.193",
-  "port": 443,
-  "uuid": "07a4351f-f5c8-4739-b70a-f76c08c9c9a0",
-  "tls": true,
-  "sni": "www.cloudflare.com",
-  "network": "tcp",
-  "path": "",
-  "host": "",
-  "flow": "xtls-rprx-vision",
-  "pbk": "vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY",
-  "sid": "446efed1ff571486",
-  "utls": "chrome",
-  "reality": true,
-  "name": "n5443",
-  "source": "tg:@byxiaoxi→blog",
-  "fp": "93998142dd732e33",
-  "sources": [
-   "tg:@byxiaoxi→blog"
-  ],
-  "latency": 11,
+  "latency": 26,
   "jitter": 2,
   "verify_ok": 3,
   "verify": {
@@ -1827,36 +1037,7 @@
    "github": "ok",
    "cf-trace": "ok"
   },
-  "score": 0.9241,
-  "speed": 0.0,
-  "cn_ok": null,
-  "cn_by": "verify"
- },
- {
-  "proto": "ss",
-  "server": "15.204.247.244",
-  "port": 443,
-  "cipher": "aes-256-gcm",
-  "password": "pKEW8JPByTVTLtM",
-  "name": "n1790",
-  "source": "NoMoreWalls",
-  "fp": "fe7ed6a5dce262be",
-  "sources": [
-   "NoMoreWalls",
-   "ermaozi",
-   "mahdibland",
-   "clashnode",
-   "tg:@byxiaoxi→blog"
-  ],
-  "latency": 16,
-  "jitter": 44,
-  "verify_ok": 3,
-  "verify": {
-   "gstatic": "ok",
-   "github": "ok",
-   "cf-trace": "ok"
-  },
-  "score": 0.9179,
+  "score": 0.9984,
   "speed": 0.0,
   "cn_ok": null
  },
@@ -1875,15 +1056,128 @@
   "sources": [
    "clashnode"
   ],
-  "latency": 12,
-  "jitter": 5,
+  "latency": 26,
+  "jitter": 1,
   "verify_ok": 3,
   "verify": {
    "gstatic": "ok",
    "github": "ok",
    "cf-trace": "ok"
   },
-  "score": 0.9172,
+  "score": 0.9984,
+  "speed": 0.0,
+  "cn_ok": null
+ },
+ {
+  "proto": "http",
+  "server": "138.199.35.213",
+  "port": 9002,
+  "name": "n0257",
+  "source": "go4sharing/arch",
+  "username": "",
+  "password": "",
+  "tls": true,
+  "sni": "",
+  "skipCertVerify": true,
+  "fp": "18b626fd4392e30f",
+  "sources": [
+   "go4sharing/arch",
+   "clashnode"
+  ],
+  "latency": 26,
+  "jitter": 1,
+  "verify_ok": 3,
+  "verify": {
+   "gstatic": "ok",
+   "github": "ok",
+   "cf-trace": "ok"
+  },
+  "score": 0.9984,
+  "speed": 0.0,
+  "cn_ok": null
+ },
+ {
+  "proto": "http",
+  "server": "138.199.35.214",
+  "port": 9002,
+  "name": "n0258",
+  "source": "go4sharing/arch",
+  "username": "",
+  "password": "",
+  "tls": true,
+  "sni": "",
+  "skipCertVerify": true,
+  "fp": "00d1f7083ccb212b",
+  "sources": [
+   "go4sharing/arch",
+   "clashnode"
+  ],
+  "latency": 26,
+  "jitter": 2,
+  "verify_ok": 3,
+  "verify": {
+   "gstatic": "ok",
+   "github": "ok",
+   "cf-trace": "ok"
+  },
+  "score": 0.9984,
+  "speed": 0.0,
+  "cn_ok": null
+ },
+ {
+  "proto": "vless",
+  "server": "185.18.250.2",
+  "port": 443,
+  "name": "n5215",
+  "source": "clashnode",
+  "uuid": "c07a5829-7555-48ac-a08a-0799332b32e1",
+  "tls": true,
+  "sni": "worker3.kexaxik407.workers.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "firefox",
+  "path": "/",
+  "host": "worker3.kexaxik407.workers.dev",
+  "fp": "091486d290ebfcb7",
+  "sources": [
+   "clashnode"
+  ],
+  "latency": 27,
+  "jitter": 0,
+  "verify_ok": 3,
+  "verify": {
+   "gstatic": "ok",
+   "github": "ok",
+   "cf-trace": "ok"
+  },
+  "score": 0.9983,
+  "speed": 0.0,
+  "cn_ok": null
+ },
+ {
+  "proto": "http",
+  "server": "tzoa.fun",
+  "port": 443,
+  "name": "n0945",
+  "source": "clashnode",
+  "username": "",
+  "password": "",
+  "tls": true,
+  "sni": "tzoa.fun",
+  "skipCertVerify": false,
+  "fp": "27266ed810bcddc2",
+  "sources": [
+   "clashnode"
+  ],
+  "latency": 28,
+  "jitter": 2,
+  "verify_ok": 3,
+  "verify": {
+   "gstatic": "ok",
+   "github": "ok",
+   "cf-trace": "ok"
+  },
+  "score": 0.9983,
   "speed": 0.0,
   "cn_ok": null
  }

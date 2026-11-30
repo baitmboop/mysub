@@ -1,5 +1,5 @@
-# nodepool  生成于 2026-11-30 17:31:35 (北京时间)
-# 节点数 83  (自建 0 / 免费额度 0 / 免费池 83)
+# nodepool  生成于 2026-11-30 20:01:16 (北京时间)
+# 节点数 51  (自建 0 / 免费额度 0 / 免费池 51)
 # 节点选择 = select, 下设"自动选择"(url-test, 每 120s 全测一遍, 取延迟最低)
 # 想改成按顺序降级, 在节点选择里切到「③ 免费池」(fallback, 成员相同)
 proxies:
@@ -22,65 +22,22 @@ proxies:
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: "N04 2a14:7586:6109:1::a125"
-    type: vless
-    server: "2a14:7586:6109:1::a125"
-    port: 25680
-    uuid: 1582f5d8-f535-4b99-af49-9d2a1d025069
-    udp: true
-    skipCertVerify: true
-    flow: xtls-rprx-vision
-    tls: true
-    servername: apple.com
-    reality-opts:
-      public-key: hARhHGV09mnEUWA1a7pG6_K4lztUhKCK3iGeboGGP2g
-      short-id: 7ce8c8e1
-    client-fingerprint: chrome
-  - name: N05 4.144.146.21
+  - name: N04 4.144.146.21
     type: http
     server: 4.144.146.21
     port: 80
     udp: false
-  - name: N06 124.64.9.117
+  - name: N05 124.64.9.117
     type: http
     server: 124.64.9.117
     port: 8888
     udp: false
-  - name: N07 114.244.212.147
-    type: http
-    server: 114.244.212.147
-    port: 8888
-    udp: false
-  - name: N08 123.121.121.123
-    type: http
-    server: 123.121.121.123
-    port: 8888
-    udp: false
-  - name: N09 141.94.22.37
-    type: http
-    server: 141.94.22.37
-    port: 3128
-    udp: false
-  - name: N10 160.25.196.30
+  - name: N06 160.25.196.30
     type: http
     server: 160.25.196.30
     port: 8090
     udp: false
-  - name: "N11 2a0e:97c0:3f0:1::598"
-    type: vless
-    server: "2a0e:97c0:3f0:1::598"
-    port: 24685
-    uuid: 1582f5d8-f535-4b99-af49-9d2a1d025069
-    udp: true
-    skipCertVerify: true
-    flow: xtls-rprx-vision
-    tls: true
-    servername: apple.com
-    reality-opts:
-      public-key: FrBq4UHHiaXWDFC2X0Mag16onOfX6lPBuaCSYVgHQ1Q
-      short-id: 6a5291c5
-    client-fingerprint: chrome
-  - name: N12 5d0319t.nl7.h1clayd.click
+  - name: N07 5d0319t.nl7.h1clayd.click
     type: vless
     server: 5d0319t.nl7.h1clayd.click
     port: 443
@@ -93,53 +50,23 @@ proxies:
       public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
       short-id: 361d0dd59c70516f
     client-fingerprint: chrome
-  - name: N13 114.246.207.179
-    type: http
-    server: 114.246.207.179
-    port: 8888
-    udp: false
-  - name: N14 183.106.215.208
+  - name: N08 183.106.215.208
     type: socks5
     server: 183.106.215.208
     port: 1080
     udp: false
-  - name: N15 121.169.46.116
+  - name: N09 121.169.46.116
     type: socks5
     server: 121.169.46.116
     port: 1090
     udp: false
     username: "Og%3D%3D"
-  - name: N16 111.192.60.106
-    type: http
-    server: 111.192.60.106
-    port: 8888
-    udp: false
-  - name: N17 111.201.98.99
-    type: http
-    server: 111.201.98.99
-    port: 8888
-    udp: false
-  - name: N18 114.249.231.192
-    type: http
-    server: 114.249.231.192
-    port: 8888
-    udp: false
-  - name: N19 123.121.130.181
+  - name: N10 123.121.130.181
     type: http
     server: 123.121.130.181
     port: 8888
     udp: false
-  - name: N20 123.121.135.227
-    type: http
-    server: 123.121.135.227
-    port: 8888
-    udp: false
-  - name: N21 123.115.235.98
-    type: http
-    server: 123.115.235.98
-    port: 8888
-    udp: false
-  - name: N22 usgp1-cdn-route.couldflare-cdn.com
+  - name: N11 usgp1-cdn-route.couldflare-cdn.com
     type: http
     server: usgp1-cdn-route.couldflare-cdn.com
     port: 443
@@ -148,77 +75,27 @@ proxies:
     password: exaxgqkKkd0TAMrCxeonWg==
     tls: true
     skip-cert-verify: true
-  - name: N23 114.249.211.7
+  - name: N12 114.249.211.7
     type: http
     server: 114.249.211.7
     port: 8888
     udp: false
-  - name: N24 114.244.213.90
-    type: http
-    server: 114.244.213.90
-    port: 8888
-    udp: false
-  - name: N25 179.253.66.78
+  - name: N13 179.253.66.78
     type: http
     server: 179.253.66.78
     port: 3128
     udp: false
-  - name: N26 111.192.21.154
-    type: http
-    server: 111.192.21.154
-    port: 8888
-    udp: false
-  - name: N27 45.155.226.177
-    type: http
-    server: 45.155.226.177
-    port: 3128
-    udp: false
-  - name: N28 34.105.252.3
+  - name: N14 34.105.252.3
     type: http
     server: 34.105.252.3
     port: 3128
     udp: false
-  - name: N29 43.99.60.244
-    type: http
-    server: 43.99.60.244
-    port: 8089
-    udp: false
-  - name: N30 114.249.231.103
-    type: http
-    server: 114.249.231.103
-    port: 8888
-    udp: false
-  - name: N31 222.128.169.173
-    type: http
-    server: 222.128.169.173
-    port: 8888
-    udp: false
-  - name: N32 20.98.234.24
-    type: http
-    server: 20.98.234.24
-    port: 8080
-    udp: false
-  - name: N33 114.246.207.138
-    type: http
-    server: 114.246.207.138
-    port: 8888
-    udp: false
-  - name: N34 114.249.234.70
+  - name: N15 114.249.234.70
     type: http
     server: 114.249.234.70
     port: 8888
     udp: false
-  - name: N35 114.249.221.91
-    type: http
-    server: 114.249.221.91
-    port: 8888
-    udp: false
-  - name: N36 114.246.192.104
-    type: http
-    server: 114.246.192.104
-    port: 8888
-    udp: false
-  - name: N37 xray-dmr3b3hy-calm-maple-7.cloady.io
+  - name: N16 xray-dmr3b3hy-calm-maple-7.cloady.io
     type: vless
     server: xray-dmr3b3hy-calm-maple-7.cloady.io
     port: 443
@@ -230,99 +107,51 @@ proxies:
     ws-opts:
       path: /0175469f14317d82
     network: ws
-  - name: N38 124.128.149.84
+  - name: N17 124.128.149.84
     type: http
     server: 124.128.149.84
     port: 8090
     udp: false
-  - name: N39 111.192.28.24
+  - name: N18 111.192.28.24
     type: http
     server: 111.192.28.24
     port: 8888
     udp: false
-  - name: N40 123.121.142.252
+  - name: N19 123.121.142.252
     type: http
     server: 123.121.142.252
     port: 8888
     udp: false
-  - name: N41 103.176.97.195
+  - name: N20 103.176.97.195
     type: http
     server: 103.176.97.195
     port: 8082
     udp: false
-  - name: N42 47.111.78.144
-    type: vless
-    server: 47.111.78.144
-    port: 24685
-    uuid: 1582f5d8-f535-4b99-af49-9d2a1d025069
-    udp: true
-    skipCertVerify: true
-    flow: xtls-rprx-vision
-    tls: true
-    servername: apple.com
-    reality-opts:
-      public-key: FrBq4UHHiaXWDFC2X0Mag16onOfX6lPBuaCSYVgHQ1Q
-      short-id: 6a5291c5
-    client-fingerprint: chrome
-  - name: N43 77.67.18.110
-    type: vless
-    server: 77.67.18.110
-    port: 25680
-    uuid: 1582f5d8-f535-4b99-af49-9d2a1d025069
-    udp: true
-    skipCertVerify: true
-    flow: xtls-rprx-vision
-    tls: true
-    servername: apple.com
-    reality-opts:
-      public-key: hARhHGV09mnEUWA1a7pG6_K4lztUhKCK3iGeboGGP2g
-      short-id: 7ce8c8e1
-    client-fingerprint: chrome
-  - name: N44 114.249.232.231
-    type: http
-    server: 114.249.232.231
-    port: 8888
-    udp: false
-  - name: N45 165.99.192.105
-    type: http
-    server: 165.99.192.105
-    port: 1111
-    udp: false
-  - name: N46 103.162.17.203
+  - name: N21 103.162.17.203
     type: http
     server: 103.162.17.203
     port: 8080
     udp: false
-  - name: N47 fan.596189.xyz
+  - name: N22 fan.596189.xyz
     type: http
     server: fan.596189.xyz
     port: 443
     udp: false
     tls: true
     skip-cert-verify: true
-  - name: N48 123.121.139.50
-    type: http
-    server: 123.121.139.50
-    port: 8888
-    udp: false
-  - name: N49 114.249.219.234
-    type: http
-    server: 114.249.219.234
-    port: 8888
-    udp: false
-  - name: N50 123.121.139.85
+  - name: N23 123.121.139.85
     type: http
     server: 123.121.139.85
     port: 8888
     udp: false
-  - name: N51 fan.226278.xyz
+  - name: N24 fan.226278.xyz
     type: http
     server: fan.226278.xyz
     port: 443
     udp: false
     tls: true
     skip-cert-verify: true
-  - name: N52 172.67.190.164
+  - name: N25 172.67.190.164
     type: vmess
     server: 172.67.190.164
     port: 443
@@ -335,7 +164,7 @@ proxies:
       headers:
         Host: guanwang.awsno.com
     network: ws
-  - name: N53 213.183.45.23
+  - name: N26 213.183.45.23
     type: vless
     server: 213.183.45.23
     port: 8454
@@ -347,17 +176,12 @@ proxies:
     ws-opts:
       path: /ws
     network: ws
-  - name: N54 114.253.67.30
-    type: http
-    server: 114.253.67.30
-    port: 8888
-    udp: false
-  - name: N55 103.185.48.50
+  - name: N27 103.185.48.50
     type: http
     server: 103.185.48.50
     port: 8080
     udp: false
-  - name: N56 13.141.51.2
+  - name: N28 13.141.51.2
     type: vless
     server: 13.141.51.2
     port: 443
@@ -370,59 +194,44 @@ proxies:
       public-key: UoS8qZ74hP_ECcncCz55lzvlcVss3R7VA0WYZE0YQCY
       short-id: ba2a3dce62b99092
     client-fingerprint: firefox
-  - name: N57 34.65.99.32
+  - name: N29 34.65.99.32
     type: http
     server: 34.65.99.32
     port: 3128
     udp: false
-  - name: N58 185.78.113.230
+  - name: N30 185.78.113.230
     type: http
     server: 185.78.113.230
     port: 81
     udp: false
-  - name: N59 189.51.168.165
-    type: http
-    server: 189.51.168.165
-    port: 999
-    udp: false
-  - name: N60 102.244.78.61
+  - name: N31 102.244.78.61
     type: http
     server: 102.244.78.61
     port: 8086
     udp: false
-  - name: N61 111.192.19.3
-    type: http
-    server: 111.192.19.3
-    port: 8888
-    udp: false
-  - name: N62 114.246.201.27
-    type: http
-    server: 114.246.201.27
-    port: 8888
-    udp: false
-  - name: N63 202.47.189.15
+  - name: N32 202.47.189.15
     type: http
     server: 202.47.189.15
     port: 1111
     udp: false
-  - name: N64 154.26.192.123
+  - name: N33 154.26.192.123
     type: http
     server: 154.26.192.123
     port: 10988
     udp: false
     username: fQ67Dpe5dU
     password: gs4BXwT6SW
-  - name: N65 103.144.54.71
+  - name: N34 103.144.54.71
     type: http
     server: 103.144.54.71
     port: 8082
     udp: false
-  - name: N66 103.38.101.194
+  - name: N35 103.38.101.194
     type: http
     server: 103.38.101.194
     port: 1111
     udp: false
-  - name: N67 188.225.33.67
+  - name: N36 188.225.33.67
     type: vless
     server: 188.225.33.67
     port: 443
@@ -436,12 +245,12 @@ proxies:
       headers:
         Host: e2.cdnwh.icu
     network: ws
-  - name: N68 157.20.239.237
+  - name: N37 157.20.239.237
     type: http
     server: 157.20.239.237
     port: 9090
     udp: false
-  - name: N69 free.fugui.lol
+  - name: N38 free.fugui.lol
     type: vless
     server: free.fugui.lol
     port: 51283
@@ -455,19 +264,19 @@ proxies:
       public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
       short-id: fa514b83
     client-fingerprint: chrome
-  - name: N70 103.109.173.171
+  - name: N39 103.109.173.171
     type: http
     server: 103.109.173.171
     port: 80
     udp: false
-  - name: N71 fan.365747.xyz
+  - name: N40 fan.365747.xyz
     type: http
     server: fan.365747.xyz
     port: 443
     udp: false
     tls: true
     skip-cert-verify: true
-  - name: N72 twmoon1-cdn-route.couldflare-cdn.com
+  - name: N41 twmoon1-cdn-route.couldflare-cdn.com
     type: http
     server: twmoon1-cdn-route.couldflare-cdn.com
     port: 1443
@@ -476,88 +285,76 @@ proxies:
     password: mrwdfNTD8M79LCukCieldrqZWqs=
     tls: true
     skip-cert-verify: true
-  - name: N73 147.161.246.34
+  - name: N42 141.94.22.37
     type: http
-    server: 147.161.246.34
-    port: 12327
+    server: 141.94.22.37
+    port: 3128
     udp: false
-  - name: N74 138.199.35.203
+  - name: N43 111.192.60.106
     type: http
-    server: 138.199.35.203
-    port: 9002
+    server: 111.192.60.106
+    port: 8888
     udp: false
-    tls: true
-    skip-cert-verify: true
-  - name: N75 138.199.35.200
+  - name: N44 114.244.213.90
     type: http
-    server: 138.199.35.200
-    port: 9002
+    server: 114.244.213.90
+    port: 8888
     udp: false
-    tls: true
-    skip-cert-verify: true
-  - name: N76 138.199.35.204
+  - name: N45 45.155.226.177
     type: http
-    server: 138.199.35.204
-    port: 9002
+    server: 45.155.226.177
+    port: 3128
     udp: false
-    tls: true
-    skip-cert-verify: true
-  - name: N77 138.199.35.205
-    type: http
-    server: 138.199.35.205
-    port: 9002
-    udp: false
-    tls: true
-    skip-cert-verify: true
-  - name: N78 138.199.35.220
-    type: http
-    server: 138.199.35.220
-    port: 9002
-    udp: false
-    tls: true
-    skip-cert-verify: true
-  - name: N79 138.199.35.199
-    type: http
-    server: 138.199.35.199
-    port: 9002
-    udp: false
-    tls: true
-    skip-cert-verify: true
-  - name: N80 138.199.35.219
+  - name: N46 138.199.35.219
     type: http
     server: 138.199.35.219
     port: 9002
     udp: false
     tls: true
     skip-cert-verify: true
-  - name: N81 38.145.220.193
-    type: vless
-    server: 38.145.220.193
-    port: 443
-    uuid: 07a4351f-f5c8-4739-b70a-f76c08c9c9a0
-    udp: true
-    skipCertVerify: true
-    flow: xtls-rprx-vision
-    tls: true
-    servername: www.cloudflare.com
-    reality-opts:
-      public-key: vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY
-      short-id: 446efed1ff571486
-    client-fingerprint: chrome
-  - name: N82 15.204.247.244
-    type: ss
-    server: 15.204.247.244
-    port: 443
-    cipher: aes-256-gcm
-    password: pKEW8JPByTVTLtM
-    udp: true
-  - name: N83 138.199.35.201
+  - name: N47 138.199.35.201
     type: http
     server: 138.199.35.201
     port: 9002
     udp: false
     tls: true
     skip-cert-verify: true
+  - name: N48 138.199.35.213
+    type: http
+    server: 138.199.35.213
+    port: 9002
+    udp: false
+    tls: true
+    skip-cert-verify: true
+  - name: N49 138.199.35.214
+    type: http
+    server: 138.199.35.214
+    port: 9002
+    udp: false
+    tls: true
+    skip-cert-verify: true
+  - name: N50 185.18.250.2
+    type: vless
+    server: 185.18.250.2
+    port: 443
+    uuid: c07a5829-7555-48ac-a08a-0799332b32e1
+    udp: true
+    skipCertVerify: true
+    tls: true
+    servername: worker3.kexaxik407.workers.dev
+    ws-opts:
+      path: /
+      headers:
+        Host: worker3.kexaxik407.workers.dev
+    network: ws
+  - name: N51 tzoa.fun
+    type: http
+    server: tzoa.fun
+    port: 443
+    udp: false
+    tls: true
+    skip-cert-verify: true
+    sni: tzoa.fun
 proxy-groups:
   - name: 节点选择
     type: select
@@ -567,86 +364,54 @@ proxy-groups:
       - N01 202.50.253.27
       - N02 123.121.120.25
       - N03 202.50.253.81
-      - "N04 2a14:7586:6109:1::a125"
-      - N05 4.144.146.21
-      - N06 124.64.9.117
-      - N07 114.244.212.147
-      - N08 123.121.121.123
-      - N09 141.94.22.37
-      - N10 160.25.196.30
-      - "N11 2a0e:97c0:3f0:1::598"
-      - N12 5d0319t.nl7.h1clayd.click
-      - N13 114.246.207.179
-      - N14 183.106.215.208
-      - N15 121.169.46.116
-      - N16 111.192.60.106
-      - N17 111.201.98.99
-      - N18 114.249.231.192
-      - N19 123.121.130.181
-      - N20 123.121.135.227
-      - N21 123.115.235.98
-      - N22 usgp1-cdn-route.couldflare-cdn.com
-      - N23 114.249.211.7
-      - N24 114.244.213.90
-      - N25 179.253.66.78
-      - N26 111.192.21.154
-      - N27 45.155.226.177
-      - N28 34.105.252.3
-      - N29 43.99.60.244
-      - N30 114.249.231.103
-      - N31 222.128.169.173
-      - N32 20.98.234.24
-      - N33 114.246.207.138
-      - N34 114.249.234.70
-      - N35 114.249.221.91
-      - N36 114.246.192.104
-      - N37 xray-dmr3b3hy-calm-maple-7.cloady.io
-      - N38 124.128.149.84
-      - N39 111.192.28.24
-      - N40 123.121.142.252
-      - N41 103.176.97.195
-      - N42 47.111.78.144
-      - N43 77.67.18.110
-      - N44 114.249.232.231
-      - N45 165.99.192.105
-      - N46 103.162.17.203
-      - N47 fan.596189.xyz
-      - N48 123.121.139.50
-      - N49 114.249.219.234
-      - N50 123.121.139.85
-      - N51 fan.226278.xyz
-      - N52 172.67.190.164
-      - N53 213.183.45.23
-      - N54 114.253.67.30
-      - N55 103.185.48.50
-      - N56 13.141.51.2
-      - N57 34.65.99.32
-      - N58 185.78.113.230
-      - N59 189.51.168.165
-      - N60 102.244.78.61
-      - N61 111.192.19.3
-      - N62 114.246.201.27
-      - N63 202.47.189.15
-      - N64 154.26.192.123
-      - N65 103.144.54.71
-      - N66 103.38.101.194
-      - N67 188.225.33.67
-      - N68 157.20.239.237
-      - N69 free.fugui.lol
-      - N70 103.109.173.171
-      - N71 fan.365747.xyz
-      - N72 twmoon1-cdn-route.couldflare-cdn.com
-      - N73 147.161.246.34
-      - N74 138.199.35.203
-      - N75 138.199.35.200
-      - N76 138.199.35.204
-      - N77 138.199.35.205
-      - N78 138.199.35.220
-      - N79 138.199.35.199
-      - N80 138.199.35.219
-      - N81 38.145.220.193
-      - N82 15.204.247.244
-      - N83 138.199.35.201
+      - N04 4.144.146.21
+      - N05 124.64.9.117
+      - N06 160.25.196.30
+      - N07 5d0319t.nl7.h1clayd.click
+      - N08 183.106.215.208
+      - N09 121.169.46.116
+      - N10 123.121.130.181
+      - N11 usgp1-cdn-route.couldflare-cdn.com
+      - N12 114.249.211.7
+      - N13 179.253.66.78
+      - N14 34.105.252.3
+      - N15 114.249.234.70
+      - N16 xray-dmr3b3hy-calm-maple-7.cloady.io
+      - N17 124.128.149.84
+      - N18 111.192.28.24
+      - N19 123.121.142.252
+      - N20 103.176.97.195
+      - N21 103.162.17.203
+      - N22 fan.596189.xyz
+      - N23 123.121.139.85
+      - N24 fan.226278.xyz
+      - N25 172.67.190.164
+      - N26 213.183.45.23
+      - N27 103.185.48.50
+      - N28 13.141.51.2
+      - N29 34.65.99.32
+      - N30 185.78.113.230
+      - N31 102.244.78.61
+      - N32 202.47.189.15
+      - N33 154.26.192.123
+      - N34 103.144.54.71
+      - N35 103.38.101.194
+      - N36 188.225.33.67
+      - N37 157.20.239.237
+      - N38 free.fugui.lol
+      - N39 103.109.173.171
+      - N40 fan.365747.xyz
+      - N41 twmoon1-cdn-route.couldflare-cdn.com
+      - N42 141.94.22.37
+      - N43 111.192.60.106
+      - N44 114.244.213.90
+      - N45 45.155.226.177
+      - N46 138.199.35.219
+      - N47 138.199.35.201
+      - N48 138.199.35.213
+      - N49 138.199.35.214
+      - N50 185.18.250.2
+      - N51 tzoa.fun
   - name: 自动选择
     type: url-test
     url: "https://www.gstatic.com/generate_204"
@@ -655,21 +420,16 @@ proxy-groups:
     proxies:
       - N01 202.50.253.27
       - N03 202.50.253.81
-      - "N04 2a14:7586:6109:1::a125"
-      - "N11 2a0e:97c0:3f0:1::598"
-      - N12 5d0319t.nl7.h1clayd.click
-      - N14 183.106.215.208
-      - N15 121.169.46.116
-      - N37 xray-dmr3b3hy-calm-maple-7.cloady.io
-      - N42 47.111.78.144
-      - N43 77.67.18.110
-      - N52 172.67.190.164
-      - N53 213.183.45.23
-      - N56 13.141.51.2
-      - N67 188.225.33.67
-      - N69 free.fugui.lol
-      - N81 38.145.220.193
-      - N82 15.204.247.244
+      - N07 5d0319t.nl7.h1clayd.click
+      - N08 183.106.215.208
+      - N09 121.169.46.116
+      - N16 xray-dmr3b3hy-calm-maple-7.cloady.io
+      - N25 172.67.190.164
+      - N26 213.183.45.23
+      - N28 13.141.51.2
+      - N36 188.225.33.67
+      - N38 free.fugui.lol
+      - N50 185.18.250.2
   - name: ③ 免费池
     type: fallback
     url: "https://www.gstatic.com/generate_204"
@@ -678,86 +438,54 @@ proxy-groups:
       - N01 202.50.253.27
       - N02 123.121.120.25
       - N03 202.50.253.81
-      - "N04 2a14:7586:6109:1::a125"
-      - N05 4.144.146.21
-      - N06 124.64.9.117
-      - N07 114.244.212.147
-      - N08 123.121.121.123
-      - N09 141.94.22.37
-      - N10 160.25.196.30
-      - "N11 2a0e:97c0:3f0:1::598"
-      - N12 5d0319t.nl7.h1clayd.click
-      - N13 114.246.207.179
-      - N14 183.106.215.208
-      - N15 121.169.46.116
-      - N16 111.192.60.106
-      - N17 111.201.98.99
-      - N18 114.249.231.192
-      - N19 123.121.130.181
-      - N20 123.121.135.227
-      - N21 123.115.235.98
-      - N22 usgp1-cdn-route.couldflare-cdn.com
-      - N23 114.249.211.7
-      - N24 114.244.213.90
-      - N25 179.253.66.78
-      - N26 111.192.21.154
-      - N27 45.155.226.177
-      - N28 34.105.252.3
-      - N29 43.99.60.244
-      - N30 114.249.231.103
-      - N31 222.128.169.173
-      - N32 20.98.234.24
-      - N33 114.246.207.138
-      - N34 114.249.234.70
-      - N35 114.249.221.91
-      - N36 114.246.192.104
-      - N37 xray-dmr3b3hy-calm-maple-7.cloady.io
-      - N38 124.128.149.84
-      - N39 111.192.28.24
-      - N40 123.121.142.252
-      - N41 103.176.97.195
-      - N42 47.111.78.144
-      - N43 77.67.18.110
-      - N44 114.249.232.231
-      - N45 165.99.192.105
-      - N46 103.162.17.203
-      - N47 fan.596189.xyz
-      - N48 123.121.139.50
-      - N49 114.249.219.234
-      - N50 123.121.139.85
-      - N51 fan.226278.xyz
-      - N52 172.67.190.164
-      - N53 213.183.45.23
-      - N54 114.253.67.30
-      - N55 103.185.48.50
-      - N56 13.141.51.2
-      - N57 34.65.99.32
-      - N58 185.78.113.230
-      - N59 189.51.168.165
-      - N60 102.244.78.61
-      - N61 111.192.19.3
-      - N62 114.246.201.27
-      - N63 202.47.189.15
-      - N64 154.26.192.123
-      - N65 103.144.54.71
-      - N66 103.38.101.194
-      - N67 188.225.33.67
-      - N68 157.20.239.237
-      - N69 free.fugui.lol
-      - N70 103.109.173.171
-      - N71 fan.365747.xyz
-      - N72 twmoon1-cdn-route.couldflare-cdn.com
-      - N73 147.161.246.34
-      - N74 138.199.35.203
-      - N75 138.199.35.200
-      - N76 138.199.35.204
-      - N77 138.199.35.205
-      - N78 138.199.35.220
-      - N79 138.199.35.199
-      - N80 138.199.35.219
-      - N81 38.145.220.193
-      - N82 15.204.247.244
-      - N83 138.199.35.201
+      - N04 4.144.146.21
+      - N05 124.64.9.117
+      - N06 160.25.196.30
+      - N07 5d0319t.nl7.h1clayd.click
+      - N08 183.106.215.208
+      - N09 121.169.46.116
+      - N10 123.121.130.181
+      - N11 usgp1-cdn-route.couldflare-cdn.com
+      - N12 114.249.211.7
+      - N13 179.253.66.78
+      - N14 34.105.252.3
+      - N15 114.249.234.70
+      - N16 xray-dmr3b3hy-calm-maple-7.cloady.io
+      - N17 124.128.149.84
+      - N18 111.192.28.24
+      - N19 123.121.142.252
+      - N20 103.176.97.195
+      - N21 103.162.17.203
+      - N22 fan.596189.xyz
+      - N23 123.121.139.85
+      - N24 fan.226278.xyz
+      - N25 172.67.190.164
+      - N26 213.183.45.23
+      - N27 103.185.48.50
+      - N28 13.141.51.2
+      - N29 34.65.99.32
+      - N30 185.78.113.230
+      - N31 102.244.78.61
+      - N32 202.47.189.15
+      - N33 154.26.192.123
+      - N34 103.144.54.71
+      - N35 103.38.101.194
+      - N36 188.225.33.67
+      - N37 157.20.239.237
+      - N38 free.fugui.lol
+      - N39 103.109.173.171
+      - N40 fan.365747.xyz
+      - N41 twmoon1-cdn-route.couldflare-cdn.com
+      - N42 141.94.22.37
+      - N43 111.192.60.106
+      - N44 114.244.213.90
+      - N45 45.155.226.177
+      - N46 138.199.35.219
+      - N47 138.199.35.201
+      - N48 138.199.35.213
+      - N49 138.199.35.214
+      - N50 185.18.250.2
+      - N51 tzoa.fun
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
