@@ -1,4 +1,4 @@
-# nodepool  生成于 2026-11-30 20:01:16 (北京时间)
+# nodepool  生成于 2026-12-01 02:06:43 (北京时间)
 # 节点数 51  (自建 0 / 免费额度 0 / 免费池 51)
 # 节点选择 = select, 下设"自动选择"(url-test, 每 120s 全测一遍, 取延迟最低)
 # 想改成按顺序降级, 在节点选择里切到「③ 免费池」(fallback, 成员相同)
@@ -295,59 +295,21 @@ proxies:
     server: 111.192.60.106
     port: 8888
     udp: false
-  - name: N44 114.244.213.90
-    type: http
-    server: 114.244.213.90
-    port: 8888
-    udp: false
-  - name: N45 45.155.226.177
-    type: http
-    server: 45.155.226.177
-    port: 3128
-    udp: false
-  - name: N46 138.199.35.219
+  - name: N44 138.199.35.219
     type: http
     server: 138.199.35.219
     port: 9002
     udp: false
     tls: true
     skip-cert-verify: true
-  - name: N47 138.199.35.201
-    type: http
-    server: 138.199.35.201
-    port: 9002
-    udp: false
-    tls: true
-    skip-cert-verify: true
-  - name: N48 138.199.35.213
-    type: http
-    server: 138.199.35.213
-    port: 9002
-    udp: false
-    tls: true
-    skip-cert-verify: true
-  - name: N49 138.199.35.214
+  - name: N45 138.199.35.214
     type: http
     server: 138.199.35.214
     port: 9002
     udp: false
     tls: true
     skip-cert-verify: true
-  - name: N50 185.18.250.2
-    type: vless
-    server: 185.18.250.2
-    port: 443
-    uuid: c07a5829-7555-48ac-a08a-0799332b32e1
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: worker3.kexaxik407.workers.dev
-    ws-opts:
-      path: /
-      headers:
-        Host: worker3.kexaxik407.workers.dev
-    network: ws
-  - name: N51 tzoa.fun
+  - name: N46 tzoa.fun
     type: http
     server: tzoa.fun
     port: 443
@@ -355,6 +317,39 @@ proxies:
     tls: true
     skip-cert-verify: true
     sni: tzoa.fun
+  - name: N47 jewelscollecti.icu
+    type: http
+    server: jewelscollecti.icu
+    port: 443
+    udp: false
+    tls: true
+    skip-cert-verify: true
+    sni: jewelscollecti.icu
+  - name: N48 purecambogiasl.live
+    type: http
+    server: purecambogiasl.live
+    port: 443
+    udp: false
+    tls: true
+    skip-cert-verify: true
+    sni: purecambogiasl.live
+  - name: N49 137.31.55.11
+    type: http
+    server: 137.31.55.11
+    port: 9443
+    udp: false
+  - name: N50 137.31.55.11
+    type: http
+    server: 137.31.55.11
+    port: 80
+    udp: false
+  - name: N51 23.230.200.250
+    type: socks5
+    server: 23.230.200.250
+    port: 62000
+    udp: false
+    username: kingstar123
+    password: kingstar123++
 proxy-groups:
   - name: 节点选择
     type: select
@@ -404,14 +399,14 @@ proxy-groups:
       - N41 twmoon1-cdn-route.couldflare-cdn.com
       - N42 141.94.22.37
       - N43 111.192.60.106
-      - N44 114.244.213.90
-      - N45 45.155.226.177
-      - N46 138.199.35.219
-      - N47 138.199.35.201
-      - N48 138.199.35.213
-      - N49 138.199.35.214
-      - N50 185.18.250.2
-      - N51 tzoa.fun
+      - N44 138.199.35.219
+      - N45 138.199.35.214
+      - N46 tzoa.fun
+      - N47 jewelscollecti.icu
+      - N48 purecambogiasl.live
+      - N49 137.31.55.11
+      - N50 137.31.55.11
+      - N51 23.230.200.250
   - name: 自动选择
     type: url-test
     url: "https://www.gstatic.com/generate_204"
@@ -429,7 +424,7 @@ proxy-groups:
       - N28 13.141.51.2
       - N36 188.225.33.67
       - N38 free.fugui.lol
-      - N50 185.18.250.2
+      - N51 23.230.200.250
   - name: ③ 免费池
     type: fallback
     url: "https://www.gstatic.com/generate_204"
@@ -478,14 +473,14 @@ proxy-groups:
       - N41 twmoon1-cdn-route.couldflare-cdn.com
       - N42 141.94.22.37
       - N43 111.192.60.106
-      - N44 114.244.213.90
-      - N45 45.155.226.177
-      - N46 138.199.35.219
-      - N47 138.199.35.201
-      - N48 138.199.35.213
-      - N49 138.199.35.214
-      - N50 185.18.250.2
-      - N51 tzoa.fun
+      - N44 138.199.35.219
+      - N45 138.199.35.214
+      - N46 tzoa.fun
+      - N47 jewelscollecti.icu
+      - N48 purecambogiasl.live
+      - N49 137.31.55.11
+      - N50 137.31.55.11
+      - N51 23.230.200.250
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
