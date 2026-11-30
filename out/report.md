@@ -1,12 +1,12 @@
 # 节点池日报
 
-- 生成时间: 2026-11-29 23:43:02 (UTC)
-- 国内实测: **4492** 条有效 / 共 7567 条, 最新 2026-11-26 22:18 UTC (3.1 天前)
-- 采集去重: **7752** 个
-- 云端延迟存活: **1237** 个 (本轮送多站点复检的)
-- 免筛放行: **593** 个 (http/socks5 + 国内实测已知, 不送云端复检)
-- 复检通过: **109** 个 (送检 1237)
-- 进候选: **633** 个 (109 复检 + 593 免筛)
+- 生成时间: 2026-11-30 03:02:24 (UTC)
+- 国内实测: **4492** 条有效 / 共 7567 条, 最新 2026-11-26 22:18 UTC (3.2 天前)
+- 采集去重: **7768** 个
+- 云端延迟存活: **1622** 个 (本轮送多站点复检的)
+- 免筛放行: **661** 个 (http/socks5 + 国内实测已知, 不送云端复检)
+- 复检通过: **116** 个 (送检 1622)
+- 进候选: **700** 个 (116 复检 + 661 免筛)
 - 历史池: **300** 个 (含 7 天内可用过的)
 - 最终订阅: **83** 个节点
 - 订阅内可用率: **88.0%** (能传数据 73 / 未测后备 10 / 共 83)
@@ -34,7 +34,7 @@
 | 19 | http | 123.121.130.181:8888 | -ms | ✓ 能传数据 | 784 KB/s | extra:raw.githubusercontent.com/http.txt |
 | 20 | http | 123.121.135.227:8888 | -ms | ✓ 能传数据 | 780 KB/s | extra:raw.githubusercontent.com/http.txt |
 | 21 | http | 123.115.235.98:8888 | -ms | ✓ 能传数据 | 751 KB/s | extra:raw.githubusercontent.com/http.txt |
-| 22 | http | usgp1-cdn-route.couldflare-cdn.com:443 | 17ms | ✓ 能传数据 | 709 KB/s | NoMoreWalls |
+| 22 | http | usgp1-cdn-route.couldflare-cdn.com:443 | -ms | ✓ 能传数据 | 709 KB/s | NoMoreWalls |
 | 23 | http | 114.249.211.7:8888 | -ms | ✓ 能传数据 | 692 KB/s | extra:raw.githubusercontent.com/http.txt |
 | 24 | http | 114.244.213.90:8888 | -ms | ✓ 能传数据 | 674 KB/s | extra:raw.githubusercontent.com/http.txt |
 | 25 | http | 179.253.66.78:3128 | -ms | ✓ 能传数据 | 650 KB/s | extra:raw.githubusercontent.com/http.txt |
