@@ -98827,6 +98827,28 @@
  },
  {
   "proto": "vless",
+  "server": "193.202.113.122",
+  "port": 443,
+  "uuid": "6e7074b7-1af9-441d-9e01-2364e3eb8460",
+  "tls": true,
+  "sni": "170.0.0.192.in-addr.arpa",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "65d6SIYIqiX-SN4vx_BnNiQJ8Lnr0HAgUKoT7WgWRgI",
+  "sid": "ee169e93d3c277a1",
+  "utls": "firefox",
+  "reality": true,
+  "name": "filembad-206",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "383f269086ba6633",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "193.227.99.249",
   "port": 443,
   "uuid": "f775978b-6e22-41a8-ae5e-5f9779e6745f",
@@ -110547,6 +110569,28 @@
  },
  {
   "proto": "vless",
+  "server": "91.107.182.189",
+  "port": 993,
+  "uuid": "978d2a58-bd01-4b61-b953-dc8e66728460",
+  "tls": true,
+  "sni": "hw8.iranichergh.com.",
+  "network": "ws",
+  "path": "/",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "canfingV2rayNG-264",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "90f153055370375f",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "91.107.185.86",
   "port": 16893,
   "uuid": "80256d6f-7cd3-4a3a-8df6-2981e52551dc",
@@ -113861,6 +113905,28 @@
  },
  {
   "proto": "vless",
+  "server": "dl4.gooniforoshi.fun",
+  "port": 443,
+  "uuid": "73e08fcb-a0c7-45d0-b55d-f78c903c64a6",
+  "tls": true,
+  "sni": "dl4.gooniforoshi.fun",
+  "network": "ws",
+  "path": "/download.php",
+  "host": "dl4.gooniforoshi.fun",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "",
+  "reality": false,
+  "name": "canfingV2rayNG-218",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "56a91484179280f6",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "docker.1panel.live",
   "port": 2053,
   "name": "荷兰 - 阿姆斯特丹 - Cloudflare, Inc. - 1",
@@ -115183,6 +115249,28 @@
   "fp": "01b5e108252cf2af",
   "sources": [
    "ermaozi"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "html.iranpood.com",
+  "port": 2086,
+  "uuid": "3b715892-8610-4fdc-9086-647b36af5443",
+  "tls": false,
+  "sni": "",
+  "network": "xhttp",
+  "path": "/?ed=2082",
+  "host": "h.cafearen.ir",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "",
+  "reality": false,
+  "name": "canfingV2rayNG-117",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "18ea026f105d3c6d",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -116890,7 +116978,8 @@
   "host": "ov-france1.09vpn.com",
   "fp": "bb64263159b84cf0",
   "sources": [
-   "clashnode"
+   "clashnode",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -125550,7 +125639,8 @@
   "sources": [
    "clashnode",
    "tg:@byxiaoxi→blog",
-   "anaer/Sub"
+   "anaer/Sub",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
