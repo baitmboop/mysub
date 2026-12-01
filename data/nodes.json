@@ -27279,7 +27279,8 @@
    "NoMoreWalls",
    "ermaozi",
    "mahdibland",
-   "xinshoucun"
+   "xinshoucun",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -29727,7 +29728,8 @@
    "ermaozi",
    "mahdibland",
    "xinshoucun",
-   "clashnode"
+   "clashnode",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -37988,7 +37990,8 @@
    "mahdibland",
    "go4sharing/arch",
    "xinshoucun",
-   "clashnode"
+   "clashnode",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -42355,6 +42358,23 @@
   "fp": "ee957af192dd27c5",
   "sources": [
    "Auto_proxy"
+  ]
+ },
+ {
+  "proto": "trojan",
+  "server": "0.0.0.0",
+  "port": 443,
+  "password": "8c77c9ba-92ee-4869-88b3-ab37a57631ac",
+  "sni": "0.0.0.0",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "skipCertVerify": true,
+  "name": "官网 https://一元机场.asia",
+  "source": "tg:@wxdy666→sub",
+  "fp": "3e2028516ce910c8",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -62828,6 +62848,74 @@
  },
  {
   "proto": "trojan",
+  "server": "us1.78b6f218-a566-9905-b660-cd30c9ea0e03.943d1de0.the-best-airport.com",
+  "port": 443,
+  "password": "8c77c9ba-92ee-4869-88b3-ab37a57631ac",
+  "sni": "update.microsoft.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "skipCertVerify": true,
+  "name": "🇺🇸美国 01 | 专线",
+  "source": "tg:@wxdy666→sub",
+  "fp": "9f727cac3aec7815",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "trojan",
+  "server": "us2.78b6f218-a566-9905-b660-cd30c9ea0e03.128e447c.the-best-airport.com",
+  "port": 443,
+  "password": "8c77c9ba-92ee-4869-88b3-ab37a57631ac",
+  "sni": "update.microsoft.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "skipCertVerify": true,
+  "name": "🇺🇸美国 02 | 专线",
+  "source": "tg:@wxdy666→sub",
+  "fp": "2bd04854c9a1d097",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "trojan",
+  "server": "us3.78b6f218-a566-9905-b660-cd30c9ea0e03.c97248df.the-best-airport.com",
+  "port": 443,
+  "password": "8c77c9ba-92ee-4869-88b3-ab37a57631ac",
+  "sni": "update.microsoft.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "skipCertVerify": true,
+  "name": "🇺🇸美国 03 | 专线",
+  "source": "tg:@wxdy666→sub",
+  "fp": "5b3386db966e8798",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "trojan",
+  "server": "us4.78b6f218-a566-9905-b660-cd30c9ea0e03.c6ee644a.the-best-airport.com",
+  "port": 443,
+  "password": "8c77c9ba-92ee-4869-88b3-ab37a57631ac",
+  "sni": "update.microsoft.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "skipCertVerify": true,
+  "name": "🇺🇸美国 04 | 专线",
+  "source": "tg:@wxdy666→sub",
+  "fp": "56cb737bbf53914a",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "trojan",
   "server": "us9.stablep.top",
   "port": 38813,
   "name": "美国 - 費利蒙 - CGI GLOBAL LIMITED - 1",
@@ -63780,6 +63868,138 @@
  },
  {
   "proto": "vless",
+  "server": "0.1127-00.ccwu.cc",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "0.1127-00.ccwu.cc",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 0 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "0953a9ec21748847",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "0.1127-05.ccwu.cc",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "0.1127-05.ccwu.cc",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 0 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "2922ee29b3070a86",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "0.1128-1.ggff.net",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "0.1128-1.ggff.net",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 0 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "3f8fd63335be1eaf",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "0.33-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "0.33-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 0 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "d58092483af2ced1",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "0.55-p1.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "0.55-p1.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 0 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "ef61a5ac1297c347",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "0.66-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "0.66-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 0 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "c92df2968b1503bf",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "1.02o.ccwu.cc",
   "port": 443,
   "uuid": "ec7b8366-7003-4363-802a-9a08494ffc40",
@@ -63818,6 +64038,138 @@
   "name": "xhttp vless TLS H1 HC 🔀 1 IP4/6",
   "source": "tg:@wxdy666→sub",
   "fp": "636f23272853886f",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "1.1127-00.ccwu.cc",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "1.1127-00.ccwu.cc",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 1 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "3bd4d67a26c424a4",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "1.1127-05.ccwu.cc",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "1.1127-05.ccwu.cc",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 1 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "2ad99d0da39d7c40",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "1.1128-1.ggff.net",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "1.1128-1.ggff.net",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 1 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "9c8a1c1f7967f404",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "1.33-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "1.33-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 1 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "86ef67de1880bec9",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "1.55-p1.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "1.55-p1.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 1 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "472dfe55d4872e7f",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "1.66-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "1.66-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 1 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "48154014244d313c",
   "sources": [
    "tg:@wxdy666→sub"
   ]
@@ -69148,6 +69500,28 @@
   "fp": "ce4292fc4976e4eb",
   "sources": [
    "tg:@byxiaoxi→blog"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "144.124.233.38",
+  "port": 443,
+  "uuid": "af6cba8e-e622-401c-9c7f-b35c6df873b3",
+  "tls": true,
+  "sni": "www.hp.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "zIHFpNtKYjBFcy87epOyQ29Fj_oHSTUMNDKU48mch00",
+  "sid": "a1bb1245",
+  "utls": "",
+  "reality": true,
+  "name": "filembad-327",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "fe10b9a3d5a4245a",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -76281,6 +76655,28 @@
  },
  {
   "proto": "vless",
+  "server": "185.32.6.61",
+  "port": 443,
+  "uuid": "0ce122a3-1c91-4cf5-a2cc-67f25e8cb56f",
+  "tls": true,
+  "sni": "dropbox.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "xy8AHr_xZCNqFOuLq_t2fe4oLlrv5iu38uCQ1hUJ40w",
+  "sid": "954c99065465428d",
+  "utls": "firefox",
+  "reality": true,
+  "name": "canfingV2rayNG-100",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "3de1393e1824e518",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "185.66.68.201",
   "port": 8080,
   "name": "🇧🇾BY_8|435KB/s|B007-260618 [3c4f61613ed7]",
@@ -76969,6 +77365,28 @@
   "fp": "1f0a21da67d30dfb",
   "sources": [
    "clashnode"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "188.225.35.83",
+  "port": 443,
+  "uuid": "f7331345-aac5-4e81-b8ac-8b8aa3ee2068",
+  "tls": true,
+  "sni": "pinemetrics.net",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "YZtDA-Mz6GSlPnrhnQkSpzj8TSaGDcMjukrGI_xFg1Y",
+  "sid": "d9c79602",
+  "utls": "ios",
+  "reality": true,
+  "name": "canfingV2rayNG-413",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "ccecf5d36beb9a03",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -77895,6 +78313,28 @@
  },
  {
   "proto": "vless",
+  "server": "195.252.179.2",
+  "port": 443,
+  "uuid": "96fac39f-4287-0004-b0f9-5f72749d3b87",
+  "tls": true,
+  "sni": "key-master-saver.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY",
+  "sid": "1c3e8241a8743df9",
+  "utls": "",
+  "reality": true,
+  "name": "filembad-285",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "fdf824e78c66b45f",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "195.72.166.251",
   "port": 443,
   "uuid": "64c05afc-ce81-4ba0-b697-afa04da1427e",
@@ -78728,6 +79168,72 @@
  },
  {
   "proto": "vless",
+  "server": "2.1127-00.ccwu.cc",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "2.1127-00.ccwu.cc",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 2 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "2cf4a777bf46056d",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "2.1127-05.ccwu.cc",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "2.1127-05.ccwu.cc",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 2 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "392846b02b0d5091",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "2.1128-1.ggff.net",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "2.1128-1.ggff.net",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 2 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "0f8071b01f6f90e3",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "2.152.87.3",
   "port": 2053,
   "uuid": "c749851d-0872-5c91-9454-42e3519ec1e8",
@@ -78855,6 +79361,50 @@
  },
  {
   "proto": "vless",
+  "server": "2.33-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "2.33-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 2 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "e6a23d1cb9e47958",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "2.55-p1.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "2.55-p1.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 2 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "a9c85251c066b2c0",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "2.56.120.58",
   "port": 443,
   "uuid": "5c9c01b2-91dd-44d9-90de-318e9c94308d",
@@ -78937,6 +79487,28 @@
   "fp": "1f149f174b7da0e7",
   "sources": [
    "ermaozi"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "2.66-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "2.66-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 2 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "2d1d8c1156c3f4d0",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -80924,6 +81496,72 @@
  },
  {
   "proto": "vless",
+  "server": "3.1127-00.ccwu.cc",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "3.1127-00.ccwu.cc",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 3 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "01de97de1c3c0c17",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "3.1127-05.ccwu.cc",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "3.1127-05.ccwu.cc",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 3 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "0efa37a800172fbd",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "3.1128-1.ggff.net",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "3.1128-1.ggff.net",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 3 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "0450fd9d336c4a34",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "3.170.185.91",
   "port": 80,
   "name": "🇺🇸_US美國丨yoyapai.com (2)",
@@ -80957,6 +81595,72 @@
   "sources": [
    "clashnode",
    "tg:@byxiaoxi→blog"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "3.33-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "3.33-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 3 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "4c3db0d5abab3287",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "3.55-p1.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "3.55-p1.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 3 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "ec85e20a14100572",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "3.66-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "3.66-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 3 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "5f3016a5a4189ec8",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -81822,6 +82526,138 @@
   "name": "xhttp vless TLS H1 HC 🔀 4 IP4/6",
   "source": "tg:@wxdy666→sub",
   "fp": "0e8d35d5b9d05d18",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "4.1127-00.ccwu.cc",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "4.1127-00.ccwu.cc",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 4 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "4a6dc0822d98a978",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "4.1127-05.ccwu.cc",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "4.1127-05.ccwu.cc",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 4 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "75c325c1ac7faf7e",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "4.1128-1.ggff.net",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "4.1128-1.ggff.net",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 4 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "b52326e74a9f6a65",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "4.33-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "4.33-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 4 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "b8c509ececa8bc2e",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "4.55-p1.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "4.55-p1.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 4 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "0c594e4567b39491",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "4.66-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "4.66-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 4 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "b5aa04ffae3b596b",
   "sources": [
    "tg:@wxdy666→sub"
   ]
@@ -83792,6 +84628,72 @@
  },
  {
   "proto": "vless",
+  "server": "5.1127-00.ccwu.cc",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "5.1127-00.ccwu.cc",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 5 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "b3ffb43c734e6aea",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "5.1127-05.ccwu.cc",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "5.1127-05.ccwu.cc",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 5 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "9cb5d580c8d09529",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "5.1128-1.ggff.net",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "5.1128-1.ggff.net",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 5 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "85e5f53e201e2845",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "5.157.30.3",
   "port": 8443,
   "name": "🇮🇪IE_9|712KB/s|B004-260618 [00e7278e7107]",
@@ -83934,6 +84836,28 @@
  },
  {
   "proto": "vless",
+  "server": "5.33-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "5.33-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 5 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "dfcdc8713578cd17",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "5.34.177.164",
   "port": 443,
   "uuid": "ca678d26-5435-4d13-b378-06c4c3b070ff",
@@ -83953,6 +84877,50 @@
   "sources": [
    "NoMoreWalls",
    "ermaozi"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "5.55-p1.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "5.55-p1.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 5 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "37881dbfc8264ab1",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "5.66-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "5.66-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 5 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "d46efa8568213d12",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -84662,7 +85630,8 @@
   "source": "tg:@byxiaoxi→blog",
   "fp": "c079027a066d3d0d",
   "sources": [
-   "tg:@byxiaoxi→blog"
+   "tg:@byxiaoxi→blog",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -85581,6 +86550,138 @@
  },
  {
   "proto": "vless",
+  "server": "6.1127-00.ccwu.cc",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "6.1127-00.ccwu.cc",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 6 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "790674b380e95fb4",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "6.1127-05.ccwu.cc",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "6.1127-05.ccwu.cc",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 6 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "d73c23dda8eb7ded",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "6.1128-1.ggff.net",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "6.1128-1.ggff.net",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 6 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "47fb8341c562194d",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "6.33-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "6.33-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 6 IP4",
+  "source": "tg:@wxdy666→sub",
+  "fp": "8d276c8d9c56d4b9",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "6.55-p1.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "6.55-p1.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 6 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "e344b0635f4cc6b2",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "6.66-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "6.66-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 6 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "6dcecddcf9c186d6",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "61.220.41.143",
   "port": 36633,
   "uuid": "2cd6ed0f-636e-4e6c-9449-5a263d7a0fa5",
@@ -86261,6 +87362,138 @@
  },
  {
   "proto": "vless",
+  "server": "7.1127-00.ccwu.cc",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "7.1127-00.ccwu.cc",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 7 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "adfc708e9192484d",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "7.1127-05.ccwu.cc",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "7.1127-05.ccwu.cc",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 7 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "8f57df96fcd22ad4",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "7.1128-1.ggff.net",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "7.1128-1.ggff.net",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 7 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "01e3e63a7b8f95e8",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "7.33-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "7.33-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 7 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "43ba53d2f61165b2",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "7.55-p1.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "7.55-p1.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 7 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "9f0e041e54d2f1bb",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "7.66-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "7.66-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 7 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "881d1d6fac82b6f5",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "72.56.238.135",
   "port": 443,
   "uuid": "749b1c56-e658-4bf5-94bd-5c3286a4aed1",
@@ -86637,6 +87870,72 @@
  },
  {
   "proto": "vless",
+  "server": "8.1127-00.ccwu.cc",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "8.1127-00.ccwu.cc",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 8 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "a02c854ebfbf0bee",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "8.1127-05.ccwu.cc",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "8.1127-05.ccwu.cc",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 8 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "f1e2559b5be2def0",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "8.1128-1.ggff.net",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "8.1128-1.ggff.net",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 8 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "4a8a10aba6ca0807",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "8.210.119.191",
   "port": 81,
   "uuid": "2cd6ed0f-636e-4e6c-9449-5a263d7a0fa5",
@@ -86746,6 +88045,28 @@
  },
  {
   "proto": "vless",
+  "server": "8.33-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "8.33-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 8 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "a33ef8ea81957b09",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "8.35.211.188",
   "port": 8443,
   "name": "🇫🇷FR_157|2.7MB/s|A004-260618 [4d426e05fdc0]",
@@ -86818,6 +88139,28 @@
   "fp": "bf3fb3ff6167ab2b",
   "sources": [
    "clashnode"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "8.55-p1.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "8.55-p1.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 8 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "4315a8bdefeeacc4",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -86932,6 +88275,28 @@
   "fp": "3165f9cf02973270",
   "sources": [
    "clashnode"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "8.66-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "8.66-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 8 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "61e63afeb9ebc83a",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -87292,7 +88657,8 @@
   "source": "tg:@oneclickvpnkeys",
   "fp": "78eae9497dd02d4b",
   "sources": [
-   "tg:@oneclickvpnkeys"
+   "tg:@oneclickvpnkeys",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -88084,6 +89450,160 @@
   "fp": "0ad2cfb64524eb5c",
   "sources": [
    "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "9.1127-00.ccwu.cc",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "9.1127-00.ccwu.cc",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 9 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "a7f480b1d40b4d91",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "9.1127-05.ccwu.cc",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "9.1127-05.ccwu.cc",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 9 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "5b40488d32b399ea",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "9.1128-1.ggff.net",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "9.1128-1.ggff.net",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 9 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "7b27d45f0afcdf0c",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "9.33-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "9.33-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 9 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "61a679ee495ba4fb",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "9.55-p1.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "9.55-p1.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 9 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "950ff21cb7d08bf4",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "9.66-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "9.66-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 9 IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "f11297510fbdf946",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "91.107.182.189",
+  "port": 993,
+  "uuid": "978d2a58-bd01-4b61-b953-dc8e66728460",
+  "tls": true,
+  "sni": "hw8.iranichergh.com.",
+  "network": "ws",
+  "path": "/",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "canfingV2rayNG-289",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "90f153055370375f",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -89046,6 +90566,50 @@
  },
  {
   "proto": "vless",
+  "server": "a.55-p1.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "a.55-p1.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 a IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "3e127f2cb37f5474",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "a.66-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "a.66-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 a IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "aa1d6e820dbe34b1",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "a2.arshia-nova.ir",
   "port": 443,
   "name": "🇺🇸_US_美国->🇫🇮_FI_芬兰",
@@ -89148,6 +90712,72 @@
  },
  {
   "proto": "vless",
+  "server": "aa.1127-00.ccwu.cc",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "aa.1127-00.ccwu.cc",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 aa IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "e260e006bf8a3998",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "aa.55-p1.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "aa.55-p1.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 aa IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "9650bee230d17cb7",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "aa.66-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "aa.66-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 aa IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "a88905ae59c17c07",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "aaa.02o.ccwu.cc",
   "port": 443,
   "uuid": "ec7b8366-7003-4363-802a-9a08494ffc40",
@@ -89164,6 +90794,94 @@
   "name": "xhttp vless TLS H1 HC 🔀 aaa IP4/6",
   "source": "tg:@wxdy666→sub",
   "fp": "c9834738e38b1189",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "aaa.55-p1.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "aaa.55-p1.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 aaa IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "f4c80a3aea113aed",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "aaa.66-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "aaa.66-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 aaa IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "f7264e69a693aec1",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "aaaa.55-p1.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "aaaa.55-p1.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 aaaa IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "48afade3448dc2f5",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "aaaa.66-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "aaaa.66-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 aaaa IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "20516c0b92650290",
   "sources": [
    "tg:@wxdy666→sub"
   ]
@@ -89192,6 +90910,50 @@
  },
  {
   "proto": "vless",
+  "server": "aaaaa.55-p1.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "aaaaa.55-p1.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 aaaaa IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "7268425a22dd0553",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "aaaaa.66-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "aaaaa.66-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless ➡️ aaaaa IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "40d17e469306ceed",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "aaaaaa.02o.ccwu.cc",
   "port": 443,
   "uuid": "ec7b8366-7003-4363-802a-9a08494ffc40",
@@ -89208,6 +90970,160 @@
   "name": "xhttp vless TLS H1 HC 🔀 aaaaaa IP4/6",
   "source": "tg:@wxdy666→sub",
   "fp": "b3a7e1b98ef37055",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "aaaaaa.55-p1.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "aaaaaa.55-p1.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 aaaaaa IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "e6110a8c6bdad7c6",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "aaaaaa.66-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "aaaaaa.66-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 aaaaaa IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "ae2206ca02f26a22",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "aaaaaaa.55-p1.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "aaaaaaa.55-p1.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 aaaaaaa IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "f39f7e9c54d733a4",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "aaaaaaa.66-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "aaaaaaa.66-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 aaaaaaa IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "b4c5706ccd069a42",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "aaaaaaaa.1127-00.ccwu.cc",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "aaaaaaaa.1127-00.ccwu.cc",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 aaaaaaaa IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "bb39f60acd6a7654",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "aaaaaaaa.55-p1.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "aaaaaaaa.55-p1.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 aaaaaaaa IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "1f5b1e13338d33fa",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "aaaaaaaa.66-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "aaaaaaaa.66-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 aaaaaaaa IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "de1e8a95a5626750",
   "sources": [
    "tg:@wxdy666→sub"
   ]
@@ -89666,6 +91582,28 @@
  },
  {
   "proto": "vless",
+  "server": "c.1128-1.ggff.net",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "c.1128-1.ggff.net",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 c IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "0c1896d8c5ba245c",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "c20s5.portablesubmarines.com",
   "port": 443,
   "name": "🇳🇱NL荷兰丨yoyapai.com (3)",
@@ -89682,6 +91620,160 @@
   "fp": "8839b9eb06cde63d",
   "sources": [
    "clashnode"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "cc.1128-1.ggff.net",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "cc.1128-1.ggff.net",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 cc IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "3cc91bfee0239121",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "ccc.1128-1.ggff.net",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "ccc.1128-1.ggff.net",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 ccc IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "52e7fb9805caf9de",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "cccc.1128-1.ggff.net",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "cccc.1128-1.ggff.net",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 cccc IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "febd646cb15abd88",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "ccccc.1128-1.ggff.net",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "ccccc.1128-1.ggff.net",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 ccccc IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "3e5b3fb2496ea2cc",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "cccccc.1128-1.ggff.net",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "cccccc.1128-1.ggff.net",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 cccccc IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "9b242f56affe692f",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "ccccccc.1128-1.ggff.net",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "ccccccc.1128-1.ggff.net",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 ccccccc IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "88fb4474b0ffc02e",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "cccccccc.1128-1.ggff.net",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "cccccccc.1128-1.ggff.net",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 cccccccc IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "81506626e5f88e84",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -93770,6 +95862,28 @@
  },
  {
   "proto": "vless",
+  "server": "h.0000-08.ccwu.cc",
+  "port": 443,
+  "uuid": "ec7b8366-7003-4363-802a-9a08494ffc40",
+  "tls": true,
+  "sni": "h.0000-08.ccwu.cc",
+  "network": "xhttp",
+  "path": "/EvWssEcPbZoQUZQQrOeEycl",
+  "host": "h.0000-08.ccwu.cc",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "android",
+  "reality": false,
+  "name": "xhttp vless TLS H1 🔀 h IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "8d570a17d6fc203b",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "harbor.gerqix.online",
   "port": 443,
   "uuid": "749b1c56-e658-4bf5-94bd-5c3286a4aed1",
@@ -93830,6 +95944,226 @@
  },
  {
   "proto": "vless",
+  "server": "hh.0000-08.ccwu.cc",
+  "port": 443,
+  "uuid": "ec7b8366-7003-4363-802a-9a08494ffc40",
+  "tls": true,
+  "sni": "hh.0000-08.ccwu.cc",
+  "network": "xhttp",
+  "path": "/EvWssEcPbZoQUZQQrOeEycl",
+  "host": "hh.0000-08.ccwu.cc",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "android",
+  "reality": false,
+  "name": "xhttp vless TLS H1 🔀 hh IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "b0cfbc4c6bcd74c9",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "hhh.0000-08.ccwu.cc",
+  "port": 443,
+  "uuid": "ec7b8366-7003-4363-802a-9a08494ffc40",
+  "tls": true,
+  "sni": "hhh.0000-08.ccwu.cc",
+  "network": "xhttp",
+  "path": "/EvWssEcPbZoQUZQQrOeEycl",
+  "host": "hhh.0000-08.ccwu.cc",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "android",
+  "reality": false,
+  "name": "xhttp vless TLS H1 🔀 hhh IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "20fc802419cda1ef",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "hhhh.0000-08.ccwu.cc",
+  "port": 443,
+  "uuid": "ec7b8366-7003-4363-802a-9a08494ffc40",
+  "tls": true,
+  "sni": "hhhh.0000-08.ccwu.cc",
+  "network": "xhttp",
+  "path": "/EvWssEcPbZoQUZQQrOeEycl",
+  "host": "hhhh.0000-08.ccwu.cc",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "android",
+  "reality": false,
+  "name": "xhttp vless TLS H1 🔀 hhhh IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "ecd08d186f1fe96b",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "hhhhh.0000-08.ccwu.cc",
+  "port": 443,
+  "uuid": "ec7b8366-7003-4363-802a-9a08494ffc40",
+  "tls": true,
+  "sni": "hhhhh.0000-08.ccwu.cc",
+  "network": "xhttp",
+  "path": "/EvWssEcPbZoQUZQQrOeEycl",
+  "host": "hhhhh.0000-08.ccwu.cc",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "android",
+  "reality": false,
+  "name": "xhttp vless TLS H1 🔀 hhhhh IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "c0acb962ae4359f5",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "hhhhhh.0000-08.ccwu.cc",
+  "port": 443,
+  "uuid": "ec7b8366-7003-4363-802a-9a08494ffc40",
+  "tls": true,
+  "sni": "hhhhhh.0000-08.ccwu.cc",
+  "network": "xhttp",
+  "path": "/EvWssEcPbZoQUZQQrOeEycl",
+  "host": "hhhhhh.0000-08.ccwu.cc",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "android",
+  "reality": false,
+  "name": "xhttp vless TLS H1 🔀 hhhhhh IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "1fa3e98df27a4397",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "hhhhhhh.0000-08.ccwu.cc",
+  "port": 443,
+  "uuid": "ec7b8366-7003-4363-802a-9a08494ffc40",
+  "tls": true,
+  "sni": "hhhhhhh.0000-08.ccwu.cc",
+  "network": "xhttp",
+  "path": "/EvWssEcPbZoQUZQQrOeEycl",
+  "host": "hhhhhhh.0000-08.ccwu.cc",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "android",
+  "reality": false,
+  "name": "xhttp vless TLS H1 🔀 hhhhhhh IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "9f7ff01a0a133e1b",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "hhhhhhhh.0000-08.ccwu.cc",
+  "port": 443,
+  "uuid": "ec7b8366-7003-4363-802a-9a08494ffc40",
+  "tls": true,
+  "sni": "hhhhhhhh.0000-08.ccwu.cc",
+  "network": "xhttp",
+  "path": "/EvWssEcPbZoQUZQQrOeEycl",
+  "host": "hhhhhhhh.0000-08.ccwu.cc",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "android",
+  "reality": false,
+  "name": "xhttp vless TLS H1 🔀 hhhhhhhh IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "5abacffa63f75de4",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "hk1.78b6f218-a566-9905-b660-cd30c9ea0e03.2e9a3c7d.the-best-airport.com",
+  "port": 443,
+  "uuid": "8c77c9ba-92ee-4869-88b3-ab37a57631ac",
+  "tls": true,
+  "sni": "baidu.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "",
+  "sid": "",
+  "utls": "",
+  "reality": false,
+  "name": "🇭🇰香港 01 | 高级专线",
+  "source": "tg:@wxdy666→sub",
+  "fp": "23820e0ab955a10d",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "hk2.78b6f218-a566-9905-b660-cd30c9ea0e03.f09a5376.the-best-airport.com",
+  "port": 443,
+  "uuid": "8c77c9ba-92ee-4869-88b3-ab37a57631ac",
+  "tls": true,
+  "sni": "baidu.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "",
+  "sid": "",
+  "utls": "",
+  "reality": false,
+  "name": "🇭🇰香港 02 | 高级专线",
+  "source": "tg:@wxdy666→sub",
+  "fp": "61cfe3d03f276ad4",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "hk3.78b6f218-a566-9905-b660-cd30c9ea0e03.fec87cb9.the-best-airport.com",
+  "port": 443,
+  "uuid": "8c77c9ba-92ee-4869-88b3-ab37a57631ac",
+  "tls": true,
+  "sni": "baidu.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "",
+  "sid": "",
+  "utls": "",
+  "reality": false,
+  "name": "🇭🇰香港 03 | 高级专线",
+  "source": "tg:@wxdy666→sub",
+  "fp": "a40bdf26074ee785",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "hk3.wawojk.dpdns.org",
   "port": 51314,
   "uuid": "affd72c9-0870-4c92-b6e5-af7d0e06313e",
@@ -93848,6 +96182,28 @@
   "fp": "0c23d6d1301c0971",
   "sources": [
    "tg:@byxiaoxi→blog"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "hk4.78b6f218-a566-9905-b660-cd30c9ea0e03.8a355f80.the-best-airport.com",
+  "port": 443,
+  "uuid": "8c77c9ba-92ee-4869-88b3-ab37a57631ac",
+  "tls": true,
+  "sni": "baidu.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "",
+  "sid": "",
+  "utls": "",
+  "reality": false,
+  "name": "🇭🇰香港 04 | 高级专线",
+  "source": "tg:@wxdy666→sub",
+  "fp": "716c440d45d82ebe",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -93884,6 +96240,28 @@
   "fp": "c46bd9cdf11993cf",
   "sources": [
    "clashnode"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "hyst.purplrose.ir",
+  "port": 8443,
+  "uuid": "5e042049-f74d-4ccc-a3ac-db27bca2ce99",
+  "tls": true,
+  "sni": "bastani.purplrose.ir",
+  "network": "ws",
+  "path": "",
+  "host": "bastani.purplrose.ir",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "random",
+  "reality": false,
+  "name": "canfingV2rayNG-213",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "50100d7052bff4ad",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -94168,6 +96546,72 @@
  },
  {
   "proto": "vless",
+  "server": "jp1.78b6f218-a566-9905-b660-cd30c9ea0e03.2516ef7d.the-best-airport.com",
+  "port": 443,
+  "uuid": "8c77c9ba-92ee-4869-88b3-ab37a57631ac",
+  "tls": true,
+  "sni": "baidu.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "",
+  "sid": "",
+  "utls": "",
+  "reality": false,
+  "name": "🇯🇵日本 01 | 高级专线",
+  "source": "tg:@wxdy666→sub",
+  "fp": "b539a0f6a9a23306",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "jp10.78b6f218-a566-9905-b660-cd30c9ea0e03.578e7179.the-best-airport.com",
+  "port": 443,
+  "uuid": "8c77c9ba-92ee-4869-88b3-ab37a57631ac",
+  "tls": true,
+  "sni": "baidu.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "",
+  "sid": "",
+  "utls": "",
+  "reality": false,
+  "name": "🇯🇵日本 10 | 高级专线",
+  "source": "tg:@wxdy666→sub",
+  "fp": "2bf74890d01de926",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "jp2.78b6f218-a566-9905-b660-cd30c9ea0e03.947c438c.the-best-airport.com",
+  "port": 443,
+  "uuid": "8c77c9ba-92ee-4869-88b3-ab37a57631ac",
+  "tls": true,
+  "sni": "baidu.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "",
+  "sid": "",
+  "utls": "",
+  "reality": false,
+  "name": "🇯🇵日本 02 | 高级专线",
+  "source": "tg:@wxdy666→sub",
+  "fp": "d67079fa15d64f47",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "jp2chat.xyy123.win",
   "port": 443,
   "name": "JP日本(mibei77.com 米贝节点分享) (5)",
@@ -94244,6 +96688,160 @@
   "fp": "585f6e81d983a5ee",
   "sources": [
    "clashnode"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "jp3.78b6f218-a566-9905-b660-cd30c9ea0e03.48d6ae8e.the-best-airport.com",
+  "port": 443,
+  "uuid": "8c77c9ba-92ee-4869-88b3-ab37a57631ac",
+  "tls": true,
+  "sni": "baidu.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "",
+  "sid": "",
+  "utls": "",
+  "reality": false,
+  "name": "🇯🇵日本 03 | 高级专线",
+  "source": "tg:@wxdy666→sub",
+  "fp": "9394ab8e622d812d",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "jp4.78b6f218-a566-9905-b660-cd30c9ea0e03.f7ef41be.the-best-airport.com",
+  "port": 443,
+  "uuid": "8c77c9ba-92ee-4869-88b3-ab37a57631ac",
+  "tls": true,
+  "sni": "baidu.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "",
+  "sid": "",
+  "utls": "",
+  "reality": false,
+  "name": "🇯🇵日本 04 | 高级专线",
+  "source": "tg:@wxdy666→sub",
+  "fp": "eb7e8b103b9e0f6e",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "jp5.78b6f218-a566-9905-b660-cd30c9ea0e03.e2e2f7b1.the-best-airport.com",
+  "port": 443,
+  "uuid": "8c77c9ba-92ee-4869-88b3-ab37a57631ac",
+  "tls": true,
+  "sni": "baidu.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "",
+  "sid": "",
+  "utls": "",
+  "reality": false,
+  "name": "🇯🇵日本 05 | 高级专线",
+  "source": "tg:@wxdy666→sub",
+  "fp": "a5441a327bffdbec",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "jp6.78b6f218-a566-9905-b660-cd30c9ea0e03.3e516126.the-best-airport.com",
+  "port": 443,
+  "uuid": "8c77c9ba-92ee-4869-88b3-ab37a57631ac",
+  "tls": true,
+  "sni": "baidu.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "",
+  "sid": "",
+  "utls": "",
+  "reality": false,
+  "name": "🇯🇵日本 06 | 高级专线",
+  "source": "tg:@wxdy666→sub",
+  "fp": "db1d7aac0ae0fd86",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "jp7.78b6f218-a566-9905-b660-cd30c9ea0e03.1735808b.the-best-airport.com",
+  "port": 443,
+  "uuid": "8c77c9ba-92ee-4869-88b3-ab37a57631ac",
+  "tls": true,
+  "sni": "baidu.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "",
+  "sid": "",
+  "utls": "",
+  "reality": false,
+  "name": "🇯🇵日本 07 | 高级专线",
+  "source": "tg:@wxdy666→sub",
+  "fp": "234fe6f65a315eae",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "jp8.78b6f218-a566-9905-b660-cd30c9ea0e03.26ddb39f.the-best-airport.com",
+  "port": 443,
+  "uuid": "8c77c9ba-92ee-4869-88b3-ab37a57631ac",
+  "tls": true,
+  "sni": "baidu.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "",
+  "sid": "",
+  "utls": "",
+  "reality": false,
+  "name": "🇯🇵日本 08 | 高级专线",
+  "source": "tg:@wxdy666→sub",
+  "fp": "eb111ebe3e9a59fa",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "jp9.78b6f218-a566-9905-b660-cd30c9ea0e03.5d577b1e.the-best-airport.com",
+  "port": 443,
+  "uuid": "8c77c9ba-92ee-4869-88b3-ab37a57631ac",
+  "tls": true,
+  "sni": "baidu.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "",
+  "sid": "",
+  "utls": "",
+  "reality": false,
+  "name": "🇯🇵日本 09 | 高级专线",
+  "source": "tg:@wxdy666→sub",
+  "fp": "00b68d49714da805",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -94932,6 +97530,28 @@
  },
  {
   "proto": "vless",
+  "server": "mypanel.unixzone.us",
+  "port": 12068,
+  "uuid": "05caca6c-9e97-4c0f-8edf-7b88a6e572c5",
+  "tls": false,
+  "sni": "",
+  "network": "ws",
+  "path": "/",
+  "host": "mypanel.unixzone.us",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "",
+  "reality": false,
+  "name": "canfingV2rayNG-93",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "ebf5f6772fc6dd27",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "n.polar-tram.online",
   "port": 41222,
   "uuid": "8fb93aa2-3d42-5781-b198-aca8a2eafef2",
@@ -95233,7 +97853,8 @@
    "NoMoreWalls",
    "ermaozi",
    "clashnode",
-   "anaer/Sub"
+   "anaer/Sub",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -95252,7 +97873,8 @@
   "host": "ov-france1.09vpn.com",
   "fp": "bb64263159b84cf0",
   "sources": [
-   "clashnode"
+   "clashnode",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -95737,6 +98359,50 @@
  },
  {
   "proto": "vless",
+  "server": "q.33-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "q.33-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 q IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "cdb9914313e70f9b",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "q.66-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "q.66-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 q IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "3a720c6b6d23703c",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "q.99944444.xyz",
   "port": 443,
   "uuid": "d2f2639b-ff62-4553-abce-d75e231b300c",
@@ -95778,6 +98444,94 @@
  },
  {
   "proto": "vless",
+  "server": "qq.33-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "qq.33-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 qq IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "7bac07ee4d9429bf",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "qq.66-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "qq.66-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 qq IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "7d3b21822829d496",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "qq.utiltools.ru",
+  "port": 443,
+  "uuid": "eb78e1f0-d921-4ca9-a889-261fcc5a0547",
+  "tls": true,
+  "sni": "qq.utiltools.ru",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "drY21DHNOr6ezJLA2B10mzTExeJ9-gVBfTBNLwVBtWI",
+  "sid": "",
+  "utls": "qq",
+  "reality": true,
+  "name": "canfingV2rayNG-398",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "4cb2d41e02eb738f",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "qqq.33-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "qqq.33-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 qqq IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "f17947b0a81c433a",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "qqq.3hi.ccwu.cc",
   "port": 443,
   "uuid": "ec7b8366-7003-4363-802a-9a08494ffc40",
@@ -95796,6 +98550,28 @@
   "fp": "749c12ffd8d67cec",
   "sources": [
    "ermaozi"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "qqq.66-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "qqq.66-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 qqq IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "1b39f79d9bd22b50",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -95822,6 +98598,160 @@
  },
  {
   "proto": "vless",
+  "server": "qqqq.33-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "qqqq.33-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 qqqq IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "12d365e0df48d357",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "qqqq.66-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "qqqq.66-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 qqqq IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "9c2fc54f83d55066",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "qqqqq.33-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "qqqqq.33-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 qqqqq IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "868f4a9675609ee4",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "qqqqq.66-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "qqqqq.66-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 qqqqq IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "197b1cfb3e5cebb8",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "qqqqqq.33-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "qqqqqq.33-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 qqqqqq IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "2f45d7640b84d9a8",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "qqqqqq.66-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "qqqqqq.66-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 qqqqqq IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "3c5c1ef9b0f76102",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "qqqqqqq.33-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "qqqqqqq.33-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 qqqqqqq IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "0926966e36ac6ebd",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "qqqqqqq.3hi.ccwu.cc",
   "port": 443,
   "uuid": "ec7b8366-7003-4363-802a-9a08494ffc40",
@@ -95844,6 +98774,94 @@
  },
  {
   "proto": "vless",
+  "server": "qqqqqqq.66-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "qqqqqqq.66-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 qqqqqqq IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "5eb35b921244fa4b",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "qqqqqqqq.33-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "qqqqqqqq.33-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 qqqqqqqq IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "64ef6454adf79cf8",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "qqqqqqqq.66-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "qqqqqqqq.66-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 qqqqqqqq IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "f7bbbd0db2035132",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "qqqqqqqqq.33-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "qqqqqqqqq.33-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 qqqqqqqqq IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "d3be6ec078d4924a",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "quirivoo.ir",
   "port": 2052,
   "name": "🇩🇪DE_161|2.1MB/s|S004-260618 [c9e1b6ba1cb9]",
@@ -95859,6 +98877,28 @@
   "fp": "9b726adcbbdd951c",
   "sources": [
    "clashnode"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "r.1127-00.ccwu.cc",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "r.1127-00.ccwu.cc",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 r IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "85c6998763f094f9",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -95948,6 +98988,160 @@
  },
  {
   "proto": "vless",
+  "server": "rr.1127-00.ccwu.cc",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "rr.1127-00.ccwu.cc",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 rr IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "a833a1f595afe9ad",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "rrr.1127-00.ccwu.cc",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "rrr.1127-00.ccwu.cc",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 rrr IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "1b53db76663a4c4d",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "rrrr.1127-00.ccwu.cc",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "rrrr.1127-00.ccwu.cc",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 rrrr IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "55d200f96ff3f2a0",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "rrrrr.1127-00.ccwu.cc",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "rrrrr.1127-00.ccwu.cc",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 rrrrr IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "9a79eeca8bb961ee",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "rrrrrr.1127-00.ccwu.cc",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "rrrrrr.1127-00.ccwu.cc",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 rrrrrr IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "9dd052d23f87208c",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "rrrrrrr.1127-00.ccwu.cc",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "rrrrrrr.1127-00.ccwu.cc",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 rrrrrrr IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "9fa55404e4ab7b09",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "rrrrrrrr.1127-00.ccwu.cc",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "rrrrrrrr.1127-00.ccwu.cc",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 rrrrrrrr IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "36d84e7ebeaf991f",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "rrrrrrrr.260920-006.ccwu.cc",
   "port": 443,
   "name": "🇺🇸US_91|617KB/s|P002-260618 [0c0f365d3164]",
@@ -95998,6 +99192,28 @@
   "name": "xhttp vless TLS H1 HC 🔀 s IP4/6",
   "source": "tg:@wxdy666→sub",
   "fp": "c716837541f5ea5e",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "s.55-p1.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "s.55-p1.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 s IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "b25d4f54b546f440",
   "sources": [
    "tg:@wxdy666→sub"
   ]
@@ -96418,6 +99634,28 @@
  },
  {
   "proto": "vless",
+  "server": "ss.55-p1.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "ss.55-p1.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 ss IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "d381080fe07e58e7",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "sss.1126-0.kdns.fr",
   "port": 443,
   "uuid": "ec7b8366-7003-4363-802a-9a08494ffc40",
@@ -96440,6 +99678,28 @@
  },
  {
   "proto": "vless",
+  "server": "sss.55-p1.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "sss.55-p1.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 sss IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "c04f290f55ec9b6d",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "ssss.1126-0.kdns.fr",
   "port": 443,
   "uuid": "ec7b8366-7003-4363-802a-9a08494ffc40",
@@ -96456,6 +99716,28 @@
   "name": "xhttp vless TLS H1 HC 🔀 ssss IP4/6",
   "source": "tg:@wxdy666→sub",
   "fp": "9a13ce9396713b4a",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "ssss.55-p1.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "ssss.55-p1.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 ssss IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "dcc2cb624f241926",
   "sources": [
    "tg:@wxdy666→sub"
   ]
@@ -96506,6 +99788,28 @@
  },
  {
   "proto": "vless",
+  "server": "sssss.55-p1.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "sssss.55-p1.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 sssss IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "a3713b82b748606e",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "ssssss.1126-0.kdns.fr",
   "port": 443,
   "uuid": "ec7b8366-7003-4363-802a-9a08494ffc40",
@@ -96546,6 +99850,28 @@
   "fp": "8d1e7ec836e00809",
   "sources": [
    "ermaozi"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "ssssss.55-p1.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "ssssss.55-p1.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 ssssss IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "a7572be70ac8043c",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -96594,6 +99920,28 @@
  },
  {
   "proto": "vless",
+  "server": "sssssss.55-p1.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "sssssss.55-p1.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 sssssss IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "816f18e8c0ae2bac",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "ssssssss.444411111.xyz",
   "port": 443,
   "uuid": "d2f2639b-ff62-4553-abce-d75e231b300c",
@@ -96612,6 +99960,28 @@
   "fp": "142d9083840d6fb2",
   "sources": [
    "ermaozi"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "ssssssss.55-p1.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "ssssssss.55-p1.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 ssssssss IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "948aa51d49565611",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -97375,6 +100745,28 @@
  },
  {
   "proto": "vless",
+  "server": "v.00000000000003.kdns.fr",
+  "port": 443,
+  "uuid": "ec7b8366-7003-4363-802a-9a08494ffc40",
+  "tls": true,
+  "sni": "v.00000000000003.kdns.fr",
+  "network": "xhttp",
+  "path": "/EvWssEcPbZoQUZQQrOeEycl",
+  "host": "v.00000000000003.kdns.fr",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "android",
+  "reality": false,
+  "name": "xhttp vless TLS H1 🔀 v IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "34862b7c9f47bb5b",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "v1.dabache.top",
   "port": 443,
   "name": "美国 - 聖荷西 - Cloudflare, Inc. - 13",
@@ -97789,6 +101181,28 @@
  },
  {
   "proto": "vless",
+  "server": "vv.00000000000003.kdns.fr",
+  "port": 443,
+  "uuid": "ec7b8366-7003-4363-802a-9a08494ffc40",
+  "tls": true,
+  "sni": "vv.00000000000003.kdns.fr",
+  "network": "xhttp",
+  "path": "/EvWssEcPbZoQUZQQrOeEycl",
+  "host": "vv.00000000000003.kdns.fr",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "android",
+  "reality": false,
+  "name": "xhttp vless TLS H1 🔀 vv IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "2f1b30e2713dd440",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "vv9bo423qfvc.cloudymedia.click",
   "port": 443,
   "uuid": "fb390da4-00c5-54f1-a1b4-c8e2bb6378c2",
@@ -97811,6 +101225,138 @@
  },
  {
   "proto": "vless",
+  "server": "vvv.00000000000003.kdns.fr",
+  "port": 443,
+  "uuid": "ec7b8366-7003-4363-802a-9a08494ffc40",
+  "tls": true,
+  "sni": "vvv.00000000000003.kdns.fr",
+  "network": "xhttp",
+  "path": "/EvWssEcPbZoQUZQQrOeEycl",
+  "host": "vvv.00000000000003.kdns.fr",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "android",
+  "reality": false,
+  "name": "xhttp vless TLS H1 🔀 vvv IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "c5bcad28c813c9ee",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "vvvv.00000000000003.kdns.fr",
+  "port": 443,
+  "uuid": "ec7b8366-7003-4363-802a-9a08494ffc40",
+  "tls": true,
+  "sni": "vvvv.00000000000003.kdns.fr",
+  "network": "xhttp",
+  "path": "/EvWssEcPbZoQUZQQrOeEycl",
+  "host": "vvvv.00000000000003.kdns.fr",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "android",
+  "reality": false,
+  "name": "xhttp vless TLS H1 🔀 vvvv IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "c84512ce82681480",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "vvvvv.00000000000003.kdns.fr",
+  "port": 443,
+  "uuid": "ec7b8366-7003-4363-802a-9a08494ffc40",
+  "tls": true,
+  "sni": "vvvvv.00000000000003.kdns.fr",
+  "network": "xhttp",
+  "path": "/EvWssEcPbZoQUZQQrOeEycl",
+  "host": "vvvvv.00000000000003.kdns.fr",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "android",
+  "reality": false,
+  "name": "xhttp vless TLS H1 🔀 vvvvv IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "521ee5bfef4beb33",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "vvvvvv.00000000000003.kdns.fr",
+  "port": 443,
+  "uuid": "ec7b8366-7003-4363-802a-9a08494ffc40",
+  "tls": true,
+  "sni": "vvvvvv.00000000000003.kdns.fr",
+  "network": "xhttp",
+  "path": "/EvWssEcPbZoQUZQQrOeEycl",
+  "host": "vvvvvv.00000000000003.kdns.fr",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "android",
+  "reality": false,
+  "name": "xhttp vless TLS H1 🔀 vvvvvv IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "ce25f86b0abfd951",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "vvvvvvv.00000000000003.kdns.fr",
+  "port": 443,
+  "uuid": "ec7b8366-7003-4363-802a-9a08494ffc40",
+  "tls": true,
+  "sni": "vvvvvvv.00000000000003.kdns.fr",
+  "network": "xhttp",
+  "path": "/EvWssEcPbZoQUZQQrOeEycl",
+  "host": "vvvvvvv.00000000000003.kdns.fr",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "android",
+  "reality": false,
+  "name": "xhttp vless TLS H1 🔀 vvvvvvv IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "9327bab0da5b5fc8",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "vvvvvvvv.00000000000003.kdns.fr",
+  "port": 443,
+  "uuid": "ec7b8366-7003-4363-802a-9a08494ffc40",
+  "tls": true,
+  "sni": "vvvvvvvv.00000000000003.kdns.fr",
+  "network": "xhttp",
+  "path": "/EvWssEcPbZoQUZQQrOeEycl",
+  "host": "vvvvvvvv.00000000000003.kdns.fr",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "android",
+  "reality": false,
+  "name": "xhttp vless TLS H1 🔀 vvvvvvvv IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "0c332afc4d1ccb5a",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "w.000000500.xyz",
   "port": 443,
   "uuid": "ec7b8366-7003-4363-802a-9a08494ffc40",
@@ -97827,6 +101373,28 @@
   "name": "xhttp vless TLS H1 HC 🔀 w IP4/6",
   "source": "tg:@wxdy666→sub",
   "fp": "a96a07c427211028",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "w.1127-05.ccwu.cc",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "w.1127-05.ccwu.cc",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 w IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "943802be722b7733",
   "sources": [
    "tg:@wxdy666→sub"
   ]
@@ -97868,6 +101436,28 @@
   "fp": "522a9a9371dae7c4",
   "sources": [
    "clashnode"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "welovefoxy.ir",
+  "port": 27418,
+  "uuid": "b9a56372-a407-43a3-847b-d8903ff80c48",
+  "tls": true,
+  "sni": "www.sony.se",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "lgJetN7KqzwZ2FlG8bsxRyd738be_8CfEFfKA7dsKwQ",
+  "sid": "4f",
+  "utls": "firefox",
+  "reality": true,
+  "name": "filembad-339",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "19289654e631042b",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -97961,6 +101551,28 @@
  },
  {
   "proto": "vless",
+  "server": "ww.1127-05.ccwu.cc",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "ww.1127-05.ccwu.cc",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 ww IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "235d4fd14b372f82",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "ww13.levikogjgfdd.ir",
   "port": 23576,
   "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
@@ -97999,6 +101611,28 @@
   "name": "xhttp vless TLS H1 HC 🔀 www IP4/6",
   "source": "tg:@wxdy666→sub",
   "fp": "5f1d633b3a055e48",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "www.1127-05.ccwu.cc",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "www.1127-05.ccwu.cc",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 www IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "74ba7d1af73c42d8",
   "sources": [
    "tg:@wxdy666→sub"
   ]
@@ -98571,6 +102205,28 @@
  },
  {
   "proto": "vless",
+  "server": "wwww.1127-05.ccwu.cc",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "wwww.1127-05.ccwu.cc",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 wwww IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "f4d3ec6be6d119d3",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "wwwww.000000500.xyz",
   "port": 443,
   "uuid": "ec7b8366-7003-4363-802a-9a08494ffc40",
@@ -98587,6 +102243,28 @@
   "name": "xhttp vless TLS H1 HC 🔀 wwwww IP4/6",
   "source": "tg:@wxdy666→sub",
   "fp": "ccb952ff04bb8fbd",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "wwwww.1127-05.ccwu.cc",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "wwwww.1127-05.ccwu.cc",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 wwwww IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "3be1e41bdb2546c2",
   "sources": [
    "tg:@wxdy666→sub"
   ]
@@ -98615,6 +102293,28 @@
  },
  {
   "proto": "vless",
+  "server": "wwwwww.1127-05.ccwu.cc",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "wwwwww.1127-05.ccwu.cc",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 wwwwww IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "25716acc088901d9",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "wwwwwww.000000500.xyz",
   "port": 443,
   "uuid": "ec7b8366-7003-4363-802a-9a08494ffc40",
@@ -98637,6 +102337,28 @@
  },
  {
   "proto": "vless",
+  "server": "wwwwwww.1127-05.ccwu.cc",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "wwwwwww.1127-05.ccwu.cc",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 wwwwwww IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "dfdb5ad1eff76cbc",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "wwwwwwww.000000500.xyz",
   "port": 443,
   "uuid": "ec7b8366-7003-4363-802a-9a08494ffc40",
@@ -98653,6 +102375,28 @@
   "name": "xhttp vless TLS H1 HC 🔀 wwwwwwww IP4/6",
   "source": "tg:@wxdy666→sub",
   "fp": "35cf8f801ad928ed",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "x.33-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "x.33-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 x IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "8a8c9fcdcb451542",
   "sources": [
    "tg:@wxdy666→sub"
   ]
@@ -98844,6 +102588,28 @@
  },
  {
   "proto": "vless",
+  "server": "xx.33-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "xx.33-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 xx IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "cf72a86bfddc263f",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "xx.bb9.ccwu.cc",
   "port": 443,
   "uuid": "ec7b8366-7003-4363-802a-9a08494ffc40",
@@ -98862,6 +102628,28 @@
   "fp": "7d0daddcdbeb17a0",
   "sources": [
    "ermaozi",
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "xxx.33-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "xxx.33-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 xxx IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "2ad3324653e650f9",
+  "sources": [
    "tg:@wxdy666→sub"
   ]
  },
@@ -98889,6 +102677,28 @@
  },
  {
   "proto": "vless",
+  "server": "xxxx.33-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "xxxx.33-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 xxxx IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "aae1a184d7dab06f",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "xxxx.bb9.ccwu.cc",
   "port": 443,
   "uuid": "ec7b8366-7003-4363-802a-9a08494ffc40",
@@ -98905,6 +102715,28 @@
   "name": "xhttp vless TLS H1 HC 🔀 xxxx IP4/6",
   "source": "tg:@wxdy666→sub",
   "fp": "22f48f686fa7396c",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "xxxxx.33-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "xxxxx.33-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 xxxxx IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "3ff80f8b5408fa60",
   "sources": [
    "tg:@wxdy666→sub"
   ]
@@ -98934,6 +102766,28 @@
  },
  {
   "proto": "vless",
+  "server": "xxxxxx.33-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "xxxxxx.33-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 xxxxxx IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "808882688daeb0f8",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "xxxxxx.bb9.ccwu.cc",
   "port": 443,
   "uuid": "ec7b8366-7003-4363-802a-9a08494ffc40",
@@ -98950,6 +102804,28 @@
   "name": "xhttp vless TLS H1 HC 🔀 xxxxxx IP4/6",
   "source": "tg:@wxdy666→sub",
   "fp": "9dc13ea826b1a745",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "xxxxxxx.33-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "xxxxxxx.33-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 xxxxxxx IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "5cd881dbe8df8844",
   "sources": [
    "tg:@wxdy666→sub"
   ]
@@ -98974,6 +102850,28 @@
   "fp": "69a785bc567e7e63",
   "sources": [
    "ermaozi",
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "xxxxxxxx.33-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "xxxxxxxx.33-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 xxxxxxxx IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "fec8de73ceac9332",
+  "sources": [
    "tg:@wxdy666→sub"
   ]
  },
@@ -99061,6 +102959,94 @@
  },
  {
   "proto": "vless",
+  "server": "z.1128-1.ggff.net",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "z.1128-1.ggff.net",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 z IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "89ad37ee4ce800dc",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "z.33-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "z.33-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 z IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "46604d8071dce1e2",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "z.55-p1.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "z.55-p1.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 z IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "8b4afadef2801750",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "z.66-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "z.66-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 z IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "f472c98b66fcbc42",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "zibanabz.jonsonvip.ir",
   "port": 3939,
   "uuid": "032c5a4d-0e1b-4077-89ad-129386180d2c",
@@ -99079,6 +103065,622 @@
   "fp": "1b0226ac70ee7a48",
   "sources": [
    "tg:@byxiaoxi→blog"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "zz.1128-1.ggff.net",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "zz.1128-1.ggff.net",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 zz IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "8dc0c45ceee3c410",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "zz.33-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "zz.33-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 zz IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "db79781716406c12",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "zz.55-p1.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "zz.55-p1.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 zz IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "1457e391a8f88391",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "zz.66-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "zz.66-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 zz IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "a9d3488bdbd116a3",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "zzz.1128-1.ggff.net",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "zzz.1128-1.ggff.net",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 zzz IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "7bc65724282a713a",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "zzz.33-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "zzz.33-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 zzz IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "c7ee71ebb4db45e6",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "zzz.55-p1.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "zzz.55-p1.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 zzz IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "dac7ee36d58413f5",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "zzz.66-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "zzz.66-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 zzz IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "efcc76ec5837ef58",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "zzzz.1128-1.ggff.net",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "zzzz.1128-1.ggff.net",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 zzzz IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "ca057015cfa6a3ff",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "zzzz.33-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "zzzz.33-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 zzzz IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "8ac5678cc4052f6f",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "zzzz.55-p1.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "zzzz.55-p1.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 zzzz IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "6eebfe19a4e64546",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "zzzz.66-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "zzzz.66-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 zzzz IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "c5db284f435a14a3",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "zzzzz.1128-1.ggff.net",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "zzzzz.1128-1.ggff.net",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 zzzzz IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "f3af1df2c06fd4e0",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "zzzzz.33-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "zzzzz.33-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 zzzzz IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "0c017317600de682",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "zzzzz.55-p1.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "zzzzz.55-p1.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 zzzzz IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "c2dfdc7859ae4bd2",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "zzzzz.66-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "zzzzz.66-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 zzzzz IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "3d4b7eec120330db",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "zzzzzz.1128-1.ggff.net",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "zzzzzz.1128-1.ggff.net",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 zzzzzz IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "6a54ee473ff7bd97",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "zzzzzz.33-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "zzzzzz.33-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 zzzzzz IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "b1106474cf9affb0",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "zzzzzz.55-p1.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "zzzzzz.55-p1.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 zzzzzz IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "8bc1d20bcc1f6ebd",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "zzzzzz.66-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "zzzzzz.66-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 zzzzzz IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "e2c876db7d9e5010",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "zzzzzzz.1128-1.ggff.net",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "zzzzzzz.1128-1.ggff.net",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 zzzzzzz IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "89efbc45e280df93",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "zzzzzzz.33-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "zzzzzzz.33-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 zzzzzzz IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "4c15a4f3637262af",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "zzzzzzz.55-p1.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "zzzzzzz.55-p1.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 zzzzzzz IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "0373b5afef8e731c",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "zzzzzzz.66-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "zzzzzzz.66-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 zzzzzzz IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "955bfddd97a095e0",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "zzzzzzzz.1128-1.ggff.net",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "zzzzzzzz.1128-1.ggff.net",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 zzzzzzzz IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "9c70e9af0928c923",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "zzzzzzzz.33-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "zzzzzzzz.33-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 zzzzzzzz IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "f4358b552bb094b2",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "zzzzzzzz.55-p1.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "zzzzzzzz.55-p1.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 zzzzzzzz IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "930302db4bfce649",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "zzzzzzzz.66-02.kdns.fr",
+  "port": 443,
+  "uuid": "8b10a8a5-3761-4e56-ada9-f1b989c47fde",
+  "tls": true,
+  "sni": "zzzzzzzz.66-02.kdns.fr",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "grpc vless 🔀 zzzzzzzz IP4/6",
+  "source": "tg:@wxdy666→sub",
+  "fp": "4f21e064c84759b0",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
