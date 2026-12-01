@@ -1,4 +1,4 @@
-# nodepool  生成于 2026-12-02 00:10:37 (北京时间)
+# nodepool  生成于 2026-12-02 02:57:28 (北京时间)
 # 节点数 75  (自建 0 / 免费额度 0 / 免费池 75)
 # 节点选择 = select, 下设"自动选择"(url-test, 每 120s 全测一遍, 取延迟最低)
 # 想改成按顺序降级, 在节点选择里切到「③ 免费池」(fallback, 成员相同)
@@ -471,13 +471,13 @@ proxies:
     udp: false
     username: kingstar123
     password: kingstar123++
-  - name: N67 138.199.35.220
-    type: http
-    server: 138.199.35.220
-    port: 9002
-    udp: false
-    tls: true
-    skip-cert-verify: true
+  - name: N67 216.105.168.18
+    type: ss
+    server: 216.105.168.18
+    port: 443
+    cipher: chacha20-ietf-poly1305
+    password: hCCWOcIsK5wrFz4OX70rWf
+    udp: true
   - name: N68 138.199.35.196
     type: http
     server: 138.199.35.196
@@ -485,62 +485,63 @@ proxies:
     udp: false
     tls: true
     skip-cert-verify: true
-  - name: N69 138.199.35.204
-    type: http
-    server: 138.199.35.204
-    port: 9002
-    udp: false
-    tls: true
-    skip-cert-verify: true
-  - name: N70 138.199.35.213
+  - name: N69 138.199.35.213
     type: http
     server: 138.199.35.213
     port: 9002
     udp: false
     tls: true
     skip-cert-verify: true
-  - name: N71 8.6.112.0
-    type: vless
-    server: 8.6.112.0
-    port: 443
-    uuid: e324f793-580c-43b7-9d23-58119efbcc9d
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: worker3.cexop17836.workers.dev
-    ws-opts:
-      path: /
-      headers:
-        Host: worker3.cexop17836.workers.dev
-    network: ws
-  - name: N72 49.51.39.148
+  - name: N70 49.51.39.148
     type: ss
     server: 49.51.39.148
     port: 443
     cipher: chacha20-ietf-poly1305
     password: LCvps-199-168-136-193-bak8443
     udp: true
-  - name: N73 138.199.35.219
+  - name: N71 138.199.35.219
     type: http
     server: 138.199.35.219
     port: 9002
     udp: false
     tls: true
     skip-cert-verify: true
-  - name: N74 107.151.182.253
-    type: ss
-    server: 107.151.182.253
-    port: 8080
-    cipher: rc4-md5
-    password: 14fFPrbezE3HDZzsMOr6
-    udp: true
-  - name: N75 193.151.163.18
+  - name: N72 193.151.163.18
     type: ss
     server: 193.151.163.18
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
+  - name: N73 45.86.51.18
+    type: ss
+    server: 45.86.51.18
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: N74 ip13.shabkhosh.sbs
+    type: vless
+    server: ip13.shabkhosh.sbs
+    port: 443
+    uuid: 49e72868-abfd-4557-b474-6777853a9c8d
+    udp: true
+    skipCertVerify: true
+    tls: true
+    servername: wallwebb33p08.wallwebvycxcl.workers.dev
+    ws-opts:
+      path: /
+      headers:
+        Host: wallwebb33p08.wallwebvycxcl.workers.dev
+    network: ws
+  - name: N75 216.107.139.82
+    type: http
+    server: 216.107.139.82
+    port: 443
+    udp: false
+    tls: true
+    skip-cert-verify: true
+    sni: 991cc80f13caf81d3426ddebb2da7f49-92ff472ddc24e5b7.apache-iv.com
 proxy-groups:
   - name: 节点选择
     type: select
@@ -613,15 +614,15 @@ proxy-groups:
       - N64 171.25.158.95
       - N65 120.136.23.176
       - N66 23.230.200.250
-      - N67 138.199.35.220
+      - N67 216.105.168.18
       - N68 138.199.35.196
-      - N69 138.199.35.204
-      - N70 138.199.35.213
-      - N71 8.6.112.0
-      - N72 49.51.39.148
-      - N73 138.199.35.219
-      - N74 107.151.182.253
-      - N75 193.151.163.18
+      - N69 138.199.35.213
+      - N70 49.51.39.148
+      - N71 138.199.35.219
+      - N72 193.151.163.18
+      - N73 45.86.51.18
+      - N74 ip13.shabkhosh.sbs
+      - N75 216.107.139.82
   - name: 自动选择
     type: url-test
     url: "https://www.gstatic.com/generate_204"
@@ -647,10 +648,11 @@ proxy-groups:
       - N60 free.fugui.lol
       - N64 171.25.158.95
       - N66 23.230.200.250
-      - N71 8.6.112.0
-      - N72 49.51.39.148
-      - N74 107.151.182.253
-      - N75 193.151.163.18
+      - N67 216.105.168.18
+      - N70 49.51.39.148
+      - N72 193.151.163.18
+      - N73 45.86.51.18
+      - N74 ip13.shabkhosh.sbs
   - name: ③ 免费池
     type: fallback
     url: "https://www.gstatic.com/generate_204"
@@ -722,15 +724,15 @@ proxy-groups:
       - N64 171.25.158.95
       - N65 120.136.23.176
       - N66 23.230.200.250
-      - N67 138.199.35.220
+      - N67 216.105.168.18
       - N68 138.199.35.196
-      - N69 138.199.35.204
-      - N70 138.199.35.213
-      - N71 8.6.112.0
-      - N72 49.51.39.148
-      - N73 138.199.35.219
-      - N74 107.151.182.253
-      - N75 193.151.163.18
+      - N69 138.199.35.213
+      - N70 49.51.39.148
+      - N71 138.199.35.219
+      - N72 193.151.163.18
+      - N73 45.86.51.18
+      - N74 ip13.shabkhosh.sbs
+      - N75 216.107.139.82
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
