@@ -1,4 +1,4 @@
-# nodepool  生成于 2026-12-02 12:16:30 (北京时间)
+# nodepool  生成于 2026-12-02 15:14:37 (北京时间)
 # 节点数 75  (自建 0 / 免费额度 0 / 免费池 75)
 # 节点选择 = select, 下设"自动选择"(url-test, 每 120s 全测一遍, 取延迟最低)
 # 想改成按顺序降级, 在节点选择里切到「③ 免费池」(fallback, 成员相同)
@@ -464,28 +464,21 @@ proxies:
     server: 120.136.23.176
     port: 3128
     udp: false
-  - name: N66 23.133.176.14
-    type: http
-    server: 23.133.176.14
-    port: 443
-    udp: false
-    tls: true
-    skip-cert-verify: true
-  - name: N67 172.64.69.89
+  - name: N66 172.64.69.89
     type: http
     server: 172.64.69.89
     port: 443
     udp: false
     tls: true
     skip-cert-verify: true
-  - name: N68 67.220.73.247
+  - name: N67 67.220.73.247
     type: ss
     server: 67.220.73.247
     port: 443
     cipher: chacha20-ietf-poly1305
     password: DGjtV63aPW3E
     udp: true
-  - name: N69 104.20.0.89
+  - name: N68 104.20.0.89
     type: vless
     server: 104.20.0.89
     port: 2053
@@ -499,14 +492,14 @@ proxies:
       headers:
         Host: farsnewsir.pages.dev
     network: ws
-  - name: N70 38.64.138.135
+  - name: N69 38.64.138.135
     type: ss
     server: 38.64.138.135
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: N71 dry-snow-82af.xncncnxnnsnz.workers.dev
+  - name: N70 dry-snow-82af.xncncnxnnsnz.workers.dev
     type: vless
     server: dry-snow-82af.xncncnxnnsnz.workers.dev
     port: 8443
@@ -520,55 +513,64 @@ proxies:
       headers:
         Host: dry-snow-82af.xncncnxnnsnz.workers.dev
     network: ws
-  - name: N72 67.220.73.178
-    type: ss
-    server: 67.220.73.178
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-  - name: N73 104.18.41.145
+  - name: N71 188.114.97.6
     type: vless
-    server: 104.18.41.145
+    server: 188.114.97.6
     port: 443
-    uuid: 4d945644-69ab-47e0-98b3-d43a6313135d
+    uuid: fc60147e-76b8-4bc5-b691-90b2da79e3d2
     udp: true
     skipCertVerify: true
     tls: true
-    servername: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
+    servername: nautica-cff.kloningstrife002.workers.dev
     ws-opts:
-      path: /vl/SaXqikbSPA3ImtmZKAFin?ed=2560
+      path: /138.2.74.219-28616
       headers:
-        Host: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
+        Host: nautica-cff.kloningstrife002.workers.dev
     network: ws
-  - name: N74 104.18.79.242
+  - name: N72 188.114.97.6
     type: vless
-    server: 104.18.79.242
-    port: 443
-    uuid: bb2a729c-6185-4170-8769-6f5b9f64d5b8
+    server: 188.114.97.6
+    port: 8080
+    uuid: fc60147e-76b8-4bc5-b691-90b2da79e3d2
     udp: true
     skipCertVerify: true
-    tls: true
-    servername: cloud-sync-3d1512-gw.maziarkish.workers.dev
     ws-opts:
-      path: /11290579a72cdb4e
+      path: /138.2.74.219-28616
       headers:
-        Host: cloud-sync-3d1512-gw.maziarkish.workers.dev
+        Host: nautica-cff.kloningstrife002.workers.dev
     network: ws
-  - name: N75 162.159.153.4
+  - name: N73 172.64.152.52
     type: vless
-    server: 162.159.153.4
+    server: 172.64.152.52
     port: 443
-    uuid: f2a73750-3087-48ff-a763-1348c15dce68
+    uuid: 2d4b819d-6fa6-4db2-8434-61e7db0fe93c
     udp: true
     skipCertVerify: true
     tls: true
-    servername: rayan-007.maxima.dpdns.org
+    servername: cf.zhahui.de5.net
     ws-opts:
       path: /
       headers:
-        Host: rayan-007.maxima.dpdns.org
+        Host: cf.zhahui.de5.net
     network: ws
+  - name: N74 199.181.197.99
+    type: trojan
+    server: 199.181.197.99
+    port: 443
+    password: 70756c73-0000-4000-8000-650000000000
+    udp: true
+    skipCertVerify: true
+    sni: parsa-panel-u48we.wotic15356.workers.dev
+    ws-opts:
+      path: /pulse
+    network: ws
+  - name: N75 23.230.200.250
+    type: socks5
+    server: 23.230.200.250
+    port: 62000
+    udp: false
+    username: kingstar123
+    password: kingstar123++
 proxy-groups:
   - name: 节点选择
     type: select
@@ -640,16 +642,16 @@ proxy-groups:
       - N63 twmoon1-cdn-route.couldflare-cdn.com
       - N64 171.25.158.95
       - N65 120.136.23.176
-      - N66 23.133.176.14
-      - N67 172.64.69.89
-      - N68 67.220.73.247
-      - N69 104.20.0.89
-      - N70 38.64.138.135
-      - N71 dry-snow-82af.xncncnxnnsnz.workers.dev
-      - N72 67.220.73.178
-      - N73 104.18.41.145
-      - N74 104.18.79.242
-      - N75 162.159.153.4
+      - N66 172.64.69.89
+      - N67 67.220.73.247
+      - N68 104.20.0.89
+      - N69 38.64.138.135
+      - N70 dry-snow-82af.xncncnxnnsnz.workers.dev
+      - N71 188.114.97.6
+      - N72 188.114.97.6
+      - N73 172.64.152.52
+      - N74 199.181.197.99
+      - N75 23.230.200.250
   - name: 自动选择
     type: url-test
     url: "https://www.gstatic.com/generate_204"
@@ -674,14 +676,15 @@ proxy-groups:
       - N58 188.225.33.67
       - N60 free.fugui.lol
       - N64 171.25.158.95
-      - N68 67.220.73.247
-      - N69 104.20.0.89
-      - N70 38.64.138.135
-      - N71 dry-snow-82af.xncncnxnnsnz.workers.dev
-      - N72 67.220.73.178
-      - N73 104.18.41.145
-      - N74 104.18.79.242
-      - N75 162.159.153.4
+      - N67 67.220.73.247
+      - N68 104.20.0.89
+      - N69 38.64.138.135
+      - N70 dry-snow-82af.xncncnxnnsnz.workers.dev
+      - N71 188.114.97.6
+      - N72 188.114.97.6
+      - N73 172.64.152.52
+      - N74 199.181.197.99
+      - N75 23.230.200.250
   - name: ③ 免费池
     type: fallback
     url: "https://www.gstatic.com/generate_204"
@@ -752,16 +755,16 @@ proxy-groups:
       - N63 twmoon1-cdn-route.couldflare-cdn.com
       - N64 171.25.158.95
       - N65 120.136.23.176
-      - N66 23.133.176.14
-      - N67 172.64.69.89
-      - N68 67.220.73.247
-      - N69 104.20.0.89
-      - N70 38.64.138.135
-      - N71 dry-snow-82af.xncncnxnnsnz.workers.dev
-      - N72 67.220.73.178
-      - N73 104.18.41.145
-      - N74 104.18.79.242
-      - N75 162.159.153.4
+      - N66 172.64.69.89
+      - N67 67.220.73.247
+      - N68 104.20.0.89
+      - N69 38.64.138.135
+      - N70 dry-snow-82af.xncncnxnnsnz.workers.dev
+      - N71 188.114.97.6
+      - N72 188.114.97.6
+      - N73 172.64.152.52
+      - N74 199.181.197.99
+      - N75 23.230.200.250
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
