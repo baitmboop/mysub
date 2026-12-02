@@ -44287,6 +44287,19 @@
  },
  {
   "proto": "ss",
+  "server": "47.91.73.73",
+  "port": 443,
+  "cipher": "2022-blake3-chacha20-poly1305",
+  "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
+  "name": "filembad-4",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "bd5897f0636e2220",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "ss",
   "server": "49.51.39.148",
   "port": 443,
   "name": "🇺🇸US_583|900KB/s|M003-260806 [9bcf03ac0fb0]",
@@ -47973,7 +47986,8 @@
   "fp": "85c0a6efa5dbe9ac",
   "sources": [
    "clashnode",
-   "tg:@byxiaoxi→blog"
+   "tg:@byxiaoxi→blog",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -61758,6 +61772,23 @@
   "fp": "9c06c4d075179748",
   "sources": [
    "go4sharing/arch"
+  ]
+ },
+ {
+  "proto": "trojan",
+  "server": "167.82.76.7",
+  "port": 443,
+  "password": "MiTiVPN",
+  "sni": "ssl.fastly.com",
+  "network": "ws",
+  "path": "/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/NLSs---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN",
+  "host": "mitivpn---ss--s---mitivpn-33.global.ssl.fastly.net",
+  "skipCertVerify": false,
+  "name": "canfingV2rayNG-43",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "24f322eedc845455",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -99582,7 +99613,8 @@
   "source": "tg:@oneclickvpnkeys",
   "fp": "bc48a4ba52b571c0",
   "sources": [
-   "tg:@oneclickvpnkeys"
+   "tg:@oneclickvpnkeys",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -99962,6 +99994,28 @@
   "fp": "be29d36878af3ed5",
   "sources": [
    "Auto_proxy"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "194.87.242.41",
+  "port": 443,
+  "uuid": "89f55644-6d2c-4e65-8cab-ff72f2d78746",
+  "tls": true,
+  "sni": "stream.selectus.ru",
+  "network": "tcp",
+  "path": "",
+  "host": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
+  "flow": "xtls-rprx-vision",
+  "pbk": "ub1PHBkdqrCahRc4rgavIBm9EvIDWrZi0ff_OvEv8FU",
+  "sid": "b0f839d2a5c7e146",
+  "utls": "firefox",
+  "reality": true,
+  "name": "filembad-233",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "d6d1acaa1f8443d3",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -103934,7 +103988,8 @@
   "source": "tg:@oneclickvpnkeys",
   "fp": "5581d2c465b816be",
   "sources": [
-   "tg:@oneclickvpnkeys"
+   "tg:@oneclickvpnkeys",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -109765,6 +109820,28 @@
   "sources": [
    "NoMoreWalls",
    "ermaozi"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "78.141.219.108",
+  "port": 4083,
+  "uuid": "0f856f56-822f-49f6-b059-1dfb17466755",
+  "tls": false,
+  "sni": "",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "",
+  "reality": false,
+  "name": "canfingV2rayNG-75",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "86c58a422a1c0795",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -118895,6 +118972,28 @@
  },
  {
   "proto": "vless",
+  "server": "mypanel.unixzone.us",
+  "port": 12068,
+  "uuid": "05caca6c-9e97-4c0f-8edf-7b88a6e572c5",
+  "tls": false,
+  "sni": "",
+  "network": "ws",
+  "path": "/",
+  "host": "mypanel.unixzone.us",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "",
+  "reality": false,
+  "name": "canfingV2rayNG-66",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "ebf5f6772fc6dd27",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "n4.steptofsvo.com",
   "port": 11443,
   "uuid": "ab6a5359-0edf-41c3-8dfd-e4b005e80820",
@@ -120986,6 +121085,28 @@
  },
  {
   "proto": "vless",
+  "server": "static.99.177.233.167.clients.your-server.de",
+  "port": 443,
+  "uuid": "89d096e6-6d55-4dff-bed7-0d8064665ee6",
+  "tls": true,
+  "sni": "static.132.5.245.188.clients.your-server.de",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "canfingV2rayNG-231",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "d4696c28a876a609",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "static1.berluno.ir",
   "port": 1155,
   "uuid": "8a18247c-be3c-4059-b1ea-eca16426f72d",
@@ -121865,7 +121986,8 @@
   "utls": "",
   "fp": "502434f20de07385",
   "sources": [
-   "clashnode"
+   "clashnode",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
