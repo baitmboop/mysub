@@ -1,4 +1,4 @@
-# nodepool  生成于 2026-12-02 06:05:31 (北京时间)
+# nodepool  生成于 2026-12-02 08:39:52 (北京时间)
 # 节点数 75  (自建 0 / 免费额度 0 / 免费池 75)
 # 节点选择 = select, 下设"自动选择"(url-test, 每 120s 全测一遍, 取延迟最低)
 # 想改成按顺序降级, 在节点选择里切到「③ 免费池」(fallback, 成员相同)
@@ -485,27 +485,34 @@ proxies:
     udp: false
     tls: true
     skip-cert-verify: true
-  - name: N69 49.51.39.148
+  - name: N69 8.6.112.0
+    type: vless
+    server: 8.6.112.0
+    port: 443
+    uuid: e324f793-580c-43b7-9d23-58119efbcc9d
+    udp: true
+    skipCertVerify: true
+    tls: true
+    servername: worker3.cexop17836.workers.dev
+    ws-opts:
+      path: /
+      headers:
+        Host: worker3.cexop17836.workers.dev
+    network: ws
+  - name: N70 49.51.39.148
     type: ss
     server: 49.51.39.148
     port: 443
     cipher: chacha20-ietf-poly1305
     password: LCvps-199-168-136-193-bak8443
     udp: true
-  - name: N70 138.199.35.219
+  - name: N71 138.199.35.219
     type: http
     server: 138.199.35.219
     port: 9002
     udp: false
     tls: true
     skip-cert-verify: true
-  - name: N71 193.151.163.18
-    type: ss
-    server: 193.151.163.18
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
   - name: N72 45.86.51.18
     type: ss
     server: 45.86.51.18
@@ -513,7 +520,21 @@ proxies:
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: N73 216.107.139.82
+  - name: N73 ip13.shabkhosh.sbs
+    type: vless
+    server: ip13.shabkhosh.sbs
+    port: 443
+    uuid: 49e72868-abfd-4557-b474-6777853a9c8d
+    udp: true
+    skipCertVerify: true
+    tls: true
+    servername: wallwebb33p08.wallwebvycxcl.workers.dev
+    ws-opts:
+      path: /
+      headers:
+        Host: wallwebb33p08.wallwebvycxcl.workers.dev
+    network: ws
+  - name: N74 216.107.139.82
     type: http
     server: 216.107.139.82
     port: 443
@@ -521,22 +542,13 @@ proxies:
     tls: true
     skip-cert-verify: true
     sni: 991cc80f13caf81d3426ddebb2da7f49-92ff472ddc24e5b7.apache-iv.com
-  - name: N74 66.253.2.69
+  - name: N75 66.253.2.69
     type: socks5
     server: 66.253.2.69
     port: 62000
     udp: false
     username: u_rb1dba2
     password: l1tlrdx52v
-  - name: N75 216.106.185.158
-    type: vless
-    server: 216.106.185.158
-    port: 443
-    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: kuruish.org
 proxy-groups:
   - name: 节点选择
     type: select
@@ -611,13 +623,13 @@ proxy-groups:
       - N66 23.230.200.250
       - N67 138.199.35.196
       - N68 138.199.35.213
-      - N69 49.51.39.148
-      - N70 138.199.35.219
-      - N71 193.151.163.18
+      - N69 8.6.112.0
+      - N70 49.51.39.148
+      - N71 138.199.35.219
       - N72 45.86.51.18
-      - N73 216.107.139.82
-      - N74 66.253.2.69
-      - N75 216.106.185.158
+      - N73 ip13.shabkhosh.sbs
+      - N74 216.107.139.82
+      - N75 66.253.2.69
   - name: 自动选择
     type: url-test
     url: "https://www.gstatic.com/generate_204"
@@ -643,11 +655,11 @@ proxy-groups:
       - N60 free.fugui.lol
       - N64 171.25.158.95
       - N66 23.230.200.250
-      - N69 49.51.39.148
-      - N71 193.151.163.18
+      - N69 8.6.112.0
+      - N70 49.51.39.148
       - N72 45.86.51.18
-      - N74 66.253.2.69
-      - N75 216.106.185.158
+      - N73 ip13.shabkhosh.sbs
+      - N75 66.253.2.69
   - name: ③ 免费池
     type: fallback
     url: "https://www.gstatic.com/generate_204"
@@ -721,13 +733,13 @@ proxy-groups:
       - N66 23.230.200.250
       - N67 138.199.35.196
       - N68 138.199.35.213
-      - N69 49.51.39.148
-      - N70 138.199.35.219
-      - N71 193.151.163.18
+      - N69 8.6.112.0
+      - N70 49.51.39.148
+      - N71 138.199.35.219
       - N72 45.86.51.18
-      - N73 216.107.139.82
-      - N74 66.253.2.69
-      - N75 216.106.185.158
+      - N73 ip13.shabkhosh.sbs
+      - N74 216.107.139.82
+      - N75 66.253.2.69
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
