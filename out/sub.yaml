@@ -1,4 +1,4 @@
-# nodepool  生成于 2026-12-03 12:48:10 (北京时间)
+# nodepool  生成于 2026-12-03 15:24:09 (北京时间)
 # 节点数 75  (自建 0 / 免费额度 0 / 免费池 75)
 # 节点选择 = select, 下设"自动选择"(url-test, 每 120s 全测一遍, 取延迟最低)
 # 想改成按顺序降级, 在节点选择里切到「③ 免费池」(fallback, 成员相同)
@@ -474,21 +474,7 @@ proxies:
       headers:
         Host: dry-snow-82af.xncncnxnnsnz.workers.dev
     network: ws
-  - name: N67 104.18.41.145
-    type: vless
-    server: 104.18.41.145
-    port: 443
-    uuid: 4d945644-69ab-47e0-98b3-d43a6313135d
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
-    ws-opts:
-      path: /vl/SaXqikbSPA3ImtmZKAFin?ed=2560
-      headers:
-        Host: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
-    network: ws
-  - name: N68 104.18.79.242
+  - name: N67 104.18.79.242
     type: vless
     server: 104.18.79.242
     port: 443
@@ -502,21 +488,7 @@ proxies:
       headers:
         Host: cloud-sync-3d1512-gw.maziarkish.workers.dev
     network: ws
-  - name: N69 162.159.153.4
-    type: vless
-    server: 162.159.153.4
-    port: 443
-    uuid: f2a73750-3087-48ff-a763-1348c15dce68
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: rayan-007.maxima.dpdns.org
-    ws-opts:
-      path: /
-      headers:
-        Host: rayan-007.maxima.dpdns.org
-    network: ws
-  - name: N70 162.159.228.255
+  - name: N68 162.159.228.255
     type: vless
     server: 162.159.228.255
     port: 443
@@ -530,7 +502,7 @@ proxies:
       headers:
         Host: wjwkhoaftdgrt8qus.mp8pmwdgwf3sdapasouszjobjr57nrxxgtx9n.workers.dev
     network: ws
-  - name: N71 104.18.12.229
+  - name: N69 104.18.12.229
     type: vless
     server: 104.18.12.229
     port: 8443
@@ -544,7 +516,7 @@ proxies:
       headers:
         Host: ydyg0908.mynameiszt.eu.org
     network: ws
-  - name: N72 104.18.13.229
+  - name: N70 104.18.13.229
     type: vless
     server: 104.18.13.229
     port: 8443
@@ -558,7 +530,7 @@ proxies:
       headers:
         Host: ydyg0908.mynameiszt.eu.org
     network: ws
-  - name: N73 104.25.36.131
+  - name: N71 104.25.36.131
     type: vless
     server: 104.25.36.131
     port: 443
@@ -572,7 +544,7 @@ proxies:
       headers:
         Host: auto-scale-ad255b-gw.gdjbjfkbfbj.workers.dev
     network: ws
-  - name: N74 104.26.0.1
+  - name: N72 104.26.0.1
     type: vless
     server: 104.26.0.1
     port: 443
@@ -586,7 +558,7 @@ proxies:
       headers:
         Host: ezaccess-project-f62c30.pages.dev
     network: ws
-  - name: N75 172.66.157.141
+  - name: N73 172.66.157.141
     type: vless
     server: 172.66.157.141
     port: 2083
@@ -599,6 +571,34 @@ proxies:
       path: /c216a10ece89acba
       headers:
         Host: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
+    network: ws
+  - name: N74 172.67.235.78
+    type: vless
+    server: 172.67.235.78
+    port: 443
+    uuid: 775c9d67-2ef3-47e8-8e23-656b68333da8
+    udp: true
+    skipCertVerify: true
+    tls: true
+    servername: web-flow-263808-gw.poryya22o.workers.dev
+    ws-opts:
+      path: /1e0b190b5bbf9d36
+      headers:
+        Host: web-flow-263808-gw.poryya22o.workers.dev
+    network: ws
+  - name: N75 188.114.97.6
+    type: vless
+    server: 188.114.97.6
+    port: 443
+    uuid: e56059f1-5a1a-4d0a-a2d0-58ecb4eb2f3f
+    udp: true
+    skipCertVerify: true
+    tls: true
+    servername: ezaccess-project-f62c30.pages.dev
+    ws-opts:
+      path: /eyJqdW5rIjoiZWlPODVjTnhnaSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
+      headers:
+        Host: ezaccess-project-f62c30.pages.dev
     network: ws
 proxy-groups:
   - name: 节点选择
@@ -672,15 +672,15 @@ proxy-groups:
       - N64 171.25.158.95
       - N65 120.136.23.176
       - N66 dry-snow-82af.xncncnxnnsnz.workers.dev
-      - N67 104.18.41.145
-      - N68 104.18.79.242
-      - N69 162.159.153.4
-      - N70 162.159.228.255
-      - N71 104.18.12.229
-      - N72 104.18.13.229
-      - N73 104.25.36.131
-      - N74 104.26.0.1
-      - N75 172.66.157.141
+      - N67 104.18.79.242
+      - N68 162.159.228.255
+      - N69 104.18.12.229
+      - N70 104.18.13.229
+      - N71 104.25.36.131
+      - N72 104.26.0.1
+      - N73 172.66.157.141
+      - N74 172.67.235.78
+      - N75 188.114.97.6
   - name: 自动选择
     type: url-test
     url: "https://www.gstatic.com/generate_204"
@@ -706,15 +706,15 @@ proxy-groups:
       - N60 free.fugui.lol
       - N64 171.25.158.95
       - N66 dry-snow-82af.xncncnxnnsnz.workers.dev
-      - N67 104.18.41.145
-      - N68 104.18.79.242
-      - N69 162.159.153.4
-      - N70 162.159.228.255
-      - N71 104.18.12.229
-      - N72 104.18.13.229
-      - N73 104.25.36.131
-      - N74 104.26.0.1
-      - N75 172.66.157.141
+      - N67 104.18.79.242
+      - N68 162.159.228.255
+      - N69 104.18.12.229
+      - N70 104.18.13.229
+      - N71 104.25.36.131
+      - N72 104.26.0.1
+      - N73 172.66.157.141
+      - N74 172.67.235.78
+      - N75 188.114.97.6
   - name: ③ 免费池
     type: fallback
     url: "https://www.gstatic.com/generate_204"
@@ -786,15 +786,15 @@ proxy-groups:
       - N64 171.25.158.95
       - N65 120.136.23.176
       - N66 dry-snow-82af.xncncnxnnsnz.workers.dev
-      - N67 104.18.41.145
-      - N68 104.18.79.242
-      - N69 162.159.153.4
-      - N70 162.159.228.255
-      - N71 104.18.12.229
-      - N72 104.18.13.229
-      - N73 104.25.36.131
-      - N74 104.26.0.1
-      - N75 172.66.157.141
+      - N67 104.18.79.242
+      - N68 162.159.228.255
+      - N69 104.18.12.229
+      - N70 104.18.13.229
+      - N71 104.25.36.131
+      - N72 104.26.0.1
+      - N73 172.66.157.141
+      - N74 172.67.235.78
+      - N75 188.114.97.6
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
