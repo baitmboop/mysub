@@ -65,7 +65,13 @@ TEST_URL = "https://www.gstatic.com/generate_204"
 AUTO_INTERVAL = 120
 # url-test 的切换阈值(毫秒)。延迟差不到这个数就不换节点, 防止两个节点
 # 数值来回抖时客户端跟着反复切, 每次切换都要重建连接。
-AUTO_TOLERANCE = 100
+#
+# 2026-12-03 从 100 改到 30: 自建香港稳定在 51-62ms, CF 入口 157-235ms,
+# 两者差值约 95ms 正好落在 100 的容差里 —— 结果「自动选择」长期停在 CF 上,
+# 而 CF 真实网页是 2-5 秒、香港是 0.7 秒。容差设得比"最优与次优的真实差距"
+# 还大, 等于让这个组失效。30ms 既能压住噪声(同段节点抖动通常 <20ms),
+# 又不会挡住数量级的差距。
+AUTO_TOLERANCE = 30
 
 # 分流规则。此前订阅只有一条 "MATCH,节点选择" —— 所有流量一律走代理。
 # 2026-11-24 实测代价: 经 CF 节点(落地阿姆斯特丹)访问国内站点, 百度 2466ms、
@@ -693,7 +699,7 @@ def build_surge(pool: list, private: list, fallback: list, namer=None) -> str:
         auto = ", ".join(proven) if proven else members
         group_lines.append(
             f"自动选择 = url-test, {auto}, "
-            f"url = {TEST_URL}, interval = 300, tolerance = {AUTO_TOLERANCE}"
+            f"url = {TEST_URL}, interval = {AUTO_INTERVAL}, tolerance = {AUTO_TOLERANCE}"
         )
         if proven and len(proven) < len(names):
             group_lines.append(f"备用节点 = select, {members}")
