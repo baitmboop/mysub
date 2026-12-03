@@ -1,4 +1,4 @@
-# nodepool  生成于 2026-12-03 12:34:03 (北京时间)
+# nodepool  生成于 2026-12-03 12:48:10 (北京时间)
 # 节点数 75  (自建 0 / 免费额度 0 / 免费池 75)
 # 节点选择 = select, 下设"自动选择"(url-test, 每 120s 全测一遍, 取延迟最低)
 # 想改成按顺序降级, 在节点选择里切到「③ 免费池」(fallback, 成员相同)
@@ -426,13 +426,9 @@ proxies:
     uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
     udp: true
     skipCertVerify: true
-    flow: xtls-rprx-vision
+    flow: xtls-rprx-vision-udp443
     tls: true
     servername: swdist.apple.com
-    reality-opts:
-      public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-      short-id: fa514b83
-    client-fingerprint: chrome
   - name: N61 103.109.173.171
     type: http
     server: 103.109.173.171
@@ -534,21 +530,7 @@ proxies:
       headers:
         Host: wjwkhoaftdgrt8qus.mp8pmwdgwf3sdapasouszjobjr57nrxxgtx9n.workers.dev
     network: ws
-  - name: N71 188.114.98.0
-    type: vless
-    server: 188.114.98.0
-    port: 443
-    uuid: c2f1f999-365f-42a7-87e7-726cbd0753ae
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: auth-api-8be4aa-gw.prod-relay-110934.workers.dev
-    ws-opts:
-      path: /294dd38929bdec5b
-      headers:
-        Host: auth-api-8be4aa-gw.prod-relay-110934.workers.dev
-    network: ws
-  - name: N72 104.18.12.229
+  - name: N71 104.18.12.229
     type: vless
     server: 104.18.12.229
     port: 8443
@@ -562,7 +544,7 @@ proxies:
       headers:
         Host: ydyg0908.mynameiszt.eu.org
     network: ws
-  - name: N73 104.18.13.229
+  - name: N72 104.18.13.229
     type: vless
     server: 104.18.13.229
     port: 8443
@@ -576,7 +558,7 @@ proxies:
       headers:
         Host: ydyg0908.mynameiszt.eu.org
     network: ws
-  - name: N74 104.25.36.131
+  - name: N73 104.25.36.131
     type: vless
     server: 104.25.36.131
     port: 443
@@ -590,7 +572,7 @@ proxies:
       headers:
         Host: auto-scale-ad255b-gw.gdjbjfkbfbj.workers.dev
     network: ws
-  - name: N75 104.26.0.1
+  - name: N74 104.26.0.1
     type: vless
     server: 104.26.0.1
     port: 443
@@ -603,6 +585,20 @@ proxies:
       path: /eyJqdW5rIjoiZWlPODVjTnhnaSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
       headers:
         Host: ezaccess-project-f62c30.pages.dev
+    network: ws
+  - name: N75 172.66.157.141
+    type: vless
+    server: 172.66.157.141
+    port: 2083
+    uuid: d21d1bf2-206a-41c6-a40c-49bdd1f6f3be
+    udp: true
+    skipCertVerify: true
+    tls: true
+    servername: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
+    ws-opts:
+      path: /c216a10ece89acba
+      headers:
+        Host: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
     network: ws
 proxy-groups:
   - name: 节点选择
@@ -680,16 +676,16 @@ proxy-groups:
       - N68 104.18.79.242
       - N69 162.159.153.4
       - N70 162.159.228.255
-      - N71 188.114.98.0
-      - N72 104.18.12.229
-      - N73 104.18.13.229
-      - N74 104.25.36.131
-      - N75 104.26.0.1
+      - N71 104.18.12.229
+      - N72 104.18.13.229
+      - N73 104.25.36.131
+      - N74 104.26.0.1
+      - N75 172.66.157.141
   - name: 自动选择
     type: url-test
     url: "https://www.gstatic.com/generate_204"
     interval: 120
-    tolerance: 100
+    tolerance: 30
     proxies:
       - N02 135.126.21.107
       - N03 202.50.253.27
@@ -714,11 +710,11 @@ proxy-groups:
       - N68 104.18.79.242
       - N69 162.159.153.4
       - N70 162.159.228.255
-      - N71 188.114.98.0
-      - N72 104.18.12.229
-      - N73 104.18.13.229
-      - N74 104.25.36.131
-      - N75 104.26.0.1
+      - N71 104.18.12.229
+      - N72 104.18.13.229
+      - N73 104.25.36.131
+      - N74 104.26.0.1
+      - N75 172.66.157.141
   - name: ③ 免费池
     type: fallback
     url: "https://www.gstatic.com/generate_204"
@@ -794,11 +790,11 @@ proxy-groups:
       - N68 104.18.79.242
       - N69 162.159.153.4
       - N70 162.159.228.255
-      - N71 188.114.98.0
-      - N72 104.18.12.229
-      - N73 104.18.13.229
-      - N74 104.25.36.131
-      - N75 104.26.0.1
+      - N71 104.18.12.229
+      - N72 104.18.13.229
+      - N73 104.25.36.131
+      - N74 104.26.0.1
+      - N75 172.66.157.141
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
