@@ -65332,7 +65332,8 @@
   "source": "tg:@byxiaoxi→blog",
   "fp": "bc48a4ba52b571c0",
   "sources": [
-   "tg:@byxiaoxi→blog"
+   "tg:@byxiaoxi→blog",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -73419,6 +73420,28 @@
  },
  {
   "proto": "vless",
+  "server": "83.136.209.155",
+  "port": 443,
+  "uuid": "ae1c12b0-df98-5f76-9adc-bd3380a3dbbd",
+  "tls": true,
+  "sni": "weather.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "k-TXIgjMubky6NjzIcfENwHNPaR_FlTsufR4Lz1zSAA",
+  "sid": "144fe914a10b2e",
+  "utls": "",
+  "reality": true,
+  "name": "filembad-294",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "faedddd2f02f9fba",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "83.141.70.167",
   "port": 443,
   "name": "IE爱尔兰(mibei77.com 米贝节点分享)",
@@ -76710,6 +76733,28 @@
  },
  {
   "proto": "vless",
+  "server": "cd3.postshup.ir",
+  "port": 2086,
+  "uuid": "3b715892-8610-4fdc-9086-647b36af5443",
+  "tls": false,
+  "sni": "",
+  "network": "xhttp",
+  "path": "/?ed=8192",
+  "host": "B.cafearen.ir",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "",
+  "reality": false,
+  "name": "canfingV2rayNG-114",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "f05f11eaed535f94",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "cdn-rum-keno-prsv.keno.su",
   "port": 443,
   "uuid": "dc95c1dd-2cd3-414c-8cf1-71ae86dad666",
@@ -77475,6 +77520,28 @@
   "fp": "7299d4a003ffaf6a",
   "sources": [
    "clashnode"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "decdn-28.nome-rkp.net",
+  "port": 443,
+  "uuid": "c1208c5a-2350-0003-affd-fc41b4319286",
+  "tls": true,
+  "sni": "decdn-28.nome-rkp.net",
+  "network": "ws",
+  "path": "/media/ws/",
+  "host": "decdn-28.nome-rkp.net",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "canfingV2rayNG-322",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "ef8313875c0dcb43",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -81539,6 +81606,28 @@
   "fp": "21c58b68bd22c46f",
   "sources": [
    "clashnode"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "tr.storevpn.shop",
+  "port": 32455,
+  "uuid": "96926602-5aa5-45d1-8731-cf7ef576c641",
+  "tls": true,
+  "sni": "www.cloudflare.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "nq89w7HuqL3kv5KKnFSq1C6cM8_v1Xn9jS-0dLtgcD4",
+  "sid": "2a49d879340db0da",
+  "utls": "chrome",
+  "reality": true,
+  "name": "filembad-249",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "9beb9b14a53764ef",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
