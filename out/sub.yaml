@@ -1,4 +1,4 @@
-# nodepool  生成于 2026-12-03 18:40:32 (北京时间)
+# nodepool  生成于 2026-12-03 21:19:51 (北京时间)
 # 节点数 75  (自建 0 / 免费额度 0 / 免费池 75)
 # 节点选择 = select, 下设"自动选择"(url-test, 每 120s 全测一遍, 取延迟最低)
 # 想改成按顺序降级, 在节点选择里切到「③ 免费池」(fallback, 成员相同)
@@ -488,35 +488,21 @@ proxies:
     cipher: aes-256-gcm
     password: "itzvpn@321"
     udp: true
-  - name: N70 74.208.250.147
-    type: http
-    server: 74.208.250.147
-    port: 8443
-    udp: false
-    tls: true
-    skip-cert-verify: true
-  - name: N71 134.195.198.163
+  - name: N70 134.195.198.163
     type: ss
     server: 134.195.198.163
     port: 443
     cipher: chacha20-ietf-poly1305
     password: PmCqK98WqhSC
     udp: true
-  - name: N72 135.148.42.13
-    type: ss
-    server: 135.148.42.13
-    port: 8388
-    cipher: aes-256-gcm
-    password: "itzvpn@321"
-    udp: true
-  - name: N73 15.204.246.108
+  - name: N71 15.204.246.108
     type: ss
     server: 15.204.246.108
     port: 8881
     cipher: aes-256-gcm
     password: kDWvXYZoTBcGkC4
     udp: true
-  - name: N74 138.199.35.219
+  - name: N72 138.199.35.219
     type: http
     server: 138.199.35.219
     port: 9002
@@ -525,9 +511,23 @@ proxies:
     password: null
     tls: true
     skip-cert-verify: true
-  - name: N75 138.199.35.201
+  - name: N73 138.199.35.201
     type: http
     server: 138.199.35.201
+    port: 9002
+    udp: false
+    tls: true
+    skip-cert-verify: true
+  - name: N74 138.199.35.196
+    type: http
+    server: 138.199.35.196
+    port: 9002
+    udp: false
+    tls: true
+    skip-cert-verify: true
+  - name: N75 138.199.35.213
+    type: http
+    server: 138.199.35.213
     port: 9002
     udp: false
     tls: true
@@ -607,12 +607,12 @@ proxy-groups:
       - N67 38.22.17.214
       - N68 15.204.246.111
       - N69 136.148.77.250
-      - N70 74.208.250.147
-      - N71 134.195.198.163
-      - N72 135.148.42.13
-      - N73 15.204.246.108
-      - N74 138.199.35.219
-      - N75 138.199.35.201
+      - N70 134.195.198.163
+      - N71 15.204.246.108
+      - N72 138.199.35.219
+      - N73 138.199.35.201
+      - N74 138.199.35.196
+      - N75 138.199.35.213
   - name: 自动选择
     type: url-test
     url: "https://www.gstatic.com/generate_204"
@@ -641,9 +641,8 @@ proxy-groups:
       - N67 38.22.17.214
       - N68 15.204.246.111
       - N69 136.148.77.250
-      - N71 134.195.198.163
-      - N72 135.148.42.13
-      - N73 15.204.246.108
+      - N70 134.195.198.163
+      - N71 15.204.246.108
   - name: ③ 免费池
     type: fallback
     url: "https://www.gstatic.com/generate_204"
@@ -718,12 +717,12 @@ proxy-groups:
       - N67 38.22.17.214
       - N68 15.204.246.111
       - N69 136.148.77.250
-      - N70 74.208.250.147
-      - N71 134.195.198.163
-      - N72 135.148.42.13
-      - N73 15.204.246.108
-      - N74 138.199.35.219
-      - N75 138.199.35.201
+      - N70 134.195.198.163
+      - N71 15.204.246.108
+      - N72 138.199.35.219
+      - N73 138.199.35.201
+      - N74 138.199.35.196
+      - N75 138.199.35.213
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
