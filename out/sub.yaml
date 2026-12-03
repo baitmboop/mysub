@@ -1,4 +1,4 @@
-# nodepool  生成于 2026-12-03 15:24:09 (北京时间)
+# nodepool  生成于 2026-12-03 18:40:32 (北京时间)
 # 节点数 75  (自建 0 / 免费额度 0 / 免费池 75)
 # 节点选择 = select, 下设"自动选择"(url-test, 每 120s 全测一遍, 取延迟最低)
 # 想改成按顺序降级, 在节点选择里切到「③ 免费池」(fallback, 成员相同)
@@ -460,146 +460,78 @@ proxies:
     server: 120.136.23.176
     port: 3128
     udp: false
-  - name: N66 dry-snow-82af.xncncnxnnsnz.workers.dev
-    type: vless
-    server: dry-snow-82af.xncncnxnnsnz.workers.dev
+  - name: N66 38.22.17.139
+    type: ss
+    server: 38.22.17.139
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: N67 38.22.17.214
+    type: ss
+    server: 38.22.17.214
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: N68 15.204.246.111
+    type: ss
+    server: 15.204.246.111
+    port: 5498
+    cipher: aes-256-gcm
+    password: lGqs95QkFHo2NV
+    udp: true
+  - name: N69 136.148.77.250
+    type: ss
+    server: 136.148.77.250
+    port: 8388
+    cipher: aes-256-gcm
+    password: "itzvpn@321"
+    udp: true
+  - name: N70 74.208.250.147
+    type: http
+    server: 74.208.250.147
     port: 8443
-    uuid: 70bd7e36-518b-4ff7-a185-9085d220bdda
-    udp: true
-    skipCertVerify: true
+    udp: false
     tls: true
-    servername: dry-snow-82af.xncncnxnnsnz.workers.dev
-    ws-opts:
-      path: /
-      headers:
-        Host: dry-snow-82af.xncncnxnnsnz.workers.dev
-    network: ws
-  - name: N67 104.18.79.242
-    type: vless
-    server: 104.18.79.242
+    skip-cert-verify: true
+  - name: N71 134.195.198.163
+    type: ss
+    server: 134.195.198.163
     port: 443
-    uuid: bb2a729c-6185-4170-8769-6f5b9f64d5b8
+    cipher: chacha20-ietf-poly1305
+    password: PmCqK98WqhSC
     udp: true
-    skipCertVerify: true
-    tls: true
-    servername: cloud-sync-3d1512-gw.maziarkish.workers.dev
-    ws-opts:
-      path: /11290579a72cdb4e
-      headers:
-        Host: cloud-sync-3d1512-gw.maziarkish.workers.dev
-    network: ws
-  - name: N68 162.159.228.255
-    type: vless
-    server: 162.159.228.255
-    port: 443
-    uuid: b135a1e0-ebdb-4d46-b3fa-bd1e78580244
+  - name: N72 135.148.42.13
+    type: ss
+    server: 135.148.42.13
+    port: 8388
+    cipher: aes-256-gcm
+    password: "itzvpn@321"
     udp: true
-    skipCertVerify: true
-    tls: true
-    servername: wjwkhoaftdgrt8qus.mp8pmwdgwf3sdapasouszjobjr57nrxxgtx9n.workers.dev
-    ws-opts:
-      path: "/@Marisa_kristi"
-      headers:
-        Host: wjwkhoaftdgrt8qus.mp8pmwdgwf3sdapasouszjobjr57nrxxgtx9n.workers.dev
-    network: ws
-  - name: N69 104.18.12.229
-    type: vless
-    server: 104.18.12.229
-    port: 8443
-    uuid: 1753c03f-39c4-4bf2-ae83-38e90c847e8e
+  - name: N73 15.204.246.108
+    type: ss
+    server: 15.204.246.108
+    port: 8881
+    cipher: aes-256-gcm
+    password: kDWvXYZoTBcGkC4
     udp: true
-    skipCertVerify: true
+  - name: N74 138.199.35.219
+    type: http
+    server: 138.199.35.219
+    port: 9002
+    udp: false
+    username: null
+    password: null
     tls: true
-    servername: ydyg0908.mynameiszt.eu.org
-    ws-opts:
-      path: /
-      headers:
-        Host: ydyg0908.mynameiszt.eu.org
-    network: ws
-  - name: N70 104.18.13.229
-    type: vless
-    server: 104.18.13.229
-    port: 8443
-    uuid: 1753c03f-39c4-4bf2-ae83-38e90c847e8e
-    udp: true
-    skipCertVerify: true
+    skip-cert-verify: true
+  - name: N75 138.199.35.201
+    type: http
+    server: 138.199.35.201
+    port: 9002
+    udp: false
     tls: true
-    servername: ydyg0908.mynameiszt.eu.org
-    ws-opts:
-      path: /
-      headers:
-        Host: ydyg0908.mynameiszt.eu.org
-    network: ws
-  - name: N71 104.25.36.131
-    type: vless
-    server: 104.25.36.131
-    port: 443
-    uuid: 6620fbe6-2c8f-4e0a-ae1b-903b7f504862
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: auto-scale-ad255b-gw.gdjbjfkbfbj.workers.dev
-    ws-opts:
-      path: /80017fc82a762c4a
-      headers:
-        Host: auto-scale-ad255b-gw.gdjbjfkbfbj.workers.dev
-    network: ws
-  - name: N72 104.26.0.1
-    type: vless
-    server: 104.26.0.1
-    port: 443
-    uuid: e56059f1-5a1a-4d0a-a2d0-58ecb4eb2f3f
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: ezaccess-project-f62c30.pages.dev
-    ws-opts:
-      path: /eyJqdW5rIjoiZWlPODVjTnhnaSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
-      headers:
-        Host: ezaccess-project-f62c30.pages.dev
-    network: ws
-  - name: N73 172.66.157.141
-    type: vless
-    server: 172.66.157.141
-    port: 2083
-    uuid: d21d1bf2-206a-41c6-a40c-49bdd1f6f3be
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
-    ws-opts:
-      path: /c216a10ece89acba
-      headers:
-        Host: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
-    network: ws
-  - name: N74 172.67.235.78
-    type: vless
-    server: 172.67.235.78
-    port: 443
-    uuid: 775c9d67-2ef3-47e8-8e23-656b68333da8
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: web-flow-263808-gw.poryya22o.workers.dev
-    ws-opts:
-      path: /1e0b190b5bbf9d36
-      headers:
-        Host: web-flow-263808-gw.poryya22o.workers.dev
-    network: ws
-  - name: N75 188.114.97.6
-    type: vless
-    server: 188.114.97.6
-    port: 443
-    uuid: e56059f1-5a1a-4d0a-a2d0-58ecb4eb2f3f
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: ezaccess-project-f62c30.pages.dev
-    ws-opts:
-      path: /eyJqdW5rIjoiZWlPODVjTnhnaSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
-      headers:
-        Host: ezaccess-project-f62c30.pages.dev
-    network: ws
+    skip-cert-verify: true
 proxy-groups:
   - name: 节点选择
     type: select
@@ -671,16 +603,16 @@ proxy-groups:
       - N63 twmoon1-cdn-route.couldflare-cdn.com
       - N64 171.25.158.95
       - N65 120.136.23.176
-      - N66 dry-snow-82af.xncncnxnnsnz.workers.dev
-      - N67 104.18.79.242
-      - N68 162.159.228.255
-      - N69 104.18.12.229
-      - N70 104.18.13.229
-      - N71 104.25.36.131
-      - N72 104.26.0.1
-      - N73 172.66.157.141
-      - N74 172.67.235.78
-      - N75 188.114.97.6
+      - N66 38.22.17.139
+      - N67 38.22.17.214
+      - N68 15.204.246.111
+      - N69 136.148.77.250
+      - N70 74.208.250.147
+      - N71 134.195.198.163
+      - N72 135.148.42.13
+      - N73 15.204.246.108
+      - N74 138.199.35.219
+      - N75 138.199.35.201
   - name: 自动选择
     type: url-test
     url: "https://www.gstatic.com/generate_204"
@@ -705,16 +637,13 @@ proxy-groups:
       - N58 188.225.33.67
       - N60 free.fugui.lol
       - N64 171.25.158.95
-      - N66 dry-snow-82af.xncncnxnnsnz.workers.dev
-      - N67 104.18.79.242
-      - N68 162.159.228.255
-      - N69 104.18.12.229
-      - N70 104.18.13.229
-      - N71 104.25.36.131
-      - N72 104.26.0.1
-      - N73 172.66.157.141
-      - N74 172.67.235.78
-      - N75 188.114.97.6
+      - N66 38.22.17.139
+      - N67 38.22.17.214
+      - N68 15.204.246.111
+      - N69 136.148.77.250
+      - N71 134.195.198.163
+      - N72 135.148.42.13
+      - N73 15.204.246.108
   - name: ③ 免费池
     type: fallback
     url: "https://www.gstatic.com/generate_204"
@@ -785,16 +714,16 @@ proxy-groups:
       - N63 twmoon1-cdn-route.couldflare-cdn.com
       - N64 171.25.158.95
       - N65 120.136.23.176
-      - N66 dry-snow-82af.xncncnxnnsnz.workers.dev
-      - N67 104.18.79.242
-      - N68 162.159.228.255
-      - N69 104.18.12.229
-      - N70 104.18.13.229
-      - N71 104.25.36.131
-      - N72 104.26.0.1
-      - N73 172.66.157.141
-      - N74 172.67.235.78
-      - N75 188.114.97.6
+      - N66 38.22.17.139
+      - N67 38.22.17.214
+      - N68 15.204.246.111
+      - N69 136.148.77.250
+      - N70 74.208.250.147
+      - N71 134.195.198.163
+      - N72 135.148.42.13
+      - N73 15.204.246.108
+      - N74 138.199.35.219
+      - N75 138.199.35.201
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
