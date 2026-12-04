@@ -1,4 +1,4 @@
-# nodepool  生成于 2026-12-05 04:54:52 (北京时间)
+# nodepool  生成于 2026-12-05 07:56:03 (北京时间)
 # 节点数 52  (自建 0 / 免费额度 0 / 免费池 52)
 # 节点选择 = select, 下设"自动选择"(url-test, 每 120s 全测一遍, 取延迟最低)
 # 想改成按顺序降级, 在节点选择里切到「③ 免费池」(fallback, 成员相同)
@@ -359,27 +359,27 @@ proxies:
       headers:
         Host: farsnewsir.pages.dev
     network: ws
-  - name: N47 15.204.246.108
+  - name: N47 51.79.85.185
+    type: ss
+    server: 51.79.85.185
+    port: 8118
+    cipher: aes-256-gcm
+    password: cdBIDV42DCwnfIN
+    udp: true
+  - name: N48 15.204.246.108
     type: ss
     server: 15.204.246.108
     port: 8881
     cipher: aes-256-gcm
     password: kDWvXYZoTBcGkC4
     udp: true
-  - name: N48 206.223.161.47
+  - name: N49 206.223.161.47
     type: http
     server: 206.223.161.47
     port: 443
     udp: false
     tls: true
     skip-cert-verify: true
-  - name: N49 38.128.66.32
-    type: ss
-    server: 38.128.66.32
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
   - name: N50 23.230.200.136
     type: socks5
     server: 23.230.200.136
@@ -387,18 +387,18 @@ proxies:
     udp: false
     username: uqywawrz
     password: tta09q3b
-  - name: N51 34.43.46.91
+  - name: N51 23.133.176.14
+    type: http
+    server: 23.133.176.14
+    port: 443
+    udp: false
+    tls: true
+    skip-cert-verify: true
+  - name: N52 34.43.46.91
     type: http
     server: 34.43.46.91
     port: 443
     udp: false
-  - name: N52 216.106.178.169
-    type: ss
-    server: 216.106.178.169
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
 proxy-groups:
   - name: 节点选择
     type: select
@@ -451,12 +451,12 @@ proxy-groups:
       - N44 138.199.35.196
       - N45 172.64.69.89
       - N46 104.20.0.89
-      - N47 15.204.246.108
-      - N48 206.223.161.47
-      - N49 38.128.66.32
+      - N47 51.79.85.185
+      - N48 15.204.246.108
+      - N49 206.223.161.47
       - N50 23.230.200.136
-      - N51 34.43.46.91
-      - N52 216.106.178.169
+      - N51 23.133.176.14
+      - N52 34.43.46.91
   - name: 自动选择
     type: url-test
     url: "https://www.gstatic.com/generate_204"
@@ -480,10 +480,9 @@ proxy-groups:
       - N41 171.25.158.95
       - N43 134.195.198.163
       - N46 104.20.0.89
-      - N47 15.204.246.108
-      - N49 38.128.66.32
+      - N47 51.79.85.185
+      - N48 15.204.246.108
       - N50 23.230.200.136
-      - N52 216.106.178.169
   - name: ③ 免费池
     type: fallback
     url: "https://www.gstatic.com/generate_204"
@@ -535,12 +534,12 @@ proxy-groups:
       - N44 138.199.35.196
       - N45 172.64.69.89
       - N46 104.20.0.89
-      - N47 15.204.246.108
-      - N48 206.223.161.47
-      - N49 38.128.66.32
+      - N47 51.79.85.185
+      - N48 15.204.246.108
+      - N49 206.223.161.47
       - N50 23.230.200.136
-      - N51 34.43.46.91
-      - N52 216.106.178.169
+      - N51 23.133.176.14
+      - N52 34.43.46.91
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
