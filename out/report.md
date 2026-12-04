@@ -1,12 +1,12 @@
 # 节点池日报
 
-- 生成时间: 2026-12-04 00:49:48 (UTC)
-- 国内实测: **4137** 条有效 / 共 8420 条, 最新 2026-11-30 22:52 UTC (3.1 天前)
-- 采集去重: **6869** 个
-- 云端延迟存活: **855** 个 (本轮送多站点复检的)
-- 免筛放行: **684** 个 (http/socks5 + 国内实测已知, 不送云端复检)
-- 复检通过: **117** 个 (送检 855)
-- 进候选: **722** 个 (117 复检 + 684 免筛)
+- 生成时间: 2026-12-04 06:02:15 (UTC)
+- 国内实测: **4137** 条有效 / 共 8420 条, 最新 2026-11-30 22:52 UTC (3.3 天前)
+- 采集去重: **6868** 个
+- 云端延迟存活: **812** 个 (本轮送多站点复检的)
+- 免筛放行: **633** 个 (http/socks5 + 国内实测已知, 不送云端复检)
+- 复检通过: **117** 个 (送检 812)
+- 进候选: **671** 个 (117 复检 + 633 免筛)
 - 历史池: **300** 个 (含 7 天内可用过的)
 - 最终订阅: **52** 个节点
 - 订阅内可用率: **80.8%** (能传数据 42 / 未测后备 10 / 共 52)
@@ -51,19 +51,19 @@
 | 36 | http | fan.240104.xyz:443 | -ms | ✓ 能传数据 | 161 KB/s | clashnode |
 | 37 | http | 154.26.192.123:10988 | 62ms | ✓ 能传数据 | 150 KB/s | go4sharing/arch |
 | 38 | vless | free.fugui.lol:51283 | 4496ms | ✓ 能传数据 | 107 KB/s | NoMoreWalls |
-| 39 | http | fan.365747.xyz:443 | 50ms | ✓ 能传数据 | 99 KB/s | go4sharing/arch |
+| 39 | http | fan.365747.xyz:443 | 25ms | ✓ 能传数据 | 99 KB/s | go4sharing/arch |
 | 40 | http | twmoon1-cdn-route.couldflare-cdn.com:1443 | -ms | ✓ 能传数据 | 93 KB/s | go4sharing/arch |
 | 41 | socks5 | 171.25.158.95:1080 | -ms | ✓ 能传数据 | 70 KB/s | clashnode |
 | 42 | http | 120.136.23.176:3128 | -ms | ✓ 能传数据 | 66 KB/s | extra:raw.githubusercontent.com/http.txt |
 | 43 | http | 160.25.196.30:8090 | -ms | 未测 | 1070 KB/s | extra:raw.githubusercontent.com/http.txt |
 | 44 | http | 111.192.28.24:8888 | -ms | 未测 | 399 KB/s | extra:raw.githubusercontent.com/http.txt |
-| 45 | http | 103.176.97.195:8082 | -ms | 未测 | 375 KB/s | extra:raw.githubusercontent.com/http.txt |
-| 46 | http | 103.162.17.203:8080 | -ms | 未测 | 331 KB/s | extra:raw.githubusercontent.com/http.txt |
-| 47 | vless | dry-snow-82af.xncncnxnnsnz.workers.dev:8443 | 23ms | 未测 | - | clashnode |
-| 48 | vless | 104.18.41.145:443 | 23ms | 未测 | - | clashnode |
-| 49 | vless | 104.18.79.242:443 | 23ms | 未测 | - | clashnode |
-| 50 | vless | 162.159.153.4:443 | 23ms | 未测 | - | clashnode |
-| 51 | vless | 162.159.228.255:443 | 23ms | 未测 | - | clashnode |
-| 52 | vless | 188.114.97.6:443 | 23ms | 未测 | - | clashnode |
+| 45 | vless | 104.18.79.242:443 | 23ms | 未测 | - | clashnode |
+| 46 | vless | 162.159.228.255:443 | 23ms | 未测 | - | clashnode |
+| 47 | vless | 104.18.12.229:8443 | 24ms | 未测 | - | clashnode |
+| 48 | vless | 104.18.13.229:8443 | 24ms | 未测 | - | clashnode |
+| 49 | vless | 104.25.36.131:443 | 24ms | 未测 | - | clashnode |
+| 50 | vless | 104.26.0.1:443 | 24ms | 未测 | - | clashnode |
+| 51 | vless | 172.66.157.141:2083 | 24ms | 未测 | - | clashnode |
+| 52 | vless | 172.67.235.78:443 | 24ms | 未测 | - | clashnode |
 
 > 排序依据是中国网络实测下载速度; 手机端的 url-test 会在当场再择优一次。
