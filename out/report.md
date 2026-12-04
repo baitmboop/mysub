@@ -1,12 +1,12 @@
 # 节点池日报
 
-- 生成时间: 2026-12-04 12:01:26 (UTC)
-- 国内实测: **4137** 条有效 / 共 8420 条, 最新 2026-11-30 22:52 UTC (3.5 天前)
-- 采集去重: **6940** 个
-- 云端延迟存活: **737** 个 (本轮送多站点复检的)
-- 免筛放行: **641** 个 (http/socks5 + 国内实测已知, 不送云端复检)
-- 复检通过: **114** 个 (送检 737)
-- 进候选: **679** 个 (114 复检 + 641 免筛)
+- 生成时间: 2026-12-04 17:59:52 (UTC)
+- 国内实测: **4137** 条有效 / 共 8420 条, 最新 2026-11-30 22:52 UTC (3.8 天前)
+- 采集去重: **6977** 个
+- 云端延迟存活: **736** 个 (本轮送多站点复检的)
+- 免筛放行: **635** 个 (http/socks5 + 国内实测已知, 不送云端复检)
+- 复检通过: **114** 个 (送检 736)
+- 进候选: **673** 个 (114 复检 + 635 免筛)
 - 历史池: **300** 个 (含 7 天内可用过的)
 - 最终订阅: **52** 个节点
 - 订阅内可用率: **80.8%** (能传数据 42 / 未测后备 10 / 共 52)
@@ -49,7 +49,7 @@
 | 34 | http | 201.190.178.191:8080 | -ms | ✓ 能传数据 | 228 KB/s | extra:raw.githubusercontent.com/http.txt |
 | 35 | http | 189.51.168.165:999 | -ms | ✓ 能传数据 | 195 KB/s | extra:raw.githubusercontent.com/http.txt |
 | 36 | http | fan.240104.xyz:443 | -ms | ✓ 能传数据 | 161 KB/s | clashnode |
-| 37 | http | 154.26.192.123:10988 | 62ms | ✓ 能传数据 | 150 KB/s | go4sharing/arch |
+| 37 | http | 154.26.192.123:10988 | 49ms | ✓ 能传数据 | 150 KB/s | go4sharing/arch |
 | 38 | vless | free.fugui.lol:51283 | 4496ms | ✓ 能传数据 | 107 KB/s | NoMoreWalls |
 | 39 | http | fan.365747.xyz:443 | 25ms | ✓ 能传数据 | 99 KB/s | go4sharing/arch |
 | 40 | http | twmoon1-cdn-route.couldflare-cdn.com:1443 | -ms | ✓ 能传数据 | 93 KB/s | go4sharing/arch |
@@ -59,11 +59,11 @@
 | 44 | http | 138.199.35.196:9002 | 12ms | 未测 | - | clashnode |
 | 45 | http | 172.64.69.89:443 | 27ms | 未测 | - | NoMoreWalls |
 | 46 | vless | 104.20.0.89:2053 | 34ms | 未测 | - | clashnode |
-| 47 | ss | 51.79.85.185:8118 | 17ms | 未测 | - | NoMoreWalls |
-| 48 | http | 206.223.161.47:443 | 23ms | 未测 | - | clashnode |
-| 49 | socks5 | 23.230.200.136:62000 | 42ms | 未测 | - | NoMoreWalls |
-| 50 | http | 34.43.46.91:443 | 43ms | 未测 | - | extra:raw.githubusercontent.com/http.txt |
-| 51 | http | 38.247.141.135:443 | 45ms | 未测 | - | go4sharing/arch |
-| 52 | ss | 95.215.201.18:19999 | 45ms | 未测 | - | mahdibland |
+| 47 | http | 206.223.161.47:443 | 23ms | 未测 | - | clashnode |
+| 48 | socks5 | 23.230.200.136:62000 | 42ms | 未测 | - | NoMoreWalls |
+| 49 | http | 34.43.46.91:443 | 43ms | 未测 | - | extra:raw.githubusercontent.com/http.txt |
+| 50 | socks5 | 66.253.2.69:62000 | 45ms | 未测 | - | NoMoreWalls |
+| 51 | ss | 95.215.201.18:19999 | 46ms | 未测 | - | mahdibland |
+| 52 | ss | 51.222.136.236:8882 | 43ms | 未测 | - | NoMoreWalls |
 
 > 排序依据是中国网络实测下载速度; 手机端的 url-test 会在当场再择优一次。
