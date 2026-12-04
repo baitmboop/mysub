@@ -1,4 +1,4 @@
-# nodepool  生成于 2026-12-04 14:02:15 (北京时间)
+# nodepool  生成于 2026-12-04 17:06:40 (北京时间)
 # 节点数 52  (自建 0 / 免费额度 0 / 免费池 52)
 # 节点选择 = select, 下设"自动选择"(url-test, 每 120s 全测一遍, 取延迟最低)
 # 想改成按顺序降级, 在节点选择里切到「③ 免费池」(fallback, 成员相同)
@@ -320,128 +320,81 @@ proxies:
     server: 120.136.23.176
     port: 3128
     udp: false
-  - name: N43 160.25.196.30
-    type: http
-    server: 160.25.196.30
-    port: 8090
-    udp: false
-  - name: N44 111.192.28.24
-    type: http
-    server: 111.192.28.24
-    port: 8888
-    udp: false
-  - name: N45 104.18.79.242
-    type: vless
-    server: 104.18.79.242
+  - name: N43 134.195.198.163
+    type: ss
+    server: 134.195.198.163
     port: 443
-    uuid: bb2a729c-6185-4170-8769-6f5b9f64d5b8
+    cipher: chacha20-ietf-poly1305
+    password: PmCqK98WqhSC
     udp: true
-    skipCertVerify: true
+  - name: N44 138.199.35.196
+    type: http
+    server: 138.199.35.196
+    port: 9002
+    udp: false
     tls: true
-    servername: cloud-sync-3d1512-gw.maziarkish.workers.dev
-    ws-opts:
-      path: /11290579a72cdb4e
-      headers:
-        Host: cloud-sync-3d1512-gw.maziarkish.workers.dev
-    network: ws
-  - name: N46 162.159.228.255
-    type: vless
-    server: 162.159.228.255
+    skip-cert-verify: true
+  - name: N45 172.64.69.89
+    type: http
+    server: 172.64.69.89
     port: 443
-    uuid: b135a1e0-ebdb-4d46-b3fa-bd1e78580244
-    udp: true
-    skipCertVerify: true
+    udp: false
     tls: true
-    servername: wjwkhoaftdgrt8qus.mp8pmwdgwf3sdapasouszjobjr57nrxxgtx9n.workers.dev
-    ws-opts:
-      path: "/@Marisa_kristi"
-      headers:
-        Host: wjwkhoaftdgrt8qus.mp8pmwdgwf3sdapasouszjobjr57nrxxgtx9n.workers.dev
-    network: ws
-  - name: N47 104.18.12.229
+    skip-cert-verify: true
+  - name: N46 104.20.0.89
     type: vless
-    server: 104.18.12.229
-    port: 8443
-    uuid: 1753c03f-39c4-4bf2-ae83-38e90c847e8e
+    server: 104.20.0.89
+    port: 2053
+    uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
     udp: true
     skipCertVerify: true
     tls: true
-    servername: ydyg0908.mynameiszt.eu.org
+    servername: farsnewsir.pages.dev
     ws-opts:
       path: /
       headers:
-        Host: ydyg0908.mynameiszt.eu.org
+        Host: farsnewsir.pages.dev
     network: ws
-  - name: N48 104.18.13.229
-    type: vless
-    server: 104.18.13.229
-    port: 8443
-    uuid: 1753c03f-39c4-4bf2-ae83-38e90c847e8e
+  - name: N47 51.79.85.185
+    type: ss
+    server: 51.79.85.185
+    port: 8118
+    cipher: aes-256-gcm
+    password: cdBIDV42DCwnfIN
     udp: true
-    skipCertVerify: true
-    tls: true
-    servername: ydyg0908.mynameiszt.eu.org
-    ws-opts:
-      path: /
-      headers:
-        Host: ydyg0908.mynameiszt.eu.org
-    network: ws
-  - name: N49 104.25.36.131
-    type: vless
-    server: 104.25.36.131
+  - name: N48 206.223.161.47
+    type: http
+    server: 206.223.161.47
     port: 443
-    uuid: 6620fbe6-2c8f-4e0a-ae1b-903b7f504862
-    udp: true
-    skipCertVerify: true
+    udp: false
     tls: true
-    servername: auto-scale-ad255b-gw.gdjbjfkbfbj.workers.dev
-    ws-opts:
-      path: /80017fc82a762c4a
-      headers:
-        Host: auto-scale-ad255b-gw.gdjbjfkbfbj.workers.dev
-    network: ws
-  - name: N50 104.26.0.1
-    type: vless
-    server: 104.26.0.1
+    skip-cert-verify: true
+  - name: N49 34.43.46.91
+    type: http
+    server: 34.43.46.91
     port: 443
-    uuid: e56059f1-5a1a-4d0a-a2d0-58ecb4eb2f3f
+    udp: false
+  - name: N50 51.222.136.236
+    type: ss
+    server: 51.222.136.236
+    port: 8882
+    cipher: aes-256-gcm
+    password: kDWvXYZoTBcGkC4
     udp: true
-    skipCertVerify: true
-    tls: true
-    servername: ezaccess-project-f62c30.pages.dev
-    ws-opts:
-      path: /eyJqdW5rIjoiZWlPODVjTnhnaSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
-      headers:
-        Host: ezaccess-project-f62c30.pages.dev
-    network: ws
-  - name: N51 172.66.157.141
-    type: vless
-    server: 172.66.157.141
-    port: 2083
-    uuid: d21d1bf2-206a-41c6-a40c-49bdd1f6f3be
+  - name: N51 169.197.142.68
+    type: ss
+    server: 169.197.142.68
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-    skipCertVerify: true
-    tls: true
-    servername: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
-    ws-opts:
-      path: /c216a10ece89acba
-      headers:
-        Host: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
-    network: ws
-  - name: N52 172.67.235.78
-    type: vless
-    server: 172.67.235.78
-    port: 443
-    uuid: 775c9d67-2ef3-47e8-8e23-656b68333da8
+  - name: N52 192.99.151.230
+    type: ss
+    server: 192.99.151.230
+    port: 8388
+    cipher: aes-256-gcm
+    password: "itzvpn@321"
     udp: true
-    skipCertVerify: true
-    tls: true
-    servername: web-flow-263808-gw.poryya22o.workers.dev
-    ws-opts:
-      path: /1e0b190b5bbf9d36
-      headers:
-        Host: web-flow-263808-gw.poryya22o.workers.dev
-    network: ws
 proxy-groups:
   - name: 节点选择
     type: select
@@ -490,16 +443,16 @@ proxy-groups:
       - N40 twmoon1-cdn-route.couldflare-cdn.com
       - N41 171.25.158.95
       - N42 120.136.23.176
-      - N43 160.25.196.30
-      - N44 111.192.28.24
-      - N45 104.18.79.242
-      - N46 162.159.228.255
-      - N47 104.18.12.229
-      - N48 104.18.13.229
-      - N49 104.25.36.131
-      - N50 104.26.0.1
-      - N51 172.66.157.141
-      - N52 172.67.235.78
+      - N43 134.195.198.163
+      - N44 138.199.35.196
+      - N45 172.64.69.89
+      - N46 104.20.0.89
+      - N47 51.79.85.185
+      - N48 206.223.161.47
+      - N49 34.43.46.91
+      - N50 51.222.136.236
+      - N51 169.197.142.68
+      - N52 192.99.151.230
   - name: 自动选择
     type: url-test
     url: "https://www.gstatic.com/generate_204"
@@ -521,14 +474,12 @@ proxy-groups:
       - N33 213.183.45.23
       - N38 free.fugui.lol
       - N41 171.25.158.95
-      - N45 104.18.79.242
-      - N46 162.159.228.255
-      - N47 104.18.12.229
-      - N48 104.18.13.229
-      - N49 104.25.36.131
-      - N50 104.26.0.1
-      - N51 172.66.157.141
-      - N52 172.67.235.78
+      - N43 134.195.198.163
+      - N46 104.20.0.89
+      - N47 51.79.85.185
+      - N50 51.222.136.236
+      - N51 169.197.142.68
+      - N52 192.99.151.230
   - name: ③ 免费池
     type: fallback
     url: "https://www.gstatic.com/generate_204"
@@ -576,16 +527,16 @@ proxy-groups:
       - N40 twmoon1-cdn-route.couldflare-cdn.com
       - N41 171.25.158.95
       - N42 120.136.23.176
-      - N43 160.25.196.30
-      - N44 111.192.28.24
-      - N45 104.18.79.242
-      - N46 162.159.228.255
-      - N47 104.18.12.229
-      - N48 104.18.13.229
-      - N49 104.25.36.131
-      - N50 104.26.0.1
-      - N51 172.66.157.141
-      - N52 172.67.235.78
+      - N43 134.195.198.163
+      - N44 138.199.35.196
+      - N45 172.64.69.89
+      - N46 104.20.0.89
+      - N47 51.79.85.185
+      - N48 206.223.161.47
+      - N49 34.43.46.91
+      - N50 51.222.136.236
+      - N51 169.197.142.68
+      - N52 192.99.151.230
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
