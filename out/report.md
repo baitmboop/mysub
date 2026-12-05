@@ -1,12 +1,12 @@
 # 节点池日报
 
-- 生成时间: 2026-12-04 23:56:03 (UTC)
-- 国内实测: **4137** 条有效 / 共 8420 条, 最新 2026-11-30 22:52 UTC (4.0 天前)
-- 采集去重: **6573** 个
-- 云端延迟存活: **733** 个 (本轮送多站点复检的)
-- 免筛放行: **615** 个 (http/socks5 + 国内实测已知, 不送云端复检)
-- 复检通过: **118** 个 (送检 733)
-- 进候选: **652** 个 (118 复检 + 615 免筛)
+- 生成时间: 2026-12-05 02:59:33 (UTC)
+- 国内实测: **4137** 条有效 / 共 8420 条, 最新 2026-11-30 22:52 UTC (4.2 天前)
+- 采集去重: **6591** 个
+- 云端延迟存活: **868** 个 (本轮送多站点复检的)
+- 免筛放行: **605** 个 (http/socks5 + 国内实测已知, 不送云端复检)
+- 复检通过: **119** 个 (送检 868)
+- 进候选: **642** 个 (119 复检 + 605 免筛)
 - 历史池: **300** 个 (含 7 天内可用过的)
 - 最终订阅: **52** 个节点
 - 订阅内可用率: **80.8%** (能传数据 42 / 未测后备 10 / 共 52)
@@ -16,7 +16,7 @@
 | 1 | http | 1d4bbbb8-taz0g0-tcfva5-duku.fr.oshuawei.com:443 | -ms | ✓ 能传数据 | 2782 KB/s | go4sharing/arch |
 | 2 | hysteria2 | 135.126.21.107:443 | 1099ms | ✓ 能传数据 | 2553 KB/s | NoMoreWalls |
 | 3 | ss | 202.50.253.27:19999 | 741ms | ✓ 能传数据 | 2203 KB/s | NoMoreWalls |
-| 4 | http | b28190fe-tegxs0-th9kx9-1os43.se.oshuawei.com:443 | 30ms | ✓ 能传数据 | 2148 KB/s | go4sharing/arch |
+| 4 | http | b28190fe-tegxs0-th9kx9-1os43.se.oshuawei.com:443 | -ms | ✓ 能传数据 | 2148 KB/s | go4sharing/arch |
 | 5 | ss | 202.50.253.81:19999 | 733ms | ✓ 能传数据 | 2130 KB/s | NoMoreWalls |
 | 6 | vless | 31.58.212.76:8443 | 1188ms | ✓ 能传数据 | 1943 KB/s | tg:@byxiaoxi→blog |
 | 7 | http | 176.111.37.5:39811 | -ms | ✓ 能传数据 | 1882 KB/s | extra:raw.githubusercontent.com/http.txt |
@@ -55,15 +55,15 @@
 | 40 | http | twmoon1-cdn-route.couldflare-cdn.com:1443 | -ms | ✓ 能传数据 | 93 KB/s | go4sharing/arch |
 | 41 | socks5 | 171.25.158.95:1080 | -ms | ✓ 能传数据 | 70 KB/s | clashnode |
 | 42 | http | 120.136.23.176:3128 | -ms | ✓ 能传数据 | 66 KB/s | extra:raw.githubusercontent.com/http.txt |
-| 43 | ss | 134.195.198.163:443 | 36ms | 未测 | - | clashnode |
-| 44 | http | 138.199.35.196:9002 | 12ms | 未测 | - | clashnode |
-| 45 | http | 172.64.69.89:443 | 27ms | 未测 | - | NoMoreWalls |
-| 46 | vless | 104.20.0.89:2053 | 34ms | 未测 | - | clashnode |
-| 47 | ss | 51.79.85.185:8118 | 17ms | 未测 | - | NoMoreWalls |
-| 48 | ss | 15.204.246.108:8881 | 38ms | 未测 | - | NoMoreWalls |
-| 49 | http | 206.223.161.47:443 | 23ms | 未测 | - | clashnode |
-| 50 | socks5 | 23.230.200.136:62000 | 42ms | 未测 | - | NoMoreWalls |
-| 51 | http | 23.133.176.14:443 | 44ms | 未测 | - | clashnode |
-| 52 | http | 34.43.46.91:443 | 43ms | 未测 | - | extra:raw.githubusercontent.com/http.txt |
+| 43 | vless | dry-snow-82af.xncncnxnnsnz.workers.dev:8443 | 23ms | 未测 | - | clashnode |
+| 44 | vless | 104.18.41.145:443 | 23ms | 未测 | - | clashnode |
+| 45 | vless | 104.18.79.242:443 | 23ms | 未测 | - | clashnode |
+| 46 | vless | 162.159.228.255:443 | 23ms | 未测 | - | clashnode |
+| 47 | vless | 188.114.97.6:443 | 23ms | 未测 | - | clashnode |
+| 48 | vless | 104.26.0.1:443 | 24ms | 未测 | - | clashnode |
+| 49 | vless | 172.66.157.141:2083 | 24ms | 未测 | - | clashnode |
+| 50 | vless | 172.67.235.78:443 | 24ms | 未测 | - | clashnode |
+| 51 | vless | 188.114.97.6:8080 | 24ms | 未测 | - | clashnode |
+| 52 | vless | www.visa.com.sg:8443 | 24ms | 未测 | - | clashnode |
 
 > 排序依据是中国网络实测下载速度; 手机端的 url-test 会在当场再择优一次。
