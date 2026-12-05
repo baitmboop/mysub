@@ -21850,6 +21850,19 @@
  },
  {
   "proto": "ss",
+  "server": "18.130.7.16",
+  "port": 443,
+  "cipher": "2022-blake3-chacha20-poly1305",
+  "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=",
+  "name": "filembad-13",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "a8e55a7f012252b2",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "ss",
   "server": "18.132.195.197",
   "port": 443,
   "cipher": "MZr\u0016%](6\u000f\u000e\u000eY;S\u0003x6\u0014i6\u0014\u000b쭆F\u0002^\u001at\bǍ",
@@ -27214,6 +27227,19 @@
   "fp": "66560e1b82dc3743",
   "sources": [
    "go4sharing/arch"
+  ]
+ },
+ {
+  "proto": "ss",
+  "server": "35.158.143.139",
+  "port": 443,
+  "cipher": "2022-blake3-chacha20-poly1305",
+  "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
+  "name": "filembad-2",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "ed875146e7b584fa",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -34598,6 +34624,19 @@
  },
  {
   "proto": "ss",
+  "server": "get.farabot.lol",
+  "port": 28060,
+  "cipher": "chacha20-ietf-poly1305",
+  "password": "LIz4qIUvnd01fVifaMxNya_j",
+  "name": "filembad-22",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "4633120584bc9a35",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "ss",
   "server": "gurvpn-bot.outlinekeys.net",
   "port": 4443,
   "name": "瑞典 - 斯德哥尔摩 - Aeza International LTD - 1",
@@ -41618,6 +41657,23 @@
  },
  {
   "proto": "trojan",
+  "server": "167.82.76.7",
+  "port": 443,
+  "password": "MiTiVPN",
+  "sni": "ssl.fastly.com",
+  "network": "ws",
+  "path": "@mehrosaboran",
+  "host": "mitivpn---ss--s---mitivpn-33.global.ssl.fastly.net",
+  "skipCertVerify": false,
+  "name": "canfingV2rayNG-53",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "24f322eedc845455",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "trojan",
   "server": "167.99.35.193",
   "port": 2053,
   "name": "荷兰 - 阿姆斯特丹 - 5",
@@ -47355,6 +47411,23 @@
   "fp": "03652d8d08f1b7d3",
   "sources": [
    "go4sharing/arch"
+  ]
+ },
+ {
+  "proto": "trojan",
+  "server": "56.228.1.76",
+  "port": 8054,
+  "password": "bkod2kzcke1rgm5u",
+  "sni": "buckeye-retail-website.amazon.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "skipCertVerify": false,
+  "name": "filembad-61",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "9465babf05b0ad9a",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -65059,7 +65132,8 @@
   "fp": "eb4859180e7690ee",
   "sources": [
    "tg:@oneclickvpnkeys",
-   "anaer/Sub"
+   "anaer/Sub",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -76107,6 +76181,28 @@
  },
  {
   "proto": "vless",
+  "server": "hw7.jirjirakirani.com",
+  "port": 993,
+  "uuid": "76f48d1f-113a-4f4a-b67b-ecc8dc172218",
+  "tls": true,
+  "sni": "hw7.jirjirakirani.com.",
+  "network": "ws",
+  "path": "/",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "canfingV2rayNG-194",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "00a1066703d63956",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "ide.vipvirtualnet.eu",
   "port": 9990,
   "name": "🇦🇪AE阿联酋丨yoyapai.com",
@@ -77175,6 +77271,28 @@
  },
  {
   "proto": "vless",
+  "server": "panel.apexkey.store",
+  "port": 2053,
+  "uuid": "cdb7fa1d-6e7a-467c-da9c-da363c7bf779",
+  "tls": true,
+  "sni": "www.cloudflare.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "DEFJSLdILrvauMpwtpvFZddadpt3rNtv03Dui2EkmRk",
+  "sid": "68",
+  "utls": "chrome",
+  "reality": true,
+  "name": "canfingV2rayNG-292",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "4e5371f335cbb178",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "perplexity.ai",
   "port": 443,
   "uuid": "ffec601b-ea61-473d-8105-d20873cb1f81",
@@ -77509,6 +77627,28 @@
   "fp": "69e93066f0b07873",
   "sources": [
    "tg:@byxiaoxi→blog"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "rial-ge5.torshikhoone.ir",
+  "port": 443,
+  "uuid": "6af58713-a88c-4cfc-83e3-dfc66849b6cf",
+  "tls": true,
+  "sni": "tgju.org",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "eCt1lJtFXHID16IAEA4nw3xFcMejrnauZqIE_Jf5qEw",
+  "sid": "b1c9c3d3cc3b662b",
+  "utls": "chrome",
+  "reality": true,
+  "name": "canfingV2rayNG-184",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "28604ccc10ee521e",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
