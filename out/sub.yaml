@@ -1,4 +1,4 @@
-# nodepool  生成于 2026-12-05 22:47:26 (北京时间)
+# nodepool  生成于 2026-12-06 01:47:13 (北京时间)
 # 节点数 52  (自建 0 / 免费额度 0 / 免费池 52)
 # 节点选择 = select, 下设"自动选择"(url-test, 每 120s 全测一遍, 取延迟最低)
 # 想改成按顺序降级, 在节点选择里切到「③ 免费池」(fallback, 成员相同)
@@ -362,48 +362,53 @@ proxies:
     cipher: aes-256-gcm
     password: kDWvXYZoTBcGkC4
     udp: true
-  - name: N47 38.91.107.188
-    type: ss
-    server: 38.91.107.188
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-  - name: N48 193.151.160.9
-    type: ss
-    server: 193.151.160.9
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-  - name: N49 149.40.57.138
+  - name: N47 149.40.57.138
     type: ss
     server: 149.40.57.138
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: N50 162.251.62.31
-    type: ss
-    server: 162.251.62.31
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-  - name: N51 193.151.160.18
-    type: ss
-    server: 193.151.160.18
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-  - name: N52 23.133.176.14
+  - name: N48 23.133.176.14
     type: http
     server: 23.133.176.14
     port: 443
     udp: false
     tls: true
     skip-cert-verify: true
+  - name: N49 149.40.57.135
+    type: vless
+    server: 149.40.57.135
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    udp: true
+    skipCertVerify: true
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    client-fingerprint: chrome
+  - name: N50 34.43.46.91
+    type: http
+    server: 34.43.46.91
+    port: 443
+    udp: false
+  - name: N51 108.181.88.2
+    type: ss
+    server: 108.181.88.2
+    port: 443
+    cipher: chacha20-ietf-poly1305
+    password: 6yzcGxLalx0T
+    udp: true
+  - name: N52 149.40.57.134
+    type: ss
+    server: 149.40.57.134
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
 proxy-groups:
   - name: 节点选择
     type: select
@@ -456,12 +461,12 @@ proxy-groups:
       - N44 172.64.69.89
       - N45 104.20.0.89
       - N46 15.204.246.108
-      - N47 38.91.107.188
-      - N48 193.151.160.9
-      - N49 149.40.57.138
-      - N50 162.251.62.31
-      - N51 193.151.160.18
-      - N52 23.133.176.14
+      - N47 149.40.57.138
+      - N48 23.133.176.14
+      - N49 149.40.57.135
+      - N50 34.43.46.91
+      - N51 108.181.88.2
+      - N52 149.40.57.134
   - name: 自动选择
     type: url-test
     url: "https://www.gstatic.com/generate_204"
@@ -486,11 +491,10 @@ proxy-groups:
       - N43 134.195.198.163
       - N45 104.20.0.89
       - N46 15.204.246.108
-      - N47 38.91.107.188
-      - N48 193.151.160.9
-      - N49 149.40.57.138
-      - N50 162.251.62.31
-      - N51 193.151.160.18
+      - N47 149.40.57.138
+      - N49 149.40.57.135
+      - N51 108.181.88.2
+      - N52 149.40.57.134
   - name: ③ 免费池
     type: fallback
     url: "https://www.gstatic.com/generate_204"
@@ -542,12 +546,12 @@ proxy-groups:
       - N44 172.64.69.89
       - N45 104.20.0.89
       - N46 15.204.246.108
-      - N47 38.91.107.188
-      - N48 193.151.160.9
-      - N49 149.40.57.138
-      - N50 162.251.62.31
-      - N51 193.151.160.18
-      - N52 23.133.176.14
+      - N47 149.40.57.138
+      - N48 23.133.176.14
+      - N49 149.40.57.135
+      - N50 34.43.46.91
+      - N51 108.181.88.2
+      - N52 149.40.57.134
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
