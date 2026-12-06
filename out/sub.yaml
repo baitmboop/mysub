@@ -1,4 +1,4 @@
-# nodepool  生成于 2026-12-06 07:42:12 (北京时间)
+# nodepool  生成于 2026-12-06 10:55:12 (北京时间)
 # 节点数 52  (自建 0 / 免费额度 0 / 免费池 52)
 # 节点选择 = select, 下设"自动选择"(url-test, 每 120s 全测一遍, 取延迟最低)
 # 想改成按顺序降级, 在节点选择里切到「③ 免费池」(fallback, 成员相同)
@@ -327,88 +327,146 @@ proxies:
     server: 120.136.23.176
     port: 3128
     udp: false
-  - name: N43 172.64.69.89
-    type: http
-    server: 172.64.69.89
-    port: 443
-    udp: false
-    tls: true
-    skip-cert-verify: true
-  - name: N44 104.20.0.89
+  - name: N43 104.18.41.145
     type: vless
-    server: 104.20.0.89
-    port: 2053
-    uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
+    server: 104.18.41.145
+    port: 443
+    uuid: 4d945644-69ab-47e0-98b3-d43a6313135d
     udp: true
     skipCertVerify: true
     tls: true
-    servername: farsnewsir.pages.dev
+    servername: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
+    ws-opts:
+      path: /vl/SaXqikbSPA3ImtmZKAFin?ed=2560
+      headers:
+        Host: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
+    network: ws
+  - name: N44 104.18.79.242
+    type: vless
+    server: 104.18.79.242
+    port: 443
+    uuid: bb2a729c-6185-4170-8769-6f5b9f64d5b8
+    udp: true
+    skipCertVerify: true
+    tls: true
+    servername: cloud-sync-3d1512-gw.maziarkish.workers.dev
+    ws-opts:
+      path: /11290579a72cdb4e
+      headers:
+        Host: cloud-sync-3d1512-gw.maziarkish.workers.dev
+    network: ws
+  - name: N45 162.159.228.255
+    type: vless
+    server: 162.159.228.255
+    port: 443
+    uuid: b135a1e0-ebdb-4d46-b3fa-bd1e78580244
+    udp: true
+    skipCertVerify: true
+    tls: true
+    servername: wjwkhoaftdgrt8qus.mp8pmwdgwf3sdapasouszjobjr57nrxxgtx9n.workers.dev
+    ws-opts:
+      path: "/@Marisa_kristi"
+      headers:
+        Host: wjwkhoaftdgrt8qus.mp8pmwdgwf3sdapasouszjobjr57nrxxgtx9n.workers.dev
+    network: ws
+  - name: N46 104.26.0.1
+    type: vless
+    server: 104.26.0.1
+    port: 443
+    uuid: e56059f1-5a1a-4d0a-a2d0-58ecb4eb2f3f
+    udp: true
+    skipCertVerify: true
+    tls: true
+    servername: ezaccess-project-f62c30.pages.dev
+    ws-opts:
+      path: /eyJqdW5rIjoiZWlPODVjTnhnaSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
+      headers:
+        Host: ezaccess-project-f62c30.pages.dev
+    network: ws
+  - name: N47 172.66.157.141
+    type: vless
+    server: 172.66.157.141
+    port: 2083
+    uuid: d21d1bf2-206a-41c6-a40c-49bdd1f6f3be
+    udp: true
+    skipCertVerify: true
+    tls: true
+    servername: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
+    ws-opts:
+      path: /c216a10ece89acba
+      headers:
+        Host: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
+    network: ws
+  - name: N48 172.67.235.78
+    type: vless
+    server: 172.67.235.78
+    port: 443
+    uuid: 775c9d67-2ef3-47e8-8e23-656b68333da8
+    udp: true
+    skipCertVerify: true
+    tls: true
+    servername: web-flow-263808-gw.poryya22o.workers.dev
+    ws-opts:
+      path: /1e0b190b5bbf9d36
+      headers:
+        Host: web-flow-263808-gw.poryya22o.workers.dev
+    network: ws
+  - name: N49 188.114.97.6
+    type: vless
+    server: 188.114.97.6
+    port: 443
+    uuid: e56059f1-5a1a-4d0a-a2d0-58ecb4eb2f3f
+    udp: true
+    skipCertVerify: true
+    tls: true
+    servername: ezaccess-project-f62c30.pages.dev
+    ws-opts:
+      path: /eyJqdW5rIjoiZWlPODVjTnhnaSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
+      headers:
+        Host: ezaccess-project-f62c30.pages.dev
+    network: ws
+  - name: N50 8.35.211.114
+    type: vless
+    server: 8.35.211.114
+    port: 2053
+    uuid: 56e4896e-90a9-4fe0-8480-90d3d68b9928
+    udp: true
+    skipCertVerify: true
+    tls: true
+    servername: go.iranfree.de5.net
     ws-opts:
       path: /
       headers:
-        Host: farsnewsir.pages.dev
+        Host: go.iranfree.de5.net
     network: ws
-  - name: N45 15.204.246.108
-    type: ss
-    server: 15.204.246.108
-    port: 8881
-    cipher: aes-256-gcm
-    password: kDWvXYZoTBcGkC4
-    udp: true
-  - name: N46 23.133.176.14
-    type: http
-    server: 23.133.176.14
-    port: 443
-    udp: false
-    tls: true
-    skip-cert-verify: true
-  - name: N47 149.40.57.135
+  - name: N51 www.visa.com.sg
     type: vless
-    server: 149.40.57.135
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    server: www.visa.com.sg
+    port: 8443
+    uuid: 1753c03f-39c4-4bf2-ae83-38e90c847e8e
     udp: true
     skipCertVerify: true
-    flow: xtls-rprx-vision
     tls: true
-    servername: cloudflare.com
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-    client-fingerprint: chrome
-  - name: N48 34.43.46.91
-    type: http
-    server: 34.43.46.91
-    port: 443
-    udp: false
-  - name: N49 108.181.88.2
-    type: ss
-    server: 108.181.88.2
-    port: 443
-    cipher: chacha20-ietf-poly1305
-    password: 6yzcGxLalx0T
+    servername: ydyg0908.mynameiszt.eu.org
+    ws-opts:
+      path: /
+      headers:
+        Host: ydyg0908.mynameiszt.eu.org
+    network: ws
+  - name: N52 104.16.82.253
+    type: vless
+    server: 104.16.82.253
+    port: 2087
+    uuid: d21d1bf2-206a-41c6-a40c-49bdd1f6f3be
     udp: true
-  - name: N50 38.128.66.32
-    type: ss
-    server: 38.128.66.32
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-  - name: N51 216.106.178.169
-    type: ss
-    server: 216.106.178.169
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-  - name: N52 67.220.73.178
-    type: ss
-    server: 67.220.73.178
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
+    skipCertVerify: true
+    tls: true
+    servername: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
+    ws-opts:
+      path: /c216a10ece89acba
+      headers:
+        Host: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
+    network: ws
 proxy-groups:
   - name: 节点选择
     type: select
@@ -457,16 +515,16 @@ proxy-groups:
       - N40 twmoon1-cdn-route.couldflare-cdn.com
       - N41 171.25.158.95
       - N42 120.136.23.176
-      - N43 172.64.69.89
-      - N44 104.20.0.89
-      - N45 15.204.246.108
-      - N46 23.133.176.14
-      - N47 149.40.57.135
-      - N48 34.43.46.91
-      - N49 108.181.88.2
-      - N50 38.128.66.32
-      - N51 216.106.178.169
-      - N52 67.220.73.178
+      - N43 104.18.41.145
+      - N44 104.18.79.242
+      - N45 162.159.228.255
+      - N46 104.26.0.1
+      - N47 172.66.157.141
+      - N48 172.67.235.78
+      - N49 188.114.97.6
+      - N50 8.35.211.114
+      - N51 www.visa.com.sg
+      - N52 104.16.82.253
   - name: 自动选择
     type: url-test
     url: "https://www.gstatic.com/generate_204"
@@ -488,13 +546,16 @@ proxy-groups:
       - N33 213.183.45.23
       - N38 free.fugui.lol
       - N41 171.25.158.95
-      - N44 104.20.0.89
-      - N45 15.204.246.108
-      - N47 149.40.57.135
-      - N49 108.181.88.2
-      - N50 38.128.66.32
-      - N51 216.106.178.169
-      - N52 67.220.73.178
+      - N43 104.18.41.145
+      - N44 104.18.79.242
+      - N45 162.159.228.255
+      - N46 104.26.0.1
+      - N47 172.66.157.141
+      - N48 172.67.235.78
+      - N49 188.114.97.6
+      - N50 8.35.211.114
+      - N51 www.visa.com.sg
+      - N52 104.16.82.253
   - name: ③ 免费池
     type: fallback
     url: "https://www.gstatic.com/generate_204"
@@ -542,16 +603,16 @@ proxy-groups:
       - N40 twmoon1-cdn-route.couldflare-cdn.com
       - N41 171.25.158.95
       - N42 120.136.23.176
-      - N43 172.64.69.89
-      - N44 104.20.0.89
-      - N45 15.204.246.108
-      - N46 23.133.176.14
-      - N47 149.40.57.135
-      - N48 34.43.46.91
-      - N49 108.181.88.2
-      - N50 38.128.66.32
-      - N51 216.106.178.169
-      - N52 67.220.73.178
+      - N43 104.18.41.145
+      - N44 104.18.79.242
+      - N45 162.159.228.255
+      - N46 104.26.0.1
+      - N47 172.66.157.141
+      - N48 172.67.235.78
+      - N49 188.114.97.6
+      - N50 8.35.211.114
+      - N51 www.visa.com.sg
+      - N52 104.16.82.253
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
