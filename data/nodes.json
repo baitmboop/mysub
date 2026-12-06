@@ -21647,6 +21647,19 @@
  },
  {
   "proto": "ss",
+  "server": "18.170.221.76",
+  "port": 443,
+  "cipher": "2022-blake3-chacha20-poly1305",
+  "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=",
+  "name": "filembad-8",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "c8d9633ced8c62f4",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "ss",
   "server": "18.171.160.146",
   "port": 443,
   "name": "英国 - 伦敦 - 4",
@@ -22831,7 +22844,8 @@
   "fp": "7a8087d3a8c9bfbc",
   "sources": [
    "mahdibland",
-   "xinshoucun"
+   "xinshoucun",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -57226,6 +57240,28 @@
  },
  {
   "proto": "vless",
+  "server": "104.26.10.228",
+  "port": 80,
+  "uuid": "9f1d1576-30a9-4234-a268-0c9156abdb95",
+  "tls": false,
+  "sni": "",
+  "network": "ws",
+  "path": "/ws",
+  "host": "fi.dokhtarekhob.my.id",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "",
+  "reality": false,
+  "name": "filembad-278",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "4dbbf0687199da42",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "104.26.12.27",
   "port": 2053,
   "name": "德国 - 德赖艾希 - Cloudflare, Inc. - 2",
@@ -60935,6 +60971,28 @@
  },
  {
   "proto": "vless",
+  "server": "165.231.177.60",
+  "port": 443,
+  "uuid": "0173d52e-8e1b-4681-831e-11529677b72f",
+  "tls": true,
+  "sni": "cab-6b07048f.ferrin.uk",
+  "network": "xhttp",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "safari",
+  "reality": false,
+  "name": "canfingV2rayNG-94",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "7b2cd876256b356b",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "166.0.25.92",
   "port": 443,
   "uuid": "ea240abb-cbff-4250-a7e2-81fead273be4",
@@ -62565,6 +62623,28 @@
   "fp": "32ead24b013fd5f2",
   "sources": [
    "clashnode"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "178.62.115.140",
+  "port": 443,
+  "uuid": "40992c2a-513e-4837-9594-23411fd42afd",
+  "tls": false,
+  "sni": "",
+  "network": "tcp",
+  "path": "/",
+  "host": "store.steampowered.com",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "",
+  "reality": false,
+  "name": "canfingV2rayNG-129",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "ca75c37a1c1df794",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -75383,6 +75463,28 @@
  },
  {
   "proto": "vless",
+  "server": "gerrrrrrrrr2newss.zefmul.ir",
+  "port": 443,
+  "uuid": "6be4856c-b8c8-4e5d-98fa-1d5ec6eef4a3",
+  "tls": true,
+  "sni": "www.hetzner.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "bz_Fk7U_G1UmkEDH69qbVYf0bCbJ5id3LKcf64Vc9i4",
+  "sid": "cc210d843178bba5",
+  "utls": "chrome",
+  "reality": true,
+  "name": "filembad-210",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "5b1e0bde73f0a7f1",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "gery.dimoby.ir",
   "port": 80,
   "uuid": "3b91c6b2-d867-43ff-be4b-5d0fea797110",
@@ -76377,7 +76479,30 @@
   "source": "tg:@oneclickvpnkeys",
   "fp": "e6bc08b619d97e45",
   "sources": [
-   "tg:@oneclickvpnkeys"
+   "tg:@oneclickvpnkeys",
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "panel.apexkey.store",
+  "port": 2053,
+  "uuid": "cdb7fa1d-6e7a-467c-da9c-da363c7bf779",
+  "tls": true,
+  "sni": "www.cloudflare.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "DEFJSLdILrvauMpwtpvFZddadpt3rNtv03Dui2EkmRk",
+  "sid": "68",
+  "utls": "chrome",
+  "reality": true,
+  "name": "canfingV2rayNG-337",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "4e5371f335cbb178",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -76902,7 +77027,8 @@
   "fp": "86fa4e2163343c28",
   "sources": [
    "tg:@oneclickvpnkeys",
-   "anaer/Sub"
+   "anaer/Sub",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
