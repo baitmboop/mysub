@@ -1,4 +1,4 @@
-# nodepool  生成于 2026-12-06 10:55:12 (北京时间)
+# nodepool  生成于 2026-12-06 13:57:29 (北京时间)
 # 节点数 52  (自建 0 / 免费额度 0 / 免费池 52)
 # 节点选择 = select, 下设"自动选择"(url-test, 每 120s 全测一遍, 取延迟最低)
 # 想改成按顺序降级, 在节点选择里切到「③ 免费池」(fallback, 成员相同)
@@ -327,7 +327,21 @@ proxies:
     server: 120.136.23.176
     port: 3128
     udp: false
-  - name: N43 104.18.41.145
+  - name: N43 dry-snow-82af.xncncnxnnsnz.workers.dev
+    type: vless
+    server: dry-snow-82af.xncncnxnnsnz.workers.dev
+    port: 8443
+    uuid: 70bd7e36-518b-4ff7-a185-9085d220bdda
+    udp: true
+    skipCertVerify: true
+    tls: true
+    servername: dry-snow-82af.xncncnxnnsnz.workers.dev
+    ws-opts:
+      path: /
+      headers:
+        Host: dry-snow-82af.xncncnxnnsnz.workers.dev
+    network: ws
+  - name: N44 104.18.41.145
     type: vless
     server: 104.18.41.145
     port: 443
@@ -341,7 +355,7 @@ proxies:
       headers:
         Host: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
     network: ws
-  - name: N44 104.18.79.242
+  - name: N45 104.18.79.242
     type: vless
     server: 104.18.79.242
     port: 443
@@ -355,7 +369,7 @@ proxies:
       headers:
         Host: cloud-sync-3d1512-gw.maziarkish.workers.dev
     network: ws
-  - name: N45 162.159.228.255
+  - name: N46 162.159.228.255
     type: vless
     server: 162.159.228.255
     port: 443
@@ -369,7 +383,7 @@ proxies:
       headers:
         Host: wjwkhoaftdgrt8qus.mp8pmwdgwf3sdapasouszjobjr57nrxxgtx9n.workers.dev
     network: ws
-  - name: N46 104.26.0.1
+  - name: N47 104.26.0.1
     type: vless
     server: 104.26.0.1
     port: 443
@@ -383,35 +397,7 @@ proxies:
       headers:
         Host: ezaccess-project-f62c30.pages.dev
     network: ws
-  - name: N47 172.66.157.141
-    type: vless
-    server: 172.66.157.141
-    port: 2083
-    uuid: d21d1bf2-206a-41c6-a40c-49bdd1f6f3be
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
-    ws-opts:
-      path: /c216a10ece89acba
-      headers:
-        Host: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
-    network: ws
-  - name: N48 172.67.235.78
-    type: vless
-    server: 172.67.235.78
-    port: 443
-    uuid: 775c9d67-2ef3-47e8-8e23-656b68333da8
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: web-flow-263808-gw.poryya22o.workers.dev
-    ws-opts:
-      path: /1e0b190b5bbf9d36
-      headers:
-        Host: web-flow-263808-gw.poryya22o.workers.dev
-    network: ws
-  - name: N49 188.114.97.6
+  - name: N48 188.114.97.6
     type: vless
     server: 188.114.97.6
     port: 443
@@ -425,7 +411,7 @@ proxies:
       headers:
         Host: ezaccess-project-f62c30.pages.dev
     network: ws
-  - name: N50 8.35.211.114
+  - name: N49 8.35.211.114
     type: vless
     server: 8.35.211.114
     port: 2053
@@ -439,7 +425,7 @@ proxies:
       headers:
         Host: go.iranfree.de5.net
     network: ws
-  - name: N51 www.visa.com.sg
+  - name: N50 www.visa.com.sg
     type: vless
     server: www.visa.com.sg
     port: 8443
@@ -453,19 +439,33 @@ proxies:
       headers:
         Host: ydyg0908.mynameiszt.eu.org
     network: ws
-  - name: N52 104.16.82.253
+  - name: N51 a2c.ir
     type: vless
-    server: 104.16.82.253
-    port: 2087
-    uuid: d21d1bf2-206a-41c6-a40c-49bdd1f6f3be
+    server: a2c.ir
+    port: 443
+    uuid: bc591bd5-3fc9-9f3e-b194-939100000004
     udp: true
     skipCertVerify: true
     tls: true
-    servername: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
+    servername: flow-turbo-727.deloy10120.workers.dev
     ws-opts:
-      path: /c216a10ece89acba
+      path: /sync
       headers:
-        Host: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
+        Host: flow-turbo-727.deloy10120.workers.dev
+    network: ws
+  - name: N52 k9-85j.pages.dev
+    type: vless
+    server: k9-85j.pages.dev
+    port: 443
+    uuid: 3dc83518-4002-485e-a066-d3bbcaaa2b2e
+    udp: true
+    skipCertVerify: true
+    tls: true
+    servername: k9-85j.pages.dev
+    ws-opts:
+      path: /
+      headers:
+        Host: k9-85j.pages.dev
     network: ws
 proxy-groups:
   - name: 节点选择
@@ -515,16 +515,16 @@ proxy-groups:
       - N40 twmoon1-cdn-route.couldflare-cdn.com
       - N41 171.25.158.95
       - N42 120.136.23.176
-      - N43 104.18.41.145
-      - N44 104.18.79.242
-      - N45 162.159.228.255
-      - N46 104.26.0.1
-      - N47 172.66.157.141
-      - N48 172.67.235.78
-      - N49 188.114.97.6
-      - N50 8.35.211.114
-      - N51 www.visa.com.sg
-      - N52 104.16.82.253
+      - N43 dry-snow-82af.xncncnxnnsnz.workers.dev
+      - N44 104.18.41.145
+      - N45 104.18.79.242
+      - N46 162.159.228.255
+      - N47 104.26.0.1
+      - N48 188.114.97.6
+      - N49 8.35.211.114
+      - N50 www.visa.com.sg
+      - N51 a2c.ir
+      - N52 k9-85j.pages.dev
   - name: 自动选择
     type: url-test
     url: "https://www.gstatic.com/generate_204"
@@ -546,16 +546,16 @@ proxy-groups:
       - N33 213.183.45.23
       - N38 free.fugui.lol
       - N41 171.25.158.95
-      - N43 104.18.41.145
-      - N44 104.18.79.242
-      - N45 162.159.228.255
-      - N46 104.26.0.1
-      - N47 172.66.157.141
-      - N48 172.67.235.78
-      - N49 188.114.97.6
-      - N50 8.35.211.114
-      - N51 www.visa.com.sg
-      - N52 104.16.82.253
+      - N43 dry-snow-82af.xncncnxnnsnz.workers.dev
+      - N44 104.18.41.145
+      - N45 104.18.79.242
+      - N46 162.159.228.255
+      - N47 104.26.0.1
+      - N48 188.114.97.6
+      - N49 8.35.211.114
+      - N50 www.visa.com.sg
+      - N51 a2c.ir
+      - N52 k9-85j.pages.dev
   - name: ③ 免费池
     type: fallback
     url: "https://www.gstatic.com/generate_204"
@@ -603,16 +603,16 @@ proxy-groups:
       - N40 twmoon1-cdn-route.couldflare-cdn.com
       - N41 171.25.158.95
       - N42 120.136.23.176
-      - N43 104.18.41.145
-      - N44 104.18.79.242
-      - N45 162.159.228.255
-      - N46 104.26.0.1
-      - N47 172.66.157.141
-      - N48 172.67.235.78
-      - N49 188.114.97.6
-      - N50 8.35.211.114
-      - N51 www.visa.com.sg
-      - N52 104.16.82.253
+      - N43 dry-snow-82af.xncncnxnnsnz.workers.dev
+      - N44 104.18.41.145
+      - N45 104.18.79.242
+      - N46 162.159.228.255
+      - N47 104.26.0.1
+      - N48 188.114.97.6
+      - N49 8.35.211.114
+      - N50 www.visa.com.sg
+      - N51 a2c.ir
+      - N52 k9-85j.pages.dev
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
