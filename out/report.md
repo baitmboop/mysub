@@ -1,12 +1,12 @@
 # 节点池日报
 
-- 生成时间: 2026-12-06 17:45:03 (UTC)
-- 国内实测: **4137** 条有效 / 共 8420 条, 最新 2026-11-30 22:52 UTC (5.8 天前) ⚠️ **即将过期 (7 天上限), 请检查 cn_refresh**
-- 采集去重: **6713** 个
-- 云端延迟存活: **666** 个 (本轮送多站点复检的)
-- 免筛放行: **629** 个 (http/socks5 + 国内实测已知, 不送云端复检)
-- 复检通过: **115** 个 (送检 666)
-- 进候选: **665** 个 (115 复检 + 629 免筛)
+- 生成时间: 2026-12-06 20:53:25 (UTC)
+- 国内实测: **4137** 条有效 / 共 8420 条, 最新 2026-11-30 22:52 UTC (5.9 天前) ⚠️ **即将过期 (7 天上限), 请检查 cn_refresh**
+- 采集去重: **6675** 个
+- 云端延迟存活: **679** 个 (本轮送多站点复检的)
+- 免筛放行: **631** 个 (http/socks5 + 国内实测已知, 不送云端复检)
+- 复检通过: **116** 个 (送检 679)
+- 进候选: **668** 个 (116 复检 + 631 免筛)
 - 历史池: **300** 个 (含 7 天内可用过的)
 - 最终订阅: **52** 个节点
 - 订阅内可用率: **80.8%** (能传数据 42 / 未测后备 10 / 共 52)
@@ -43,8 +43,8 @@
 | 28 | http | fan.596189.xyz:443 | -ms | ✓ 能传数据 | 327 KB/s | go4sharing/arch |
 | 29 | vless | 196.196.148.90:443 | 3335ms | ✓ 能传数据 | 317 KB/s | clashnode |
 | 30 | http | jpgmo102-cdn-route.couldflare-cdn.com:443 | -ms | ✓ 能传数据 | 311 KB/s | clashnode |
-| 31 | http | fan.226278.xyz:443 | 65ms | ✓ 能传数据 | 300 KB/s | go4sharing/arch |
-| 32 | vmess | 172.67.190.164:443 | 2218ms | ✓ 能传数据 | 295 KB/s | xinshoucun |
+| 31 | http | fan.226278.xyz:443 | 60ms | ✓ 能传数据 | 300 KB/s | go4sharing/arch |
+| 32 | vmess | 172.67.190.164:443 | 2218ms | ✓ 能传数据 | 295 KB/s | ermaozi |
 | 33 | vless | 213.183.45.23:8454 | 1506ms | ✓ 能传数据 | 295 KB/s | ermaozi |
 | 34 | http | 201.190.178.191:8080 | -ms | ✓ 能传数据 | 228 KB/s | extra:raw.githubusercontent.com/http.txt |
 | 35 | http | 189.51.168.165:999 | -ms | ✓ 能传数据 | 195 KB/s | extra:raw.githubusercontent.com/http.txt |
@@ -57,13 +57,13 @@
 | 42 | http | 120.136.23.176:3128 | -ms | ✓ 能传数据 | 66 KB/s | extra:raw.githubusercontent.com/http.txt |
 | 43 | http | 172.64.69.89:443 | 27ms | 未测 | - | NoMoreWalls |
 | 44 | vless | 104.20.0.89:2053 | 34ms | 未测 | - | clashnode |
-| 45 | ss | 162.251.62.31:19999 | 44ms | 未测 | - | mahdibland |
-| 46 | vless | 149.40.57.135:52014 | 34ms | 未测 | - | tg:@byxiaoxi→blog |
-| 47 | http | 23.133.176.14:443 | 42ms | 未测 | - | clashnode |
-| 48 | ss | 15.204.246.108:8881 | 48ms | 未测 | - | mahdibland |
-| 49 | ss | 15.204.246.111:5498 | 50ms | 未测 | - | tg:@byxiaoxi→blog |
-| 50 | http | 38.247.141.135:443 | 45ms | 未测 | - | go4sharing/arch |
-| 51 | http | brd.superproxy.io:44445 | 46ms | 未测 | - | tg:@wxdy666→sub |
-| 52 | ss | 15.204.246.132:7307 | 38ms | 未测 | - | NoMoreWalls |
+| 45 | vless | 149.40.57.135:52014 | 34ms | 未测 | - | tg:@byxiaoxi→blog |
+| 46 | http | 23.133.176.14:443 | 42ms | 未测 | - | clashnode |
+| 47 | ss | 15.204.246.108:8881 | 48ms | 未测 | - | mahdibland |
+| 48 | ss | 15.204.246.111:5498 | 50ms | 未测 | - | tg:@byxiaoxi→blog |
+| 49 | http | 38.247.141.135:443 | 45ms | 未测 | - | go4sharing/arch |
+| 50 | http | brd.superproxy.io:44445 | 46ms | 未测 | - | tg:@wxdy666→sub |
+| 51 | ss | 15.204.246.132:7307 | 38ms | 未测 | - | NoMoreWalls |
+| 52 | http | 162.244.227.36:443 | 53ms | 未测 | - | clashnode |
 
 > 排序依据是中国网络实测下载速度; 手机端的 url-test 会在当场再择优一次。
