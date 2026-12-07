@@ -1,4 +1,4 @@
-# nodepool  生成于 2026-12-07 19:57:23 (北京时间)
+# nodepool  生成于 2026-12-07 23:04:08 (北京时间)
 # 节点数 64  (自建 0 / 免费额度 0 / 免费池 64)
 # 节点选择 = select, 下设"自动选择"(url-test, 每 120s 全测一遍, 取延迟最低)
 # 想改成按顺序降级, 在节点选择里切到「③ 免费池」(fallback, 成员相同)
@@ -421,50 +421,55 @@ proxies:
     cipher: aes-256-gcm
     password: lGqs95QkFHo2NV
     udp: true
-  - name: N59 74.208.250.147
-    type: http
-    server: 74.208.250.147
-    port: 8443
-    udp: false
-    tls: true
-    skip-cert-verify: true
-  - name: N60 135.148.42.13
+  - name: N59 136.148.77.250
     type: ss
-    server: 135.148.42.13
+    server: 136.148.77.250
     port: 8388
     cipher: aes-256-gcm
     password: "itzvpn@321"
     udp: true
-  - name: N61 15.204.246.108
+  - name: N60 15.204.246.108
     type: ss
     server: 15.204.246.108
     port: 8881
     cipher: aes-256-gcm
     password: kDWvXYZoTBcGkC4
     udp: true
-  - name: N62 172.111.38.72
+  - name: N61 172.64.69.89
+    type: http
+    server: 172.64.69.89
+    port: 443
+    udp: false
+    tls: true
+    skip-cert-verify: true
+  - name: N62 95.215.201.18
     type: ss
-    server: 172.111.38.72
+    server: 95.215.201.18
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: N63 138.199.35.219
-    type: http
-    server: 138.199.35.219
-    port: 9002
-    udp: false
-    username: null
-    password: null
+  - name: N63 200.102.179.179
+    type: ss
+    server: 200.102.179.179
+    port: 8388
+    cipher: aes-256-gcm
+    password: "itzvpn@321"
+    udp: true
+  - name: N64 104.20.0.89
+    type: vless
+    server: 104.20.0.89
+    port: 2053
+    uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
+    udp: true
+    skipCertVerify: true
     tls: true
-    skip-cert-verify: true
-  - name: N64 138.199.35.201
-    type: http
-    server: 138.199.35.201
-    port: 9002
-    udp: false
-    tls: true
-    skip-cert-verify: true
+    servername: farsnewsir.pages.dev
+    ws-opts:
+      path: /
+      headers:
+        Host: farsnewsir.pages.dev
+    network: ws
 proxy-groups:
   - name: 节点选择
     type: select
@@ -529,12 +534,12 @@ proxy-groups:
       - N56 38.22.17.139
       - N57 38.22.17.214
       - N58 15.204.246.111
-      - N59 74.208.250.147
-      - N60 135.148.42.13
-      - N61 15.204.246.108
-      - N62 172.111.38.72
-      - N63 138.199.35.219
-      - N64 138.199.35.201
+      - N59 136.148.77.250
+      - N60 15.204.246.108
+      - N61 172.64.69.89
+      - N62 95.215.201.18
+      - N63 200.102.179.179
+      - N64 104.20.0.89
   - name: 自动选择
     type: url-test
     url: "https://www.gstatic.com/generate_204"
@@ -561,9 +566,11 @@ proxy-groups:
       - N56 38.22.17.139
       - N57 38.22.17.214
       - N58 15.204.246.111
-      - N60 135.148.42.13
-      - N61 15.204.246.108
-      - N62 172.111.38.72
+      - N59 136.148.77.250
+      - N60 15.204.246.108
+      - N62 95.215.201.18
+      - N63 200.102.179.179
+      - N64 104.20.0.89
   - name: ③ 免费池
     type: fallback
     url: "https://www.gstatic.com/generate_204"
@@ -627,12 +634,12 @@ proxy-groups:
       - N56 38.22.17.139
       - N57 38.22.17.214
       - N58 15.204.246.111
-      - N59 74.208.250.147
-      - N60 135.148.42.13
-      - N61 15.204.246.108
-      - N62 172.111.38.72
-      - N63 138.199.35.219
-      - N64 138.199.35.201
+      - N59 136.148.77.250
+      - N60 15.204.246.108
+      - N61 172.64.69.89
+      - N62 95.215.201.18
+      - N63 200.102.179.179
+      - N64 104.20.0.89
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
