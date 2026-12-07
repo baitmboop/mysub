@@ -1,12 +1,12 @@
 # 节点池日报
 
-- 生成时间: 2026-12-07 15:04:08 (UTC)
-- 国内实测: **4748** 条有效 / 共 8944 条, 最新 2026-12-07 05:30 UTC (0.4 天前)
-- 采集去重: **6830** 个
-- 云端延迟存活: **627** 个 (本轮送多站点复检的)
-- 免筛放行: **666** 个 (http/socks5 + 国内实测已知, 不送云端复检)
-- 复检通过: **110** 个 (送检 627)
-- 进候选: **702** 个 (110 复检 + 666 免筛)
+- 生成时间: 2026-12-07 18:04:55 (UTC)
+- 国内实测: **4748** 条有效 / 共 8944 条, 最新 2026-12-07 05:30 UTC (0.5 天前)
+- 采集去重: **6853** 个
+- 云端延迟存活: **577** 个 (本轮送多站点复检的)
+- 免筛放行: **712** 个 (http/socks5 + 国内实测已知, 不送云端复检)
+- 复检通过: **116** 个 (送检 577)
+- 进候选: **746** 个 (116 复检 + 712 免筛)
 - 历史池: **300** 个 (含 7 天内可用过的)
 - 最终订阅: **64** 个节点
 - 订阅内可用率: **84.4%** (能传数据 54 / 未测后备 10 / 共 64)
@@ -51,7 +51,7 @@
 | 36 | http | fan.596189.xyz:443 | -ms | ✓ 能传数据 | 327 KB/s | go4sharing/arch |
 | 37 | vless | 196.196.148.90:443 | 3335ms | ✓ 能传数据 | 317 KB/s | clashnode |
 | 38 | http | jpgmo102-cdn-route.couldflare-cdn.com:443 | -ms | ✓ 能传数据 | 311 KB/s | clashnode |
-| 39 | http | fan.226278.xyz:443 | -ms | ✓ 能传数据 | 300 KB/s | go4sharing/arch |
+| 39 | http | fan.226278.xyz:443 | 65ms | ✓ 能传数据 | 300 KB/s | go4sharing/arch |
 | 40 | http | 114.246.205.35:8888 | -ms | ✓ 能传数据 | 295 KB/s | extra:raw.githubusercontent.com/http.txt |
 | 41 | vmess | 172.67.190.164:443 | 2218ms | ✓ 能传数据 | 295 KB/s | ermaozi |
 | 42 | vless | 213.183.45.23:8454 | 1506ms | ✓ 能传数据 | 295 KB/s | ermaozi |
@@ -63,15 +63,15 @@
 | 48 | vless | free.fugui.lol:51283 | 4496ms | ✓ 能传数据 | 107 KB/s | clashnode |
 | 49 | http | fan.365747.xyz:443 | -ms | ✓ 能传数据 | 99 KB/s | go4sharing/arch |
 | 50 | http | twmoon1-cdn-route.couldflare-cdn.com:1443 | -ms | ✓ 能传数据 | 93 KB/s | go4sharing/arch |
-| 51 | http | 137.31.54.52:9480 | 44ms | ✓ 能传数据 | 74 KB/s | extra:raw.githubusercontent.com/http.txt |
+| 51 | http | 137.31.54.52:9480 | -ms | ✓ 能传数据 | 74 KB/s | extra:raw.githubusercontent.com/http.txt |
 | 52 | http | 159.195.110.240:8080 | 2304ms | ✓ 能传数据 | 72 KB/s | NoMoreWalls |
 | 53 | socks5 | 171.25.158.95:1080 | -ms | ✓ 能传数据 | 70 KB/s | clashnode |
 | 54 | http | 120.136.23.176:3128 | -ms | ✓ 能传数据 | 66 KB/s | extra:raw.githubusercontent.com/http.txt |
-| 55 | ss | 38.121.43.231:19999 | 33ms | 未测 | - | mahdibland |
-| 56 | ss | 38.22.17.139:19999 | 33ms | 未测 | - | clashnode |
-| 57 | ss | 38.22.17.214:19999 | 33ms | 未测 | - | clashnode |
-| 58 | ss | 15.204.246.111:5498 | 35ms | 未测 | - | clashnode |
-| 59 | ss | 136.148.77.250:8388 | 36ms | 未测 | - | tg:@byxiaoxi→blog |
-| 60 | ss | 15.204.246.108:8881 | 36ms | 未测 | - | mahdibland |
+| 55 | ss | 15.204.246.111:5498 | 35ms | 未测 | - | clashnode |
+| 56 | ss | 15.204.246.108:8881 | 36ms | 未测 | - | mahdibland |
+| 57 | http | 172.64.69.89:443 | 27ms | 未测 | - | NoMoreWalls |
+| 58 | ss | 95.215.201.18:19999 | 29ms | 未测 | - | mahdibland |
+| 59 | ss | 200.102.179.179:8388 | 11ms | 未测 | - | tg:@byxiaoxi→blog |
+| 60 | vless | 104.20.0.89:2053 | 34ms | 未测 | - | clashnode |
 
 > 排序依据是中国网络实测下载速度; 手机端的 url-test 会在当场再择优一次。
