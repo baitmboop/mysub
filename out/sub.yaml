@@ -1,4 +1,4 @@
-# nodepool  生成于 2026-12-07 14:09:20 (北京时间)
+# nodepool  生成于 2026-12-07 19:57:23 (北京时间)
 # 节点数 64  (自建 0 / 免费额度 0 / 免费池 64)
 # 节点选择 = select, 下设"自动选择"(url-test, 每 120s 全测一遍, 取延迟最低)
 # 想改成按顺序降级, 在节点选择里切到「③ 免费池」(fallback, 成员相同)
@@ -393,128 +393,78 @@ proxies:
     server: 120.136.23.176
     port: 3128
     udp: false
-  - name: N55 160.25.196.30
+  - name: N55 38.121.43.231
+    type: ss
+    server: 38.121.43.231
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: N56 38.22.17.139
+    type: ss
+    server: 38.22.17.139
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: N57 38.22.17.214
+    type: ss
+    server: 38.22.17.214
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: N58 15.204.246.111
+    type: ss
+    server: 15.204.246.111
+    port: 5498
+    cipher: aes-256-gcm
+    password: lGqs95QkFHo2NV
+    udp: true
+  - name: N59 74.208.250.147
     type: http
-    server: 160.25.196.30
-    port: 8090
+    server: 74.208.250.147
+    port: 8443
     udp: false
-  - name: N56 114.249.211.7
+    tls: true
+    skip-cert-verify: true
+  - name: N60 135.148.42.13
+    type: ss
+    server: 135.148.42.13
+    port: 8388
+    cipher: aes-256-gcm
+    password: "itzvpn@321"
+    udp: true
+  - name: N61 15.204.246.108
+    type: ss
+    server: 15.204.246.108
+    port: 8881
+    cipher: aes-256-gcm
+    password: kDWvXYZoTBcGkC4
+    udp: true
+  - name: N62 172.111.38.72
+    type: ss
+    server: 172.111.38.72
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: N63 138.199.35.219
     type: http
-    server: 114.249.211.7
-    port: 8888
+    server: 138.199.35.219
+    port: 9002
     udp: false
-  - name: N57 104.18.41.145
-    type: vless
-    server: 104.18.41.145
-    port: 443
-    uuid: 4d945644-69ab-47e0-98b3-d43a6313135d
-    udp: true
-    skipCertVerify: true
+    username: null
+    password: null
     tls: true
-    servername: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
-    ws-opts:
-      path: /vl/SaXqikbSPA3ImtmZKAFin?ed=2560
-      headers:
-        Host: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
-    network: ws
-  - name: N58 104.18.79.242
-    type: vless
-    server: 104.18.79.242
-    port: 443
-    uuid: bb2a729c-6185-4170-8769-6f5b9f64d5b8
-    udp: true
-    skipCertVerify: true
+    skip-cert-verify: true
+  - name: N64 138.199.35.201
+    type: http
+    server: 138.199.35.201
+    port: 9002
+    udp: false
     tls: true
-    servername: cloud-sync-3d1512-gw.maziarkish.workers.dev
-    ws-opts:
-      path: /11290579a72cdb4e
-      headers:
-        Host: cloud-sync-3d1512-gw.maziarkish.workers.dev
-    network: ws
-  - name: N59 162.159.228.255
-    type: vless
-    server: 162.159.228.255
-    port: 443
-    uuid: b135a1e0-ebdb-4d46-b3fa-bd1e78580244
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: wjwkhoaftdgrt8qus.mp8pmwdgwf3sdapasouszjobjr57nrxxgtx9n.workers.dev
-    ws-opts:
-      path: "/@Marisa_kristi"
-      headers:
-        Host: wjwkhoaftdgrt8qus.mp8pmwdgwf3sdapasouszjobjr57nrxxgtx9n.workers.dev
-    network: ws
-  - name: N60 104.18.12.229
-    type: vless
-    server: 104.18.12.229
-    port: 8443
-    uuid: 1753c03f-39c4-4bf2-ae83-38e90c847e8e
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: ydyg0908.mynameiszt.eu.org
-    ws-opts:
-      path: /
-      headers:
-        Host: ydyg0908.mynameiszt.eu.org
-    network: ws
-  - name: N61 104.18.13.229
-    type: vless
-    server: 104.18.13.229
-    port: 8443
-    uuid: 1753c03f-39c4-4bf2-ae83-38e90c847e8e
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: ydyg0908.mynameiszt.eu.org
-    ws-opts:
-      path: /
-      headers:
-        Host: ydyg0908.mynameiszt.eu.org
-    network: ws
-  - name: N62 104.25.36.131
-    type: vless
-    server: 104.25.36.131
-    port: 443
-    uuid: 6620fbe6-2c8f-4e0a-ae1b-903b7f504862
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: auto-scale-ad255b-gw.gdjbjfkbfbj.workers.dev
-    ws-opts:
-      path: /80017fc82a762c4a
-      headers:
-        Host: auto-scale-ad255b-gw.gdjbjfkbfbj.workers.dev
-    network: ws
-  - name: N63 104.26.0.1
-    type: vless
-    server: 104.26.0.1
-    port: 443
-    uuid: e56059f1-5a1a-4d0a-a2d0-58ecb4eb2f3f
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: ezaccess-project-f62c30.pages.dev
-    ws-opts:
-      path: /eyJqdW5rIjoiZWlPODVjTnhnaSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
-      headers:
-        Host: ezaccess-project-f62c30.pages.dev
-    network: ws
-  - name: N64 172.67.235.78
-    type: vless
-    server: 172.67.235.78
-    port: 443
-    uuid: 775c9d67-2ef3-47e8-8e23-656b68333da8
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: web-flow-263808-gw.poryya22o.workers.dev
-    ws-opts:
-      path: /1e0b190b5bbf9d36
-      headers:
-        Host: web-flow-263808-gw.poryya22o.workers.dev
-    network: ws
+    skip-cert-verify: true
 proxy-groups:
   - name: 节点选择
     type: select
@@ -575,16 +525,16 @@ proxy-groups:
       - N52 159.195.110.240
       - N53 171.25.158.95
       - N54 120.136.23.176
-      - N55 160.25.196.30
-      - N56 114.249.211.7
-      - N57 104.18.41.145
-      - N58 104.18.79.242
-      - N59 162.159.228.255
-      - N60 104.18.12.229
-      - N61 104.18.13.229
-      - N62 104.25.36.131
-      - N63 104.26.0.1
-      - N64 172.67.235.78
+      - N55 38.121.43.231
+      - N56 38.22.17.139
+      - N57 38.22.17.214
+      - N58 15.204.246.111
+      - N59 74.208.250.147
+      - N60 135.148.42.13
+      - N61 15.204.246.108
+      - N62 172.111.38.72
+      - N63 138.199.35.219
+      - N64 138.199.35.201
   - name: 自动选择
     type: url-test
     url: "https://www.gstatic.com/generate_204"
@@ -607,14 +557,13 @@ proxy-groups:
       - N42 213.183.45.23
       - N48 free.fugui.lol
       - N53 171.25.158.95
-      - N57 104.18.41.145
-      - N58 104.18.79.242
-      - N59 162.159.228.255
-      - N60 104.18.12.229
-      - N61 104.18.13.229
-      - N62 104.25.36.131
-      - N63 104.26.0.1
-      - N64 172.67.235.78
+      - N55 38.121.43.231
+      - N56 38.22.17.139
+      - N57 38.22.17.214
+      - N58 15.204.246.111
+      - N60 135.148.42.13
+      - N61 15.204.246.108
+      - N62 172.111.38.72
   - name: ③ 免费池
     type: fallback
     url: "https://www.gstatic.com/generate_204"
@@ -674,16 +623,16 @@ proxy-groups:
       - N52 159.195.110.240
       - N53 171.25.158.95
       - N54 120.136.23.176
-      - N55 160.25.196.30
-      - N56 114.249.211.7
-      - N57 104.18.41.145
-      - N58 104.18.79.242
-      - N59 162.159.228.255
-      - N60 104.18.12.229
-      - N61 104.18.13.229
-      - N62 104.25.36.131
-      - N63 104.26.0.1
-      - N64 172.67.235.78
+      - N55 38.121.43.231
+      - N56 38.22.17.139
+      - N57 38.22.17.214
+      - N58 15.204.246.111
+      - N59 74.208.250.147
+      - N60 135.148.42.13
+      - N61 15.204.246.108
+      - N62 172.111.38.72
+      - N63 138.199.35.219
+      - N64 138.199.35.201
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"

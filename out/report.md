@@ -1,12 +1,12 @@
 # 节点池日报
 
-- 生成时间: 2026-12-07 06:09:20 (UTC)
-- 国内实测: **4748** 条有效 / 共 8944 条, 最新 2026-12-07 05:30 UTC (0.0 天前)
-- 采集去重: **6833** 个
-- 云端延迟存活: **736** 个 (本轮送多站点复检的)
-- 免筛放行: **720** 个 (http/socks5 + 国内实测已知, 不送云端复检)
-- 复检通过: **117** 个 (送检 736)
-- 进候选: **756** 个 (117 复检 + 720 免筛)
+- 生成时间: 2026-12-07 11:57:23 (UTC)
+- 国内实测: **4748** 条有效 / 共 8944 条, 最新 2026-12-07 05:30 UTC (0.3 天前)
+- 采集去重: **6820** 个
+- 云端延迟存活: **596** 个 (本轮送多站点复检的)
+- 免筛放行: **722** 个 (http/socks5 + 国内实测已知, 不送云端复检)
+- 复检通过: **110** 个 (送检 596)
+- 进候选: **758** 个 (110 复检 + 722 免筛)
 - 历史池: **300** 个 (含 7 天内可用过的)
 - 最终订阅: **64** 个节点
 - 订阅内可用率: **84.4%** (能传数据 54 / 未测后备 10 / 共 64)
@@ -63,15 +63,15 @@
 | 48 | vless | free.fugui.lol:51283 | 4496ms | ✓ 能传数据 | 107 KB/s | clashnode |
 | 49 | http | fan.365747.xyz:443 | -ms | ✓ 能传数据 | 99 KB/s | go4sharing/arch |
 | 50 | http | twmoon1-cdn-route.couldflare-cdn.com:1443 | -ms | ✓ 能传数据 | 93 KB/s | go4sharing/arch |
-| 51 | http | 137.31.54.52:9480 | -ms | ✓ 能传数据 | 74 KB/s | extra:raw.githubusercontent.com/http.txt |
+| 51 | http | 137.31.54.52:9480 | 44ms | ✓ 能传数据 | 74 KB/s | extra:raw.githubusercontent.com/http.txt |
 | 52 | http | 159.195.110.240:8080 | 2304ms | ✓ 能传数据 | 72 KB/s | NoMoreWalls |
 | 53 | socks5 | 171.25.158.95:1080 | -ms | ✓ 能传数据 | 70 KB/s | clashnode |
 | 54 | http | 120.136.23.176:3128 | -ms | ✓ 能传数据 | 66 KB/s | extra:raw.githubusercontent.com/http.txt |
-| 55 | http | 160.25.196.30:8090 | -ms | 未测 | 1070 KB/s | extra:raw.githubusercontent.com/http.txt |
-| 56 | http | 114.249.211.7:8888 | -ms | 未测 | 692 KB/s | extra:raw.githubusercontent.com/http.txt |
-| 57 | vless | 104.18.41.145:443 | 23ms | 未测 | - | clashnode |
-| 58 | vless | 104.18.79.242:443 | 23ms | 未测 | - | clashnode |
-| 59 | vless | 162.159.228.255:443 | 23ms | 未测 | - | clashnode |
-| 60 | vless | 104.18.12.229:8443 | 24ms | 未测 | - | clashnode |
+| 55 | ss | 38.121.43.231:19999 | 33ms | 未测 | - | mahdibland |
+| 56 | ss | 38.22.17.139:19999 | 33ms | 未测 | - | clashnode |
+| 57 | ss | 38.22.17.214:19999 | 33ms | 未测 | - | clashnode |
+| 58 | ss | 15.204.246.111:5498 | 35ms | 未测 | - | clashnode |
+| 59 | http | 74.208.250.147:8443 | 36ms | 未测 | - | clashnode |
+| 60 | ss | 135.148.42.13:8388 | 36ms | 未测 | - | tg:@byxiaoxi→blog |
 
 > 排序依据是中国网络实测下载速度; 手机端的 url-test 会在当场再择优一次。
