@@ -22026,7 +22026,8 @@
   "fp": "e2aa22f0eab6d81f",
   "sources": [
    "mahdibland",
-   "xinshoucun"
+   "xinshoucun",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -27524,6 +27525,19 @@
   "fp": "259216224f46ea55",
   "sources": [
    "go4sharing/arch"
+  ]
+ },
+ {
+  "proto": "ss",
+  "server": "208.69.78.133",
+  "port": 443,
+  "cipher": "chacha20-ietf-poly1305",
+  "password": "ncIkubmoDGslAA",
+  "name": "filembad-38",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "95b3f28bef94e59c",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -79472,6 +79486,28 @@
  },
  {
   "proto": "vless",
+  "server": "163.172.213.174",
+  "port": 80,
+  "uuid": "e73df646-1f62-41bf-8c50-653497d603d0",
+  "tls": false,
+  "sni": "",
+  "network": "ws",
+  "path": "/vless/#Farah_VPN-65",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "",
+  "reality": false,
+  "name": "filembad-488",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "1b01c8f1cdaa7250",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "163.245.42.48",
   "port": 443,
   "uuid": "b9bfa54d-bc44-4592-a6d6-89a9665d286f",
@@ -87329,6 +87365,28 @@
  },
  {
   "proto": "vless",
+  "server": "194.146.223.27",
+  "port": 443,
+  "uuid": "40af2e3c-2db0-45fe-9612-f05a76b1cafd",
+  "tls": true,
+  "sni": "www.hornbach.de",
+  "network": "xhttp",
+  "path": "/x7k2m9qa",
+  "host": "",
+  "flow": "",
+  "pbk": "fB9Et0wHPMI61I3Y4UiS_0WmXoNYF7slrm9tLxKIRWs",
+  "sid": "916f4eab",
+  "utls": "firefox",
+  "reality": true,
+  "name": "filembad-202",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "d766e2a84705ecd5",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "194.147.173.117",
   "port": 443,
   "uuid": "fda89998-7e9a-4494-857a-cd0d00661b58",
@@ -88681,6 +88739,28 @@
   "fp": "2c2946f4be981153",
   "sources": [
    "tg:@byxiaoxi→blog"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "196.245.52.178",
+  "port": 443,
+  "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+  "tls": true,
+  "sni": "e60833x.nl7.h1clayd.click",
+  "network": "xhttp",
+  "path": "/d20896a4ce30",
+  "host": "",
+  "flow": "",
+  "pbk": "jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q",
+  "sid": "2d2598d60447a967",
+  "utls": "chrome",
+  "reality": true,
+  "name": "canfingV2rayNG-455",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "5c3701266906c9cc",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -94334,7 +94414,8 @@
   "sources": [
    "clashnode",
    "anaer/Sub",
-   "tg:@wxdy666→sub"
+   "tg:@wxdy666→sub",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -97221,6 +97302,28 @@
  },
  {
   "proto": "vless",
+  "server": "54.37.136.194",
+  "port": 2053,
+  "uuid": "e8a432c8-5d84-49a5-b822-67ed761a58f9",
+  "tls": true,
+  "sni": "www.cloudflare.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "Vemd9Jjk5xKO8qSC3g8VVagwcb4J1BcTvp86CswQC0A",
+  "sid": "50ba05992b05c1c3",
+  "utls": "firefox",
+  "reality": true,
+  "name": "canfingV2rayNG-492",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "0f93f3786b4f739f",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "54.64.190.109",
   "port": 443,
   "uuid": "0bb8b560-b056-4245-8b9d-231a0a78c54b",
@@ -98682,6 +98785,28 @@
  },
  {
   "proto": "vless",
+  "server": "78.159.246.83",
+  "port": 445,
+  "uuid": "37af0181-5598-4aad-a040-d926bcb65757",
+  "tls": true,
+  "sni": "passport.yandex.ru",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA",
+  "sid": "",
+  "utls": "firefox",
+  "reality": true,
+  "name": "filembad-174",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "46afdc08d19df4c7",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "78.159.247.253",
   "port": 2027,
   "name": "🇷🇺RU俄罗斯丨yoyapai.com",
@@ -99437,7 +99562,8 @@
   "fp": "97d92d624d364e80",
   "sources": [
    "tg:@oneclickvpnkeys",
-   "tg:@wxdy666→sub"
+   "tg:@wxdy666→sub",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -100686,6 +100812,28 @@
   "fp": "67f5a2a8f881eec5",
   "sources": [
    "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "89.34.219.104",
+  "port": 2096,
+  "uuid": "40af2e3c-2db0-45fe-9612-f05a76b1cafd",
+  "tls": true,
+  "sni": "www.hornbach.de",
+  "network": "xhttp",
+  "path": "/x7k2m9qa",
+  "host": "89.34.219.104",
+  "flow": "",
+  "pbk": "fB9Et0wHPMI61I3Y4UiS_0WmXoNYF7slrm9tLxKIRWs",
+  "sid": "916f4eab",
+  "utls": "firefox",
+  "reality": true,
+  "name": "filembad-203",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "95bdc69f083eced1",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -110661,6 +110809,28 @@
   "sources": [
    "tg:@oneclickvpnkeys",
    "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "germany.brelux.ir",
+  "port": 12435,
+  "uuid": "3ddf94f7-fe15-4285-84f8-6bface32bd2d",
+  "tls": true,
+  "sni": "play.google.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "2RaKSYaA14q_6GUzWgyXkmlFb8rBLQ-bz65Jd002PWg",
+  "sid": "eb02150f126df107",
+  "utls": "chrome",
+  "reality": true,
+  "name": "filembad-188",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "76e53dc99fec9df8",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
