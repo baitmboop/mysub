@@ -10093,6 +10093,34 @@
  },
  {
   "proto": "hysteria2",
+  "server": "114.26.106.125",
+  "port": 27258,
+  "password": "8d351be1-e2af-4d0d-84d2-0238b5c3382b",
+  "sni": "tw4.mtf.llc",
+  "skipCertVerify": false,
+  "name": "🇹🇼 台湾原生真家宽 · HY2",
+  "source": "tg:@wxdy666→sub",
+  "fp": "49e6a98330b7e28f",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "hysteria2",
+  "server": "114.26.110.193",
+  "port": 28239,
+  "password": "8d351be1-e2af-4d0d-84d2-0238b5c3382b",
+  "sni": "tw5.mtf.llc",
+  "skipCertVerify": false,
+  "name": "🇹🇼 台湾原生家宽（2） · HY2",
+  "source": "tg:@wxdy666→sub",
+  "fp": "0cb80c41d1c82b0a",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "hysteria2",
   "server": "128.140.7.223",
   "port": 30000,
   "password": "71rv8razg7dylovi",
@@ -11494,6 +11522,20 @@
  },
  {
   "proto": "hysteria2",
+  "server": "39.109.50.221",
+  "port": 24151,
+  "password": "8d351be1-e2af-4d0d-84d2-0238b5c3382b",
+  "sni": "hk2.mtf.llc",
+  "skipCertVerify": false,
+  "name": "🇭🇰 香港家宽 02 · HY2 · 不稳定·不保证",
+  "source": "tg:@wxdy666→sub",
+  "fp": "abed09c7a96494a0",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "hysteria2",
   "server": "43.201.35.76",
   "port": 443,
   "password": "7e68e32f-8015-4f37-9082-70e8b0b58043",
@@ -11889,6 +11931,20 @@
   "fp": "b99ddc5f664ec385",
   "sources": [
    "ermaozi",
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "hysteria2",
+  "server": "58.152.106.90",
+  "port": 22047,
+  "password": "8d351be1-e2af-4d0d-84d2-0238b5c3382b",
+  "sni": "hk5.mtf.llc",
+  "skipCertVerify": false,
+  "name": "🇭🇰 香港真家宽 · 大带宽 · HY2",
+  "source": "tg:@wxdy666→sub",
+  "fp": "2bb917a04b08d8c4",
+  "sources": [
    "tg:@wxdy666→sub"
   ]
  },
@@ -22148,7 +22204,8 @@
    "ermaozi",
    "mahdibland",
    "xinshoucun",
-   "tg:@wxdy666→sub"
+   "tg:@wxdy666→sub",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -35690,7 +35747,8 @@
    "ermaozi",
    "mahdibland",
    "xinshoucun",
-   "tg:@wxdy666→sub"
+   "tg:@wxdy666→sub",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -39566,7 +39624,8 @@
   "fp": "884d3dc58c3b15ff",
   "sources": [
    "mahdibland",
-   "xinshoucun"
+   "xinshoucun",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -69849,6 +69908,28 @@
  },
  {
   "proto": "vless",
+  "server": "104.18.47.151",
+  "port": 443,
+  "uuid": "8d351be1-e2af-4d0d-84d2-0238b5c3382b",
+  "tls": true,
+  "sni": "hk5-cdn.xyn.lgbt",
+  "network": "ws",
+  "path": "/0e188904-0919-4ce7-b017-a83dfd14f308",
+  "host": "hk5-cdn.xyn.lgbt",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "🇭🇰 香港真家宽 · 大带宽 · CDN",
+  "source": "tg:@wxdy666→sub",
+  "fp": "c263e7c8b1e5932c",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "104.18.47.208",
   "port": 2053,
   "uuid": "13a35482-25e7-4939-831f-4fb3b70c493a",
@@ -72932,6 +73013,50 @@
  },
  {
   "proto": "vless",
+  "server": "114.26.106.125",
+  "port": 443,
+  "uuid": "8d351be1-e2af-4d0d-84d2-0238b5c3382b",
+  "tls": true,
+  "sni": "www.cht.com.tw",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "bpJtQPN7e5Umx2n5syvDiZNsS6ZFP51fI-jYV60OnWU",
+  "sid": "77a925f36d18c642",
+  "utls": "chrome",
+  "reality": true,
+  "name": "🇹🇼 台湾原生真家宽 · Reality",
+  "source": "tg:@wxdy666→sub",
+  "fp": "8f2aae8713032bab",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "114.26.110.193",
+  "port": 443,
+  "uuid": "8d351be1-e2af-4d0d-84d2-0238b5c3382b",
+  "tls": true,
+  "sni": "www.cht.com.tw",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "VrDJEJws26EQPj36JuXY7qUb_Tgieu60dD6-gT3oo00",
+  "sid": "df8a43fedf92e30a",
+  "utls": "chrome",
+  "reality": true,
+  "name": "🇹🇼 台湾原生家宽（2） · Reality",
+  "source": "tg:@wxdy666→sub",
+  "fp": "0c6d678ba56d2c2a",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "116.206.93.33",
   "port": 443,
   "uuid": "6860a77e-bade-46f9-a014-07a9d5403e1f",
@@ -74036,6 +74161,28 @@
  },
  {
   "proto": "vless",
+  "server": "132.243.242.216",
+  "port": 9543,
+  "uuid": "54b7761a-113d-4f4c-8552-95cf3e314f15",
+  "tls": true,
+  "sni": "storage.yandexcloud.net",
+  "network": "tcp",
+  "path": "",
+  "host": "storage.yandexcloud.net",
+  "flow": "xtls-rprx-vision",
+  "pbk": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc",
+  "sid": "123abcdf",
+  "utls": "firefox",
+  "reality": true,
+  "name": "filembad-253",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "4a375729d982bbd0",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "132.243.28.205",
   "port": 443,
   "uuid": "5d7b401c-78fa-4254-872e-6d42bf7e75ec",
@@ -74447,7 +74594,8 @@
   "source": "tg:@wxdy666→sub",
   "fp": "fae31fc5e6d6c2f3",
   "sources": [
-   "tg:@wxdy666→sub"
+   "tg:@wxdy666→sub",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -75924,7 +76072,8 @@
   "source": "tg:@oneclickvpnkeys",
   "fp": "3b3de094408a45d1",
   "sources": [
-   "tg:@oneclickvpnkeys"
+   "tg:@oneclickvpnkeys",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -80430,6 +80579,28 @@
   "name": "filembad-136",
   "source": "tg:@vpnfail_v2ray",
   "fp": "61e33798e0a7dc81",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "167.233.183.188",
+  "port": 443,
+  "uuid": "a8743ff7-925b-4a25-880d-0efcd0bfb6c7",
+  "tls": true,
+  "sni": "static.108.112.28.2.clients.your-server.de",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "filembad-402",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "92bf1ad55aa0075c",
   "sources": [
    "tg:@vpnfail_v2ray"
   ]
@@ -88381,7 +88552,8 @@
   "source": "tg:@wxdy666→sub",
   "fp": "1843a5f335340ffa",
   "sources": [
-   "tg:@wxdy666→sub"
+   "tg:@wxdy666→sub",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -91397,6 +91569,28 @@
  },
  {
   "proto": "vless",
+  "server": "212.192.3.237",
+  "port": 9543,
+  "uuid": "54b7761a-113d-4f4c-8552-95cf3e314f15",
+  "tls": true,
+  "sni": "storage.yandexcloud.net",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc",
+  "sid": "123abcdf",
+  "utls": "firefox",
+  "reality": true,
+  "name": "filembad-257",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "8e2dca891df794a2",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "212.2.36.103",
   "port": 443,
   "uuid": "ba93203b-4f07-4bd1-a170-6f19d93665bf",
@@ -92474,6 +92668,28 @@
  },
  {
   "proto": "vless",
+  "server": "2403:4fc0:0:201::248",
+  "port": 9443,
+  "uuid": "8d351be1-e2af-4d0d-84d2-0238b5c3382b",
+  "tls": true,
+  "sni": "itunes.apple.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "BJSnl0Uc5iiSX_KFj0_s0wYJe9fEKHleRIkJMtKr-Ao",
+  "sid": "74d4d9e2",
+  "utls": "chrome",
+  "reality": true,
+  "name": "🇭🇰 香港家宽 02 · Reality IPv6专用（手动） · 不稳定·不保证",
+  "source": "tg:@wxdy666→sub",
+  "fp": "74dc652e7233d490",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "24c-48cf-8-de-d.vitaminp.ir",
   "port": 443,
   "uuid": "109fe686-024c-48cf-8f74-6a8e938a0464",
@@ -92723,6 +92939,72 @@
   "fp": "d1d188e05f7a989c",
   "sources": [
    "clashnode"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "2a03:90c0:162:1::455",
+  "port": 443,
+  "uuid": "09a07693-f802-4607-ba0a-472f1370d123",
+  "tls": true,
+  "sni": "rss.worldoftanks.asia",
+  "network": "xhttp",
+  "path": "/",
+  "host": "rss.worldoftanks.asia",
+  "flow": "",
+  "pbk": "iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM",
+  "sid": "",
+  "utls": "chrome",
+  "reality": true,
+  "name": "filembad-151",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "43190224008ba7fa",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "2a0e:97c0:3f0:1::598",
+  "port": 24685,
+  "uuid": "999bcd00-5a3f-4f07-959a-498af9687c91",
+  "tls": true,
+  "sni": "apple.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "FrBq4UHHiaXWDFC2X0Mag16onOfX6lPBuaCSYVgHQ1Q",
+  "sid": "6a5291c5",
+  "utls": "chrome",
+  "reality": true,
+  "name": "香港 IPv6 @befriendsvpn_bot",
+  "source": "tg:@wxdy666→sub",
+  "fp": "7d95e4f8193000a0",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "2a14:7586:6109:1::a125",
+  "port": 25680,
+  "uuid": "999bcd00-5a3f-4f07-959a-498af9687c91",
+  "tls": true,
+  "sni": "apple.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "hARhHGV09mnEUWA1a7pG6_K4lztUhKCK3iGeboGGP2g",
+  "sid": "7ce8c8e1",
+  "utls": "chrome",
+  "reality": true,
+  "name": "日本 IPv6 @befriendsvpn_bot",
+  "source": "tg:@wxdy666→sub",
+  "fp": "4a5f73aef9f6748f",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -98345,6 +98627,50 @@
  },
  {
   "proto": "vless",
+  "server": "58.152.106.90",
+  "port": 443,
+  "uuid": "8d351be1-e2af-4d0d-84d2-0238b5c3382b",
+  "tls": true,
+  "sni": "itunes.apple.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "qUAXFPcNIGLf1g-FVxQkYlMlTQGDK3Cs6YMnx5qeJwo",
+  "sid": "83f20655176ea489",
+  "utls": "chrome",
+  "reality": true,
+  "name": "剩余流量：128.94 GB",
+  "source": "tg:@wxdy666→sub",
+  "fp": "9c71a68d136e666d",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "58.152.106.90",
+  "port": 2096,
+  "uuid": "8d351be1-e2af-4d0d-84d2-0238b5c3382b",
+  "tls": true,
+  "sni": "itunes.apple.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "qUAXFPcNIGLf1g-FVxQkYlMlTQGDK3Cs6YMnx5qeJwo",
+  "sid": "83f20655176ea489",
+  "utls": "chrome",
+  "reality": true,
+  "name": "🇲🇾 马来西亚家宽 · 极品线路（贵！！！）",
+  "source": "tg:@wxdy666→sub",
+  "fp": "a54a423ceaf8887b",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "59.4.80.188",
   "port": 30040,
   "uuid": "f775978b-6e22-41a8-ae5e-5f9779e6745f",
@@ -100497,6 +100823,28 @@
   "name": "🇺🇸 美国US-311",
   "source": "tg:@wxdy666→sub",
   "fp": "d82e141a63fd2147",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "82.22.26.11",
+  "port": 25680,
+  "uuid": "999bcd00-5a3f-4f07-959a-498af9687c91",
+  "tls": true,
+  "sni": "apple.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "hARhHGV09mnEUWA1a7pG6_K4lztUhKCK3iGeboGGP2g",
+  "sid": "7ce8c8e1",
+  "utls": "chrome",
+  "reality": true,
+  "name": "剩余流量：392.6 GB",
+  "source": "tg:@wxdy666→sub",
+  "fp": "715b5d083098eb5c",
   "sources": [
    "tg:@wxdy666→sub"
   ]
@@ -120805,7 +121153,8 @@
   "source": "tg:@oneclickvpnkeys",
   "fp": "2ecfad6058587a03",
   "sources": [
-   "tg:@oneclickvpnkeys"
+   "tg:@oneclickvpnkeys",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
