@@ -21425,6 +21425,19 @@
  },
  {
   "proto": "ss",
+  "server": "130.49.189.158",
+  "port": 43558,
+  "cipher": "chacha20-ietf-poly1305",
+  "password": "Pv0pCYQq31k7Ewh2HYgHrRjSDzBrCMl+hG0pkB2Z+hk=",
+  "name": "filembad-32",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "63559c78ee4d2486",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "ss",
   "server": "130.49.189.40",
   "port": 8080,
   "name": "俄罗斯 - 莫斯科 - 4",
@@ -36105,7 +36118,8 @@
   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
   "fp": "b1ddfca95bdc3b15",
   "sources": [
-   "clashnode"
+   "clashnode",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -40263,6 +40277,19 @@
  },
  {
   "proto": "ss",
+  "server": "leviko-de5280.shopingggg.ir",
+  "port": 8080,
+  "cipher": "chacha20-ietf-poly1305",
+  "password": "2bys77ppnat6w2yg",
+  "name": "filembad-23",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "e918bbb515a1fa64",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "ss",
   "server": "leviko-es6634.shopingggg.ir",
   "port": 443,
   "cipher": "chacha20-ietf-poly1305",
@@ -40270,6 +40297,19 @@
   "name": "filembad-47",
   "source": "tg:@vpnfail_v2ray",
   "fp": "674426ccd64cb1e1",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "ss",
+  "server": "leviko-gb4611.shopingggg.ir",
+  "port": 443,
+  "cipher": "aes-128-gcm",
+  "password": "shadowsocks",
+  "name": "filembad-56",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "d2864cd8a5814be7",
   "sources": [
    "tg:@vpnfail_v2ray"
   ]
@@ -50991,7 +51031,8 @@
   "source": "tg:@wxdy666→sub",
   "fp": "69006a7b303c4067",
   "sources": [
-   "tg:@wxdy666→sub"
+   "tg:@wxdy666→sub",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -60571,6 +60612,23 @@
   "fp": "715906e3143fbf87",
   "sources": [
    "go4sharing/arch"
+  ]
+ },
+ {
+  "proto": "trojan",
+  "server": "mvn.kakeroo.ir",
+  "port": 443,
+  "password": "A4sQa31D5CAaCPUwgRl81w",
+  "sni": "cdn.akamai.steamstatic.com",
+  "network": "xhttp",
+  "path": "/",
+  "host": "109hzdgypyx2.global.ssl.fastly.net",
+  "skipCertVerify": false,
+  "name": "filembad-85",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "709f12ffae6160c9",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -86236,6 +86294,28 @@
  },
  {
   "proto": "vless",
+  "server": "185.177.73.146",
+  "port": 443,
+  "uuid": "d5e99617-9ced-4ce6-b245-b29fbde535da",
+  "tls": true,
+  "sni": "www.apple.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "1lERL4boE60Mi0KCBiv-awcVb46_n_n1ksO7wSZhPGg",
+  "sid": "288eaa92",
+  "utls": "chrome",
+  "reality": true,
+  "name": "filembad-461",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "cdfdb480a40b3ad1",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "185.18.250.185",
   "port": 2053,
   "uuid": "f775978b-6e22-41a8-ae5e-5f9779e6745f",
@@ -102165,7 +102245,8 @@
   "source": "tg:@oneclickvpnkeys",
   "fp": "e01af1989267081a",
   "sources": [
-   "tg:@oneclickvpnkeys"
+   "tg:@oneclickvpnkeys",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -107056,6 +107137,28 @@
   "name": "filembad-361",
   "source": "tg:@vpnfail_v2ray",
   "fp": "06edfd0ae7368b11",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "cdn.vsida.ir",
+  "port": 25565,
+  "uuid": "4d8a30ec-bab2-0008-94d1-d09c5062f95f",
+  "tls": false,
+  "sni": "",
+  "network": "tcp",
+  "path": "",
+  "host": "chess.com",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "",
+  "reality": false,
+  "name": "filembad-212",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "1843cda87a9cb089",
   "sources": [
    "tg:@vpnfail_v2ray"
   ]
@@ -113063,6 +113166,28 @@
   "fp": "553c94957ed128c1",
   "sources": [
    "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "fi-outgress.cdn.msemse.ru",
+  "port": 443,
+  "uuid": "06285b43-b428-4512-9e49-715154406d4a",
+  "tls": true,
+  "sni": "fi-outgress.cdn.msemse.ru",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww",
+  "sid": "56cf3d9448b626bf",
+  "utls": "firefox",
+  "reality": true,
+  "name": "filembad-109",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "8cc73163f160dcbf",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
