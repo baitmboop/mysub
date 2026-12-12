@@ -1,4 +1,4 @@
-# nodepool  生成于 2026-12-12 09:08:43 (北京时间)
+# nodepool  生成于 2026-12-13 00:26:30 (北京时间)
 # 节点数 81  (自建 0 / 免费额度 0 / 免费池 81)
 # 节点选择 = select, 下设"自动选择"(url-test, 每 120s 全测一遍, 取延迟最低)
 # 想改成按顺序降级, 在节点选择里切到「③ 免费池」(fallback, 成员相同)
@@ -756,116 +756,94 @@ proxies:
     server: 159.195.110.240
     port: 8080
     udp: false
-  - name: N72 saas.sin.fan
-    type: vless
-    server: saas.sin.fan
-    port: 2087
-    uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: vp3.1145678.xyz
-    ws-opts:
-      path: /new/comics
-      headers:
-        Host: vp3.1145678.xyz
-    network: ws
-  - name: N73 vless3.gem-audio2.us.ci
-    type: vless
-    server: vless3.gem-audio2.us.ci
-    port: 443
-    uuid: f14f0e7d-bcb0-416b-855a-17344b0242b9
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: vless3.gem-audio2.us.ci
-    ws-opts:
-      path: /fp=chrome
-    network: ws
-  - name: N74 200.102.179.179
+  - name: N72 200.102.179.179
     type: ss
     server: 200.102.179.179
     port: 8388
     cipher: aes-256-gcm
     password: "itzvpn@321"
     udp: true
-  - name: N75 104.20.22.159
-    type: vless
-    server: 104.20.22.159
-    port: 443
-    uuid: 2d4b819d-6fa6-4db2-8434-61e7db0fe93c
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: cf.zhahui.de5.net
-    ws-opts:
-      path: /
-      headers:
-        Host: cf.zhahui.de5.net
-    network: ws
-  - name: N76 172.66.1.12
-    type: vless
-    server: 172.66.1.12
-    port: 2053
-    uuid: 7b102311-43fd-4e8f-877e-8090623c101d
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: vp21.cc.cd
-    ws-opts:
-      path: /
-      headers:
-        Host: vp21.cc.cd
-    network: ws
-  - name: N77 www.vmware.com
-    type: vless
-    server: www.vmware.com
-    port: 2087
-    uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: v7-e4v.pages.dev
-    ws-opts:
-      path: /fp=chrome
-      headers:
-        Host: v7-e4v.pages.dev
-    network: ws
-  - name: N78 172.64.152.52
-    type: vless
-    server: 172.64.152.52
-    port: 443
-    uuid: 2d4b819d-6fa6-4db2-8434-61e7db0fe93c
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: cf.zhahui.de5.net
-    ws-opts:
-      path: /
-      headers:
-        Host: cf.zhahui.de5.net
-    network: ws
-  - name: N79 192.99.151.230
+  - name: N73 192.99.151.230
     type: ss
     server: 192.99.151.230
     port: 8388
     cipher: aes-256-gcm
     password: "itzvpn@321"
     udp: true
-  - name: N80 149.40.57.138
+  - name: N74 149.40.57.138
     type: ss
     server: 149.40.57.138
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: N81 162.251.62.31
+  - name: N75 162.251.62.31
     type: ss
     server: 162.251.62.31
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
+  - name: N76 38.128.66.32
+    type: ss
+    server: 38.128.66.32
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: N77 198.98.53.130
+    type: ss
+    server: 198.98.53.130
+    port: 443
+    cipher: chacha20-ietf-poly1305
+    password: eDfN7SODQceIOmIAbtJJtK
+    udp: true
+  - name: N78 216.106.178.169
+    type: ss
+    server: 216.106.178.169
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: N79 162.251.61.46
+    type: vmess
+    server: 162.251.61.46
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    skipCertVerify: true
+  - name: N80 104.17.127.89
+    type: vless
+    server: 104.17.127.89
+    port: 443
+    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+    udp: true
+    skipCertVerify: true
+    tls: true
+    servername: hi-4tp.pages.dev
+    ws-opts:
+      path: /star/buy/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
+      headers:
+        Host: hi-4tp.pages.dev
+    network: ws
+  - name: N81 104.20.30.58
+    type: vless
+    server: 104.20.30.58
+    port: 443
+    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+    udp: true
+    skipCertVerify: true
+    tls: true
+    servername: hi-4tp.pages.dev
+    ws-opts:
+      path: /doc/dl/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
+      headers:
+        Host: hi-4tp.pages.dev
+    network: ws
 proxy-groups:
   - name: 节点选择
     type: select
@@ -943,16 +921,16 @@ proxy-groups:
       - N69 114.244.208.65
       - N70 137.31.54.52
       - N71 159.195.110.240
-      - N72 saas.sin.fan
-      - N73 vless3.gem-audio2.us.ci
-      - N74 200.102.179.179
-      - N75 104.20.22.159
-      - N76 172.66.1.12
-      - N77 www.vmware.com
-      - N78 172.64.152.52
-      - N79 192.99.151.230
-      - N80 149.40.57.138
-      - N81 162.251.62.31
+      - N72 200.102.179.179
+      - N73 192.99.151.230
+      - N74 149.40.57.138
+      - N75 162.251.62.31
+      - N76 38.128.66.32
+      - N77 198.98.53.130
+      - N78 216.106.178.169
+      - N79 162.251.61.46
+      - N80 104.17.127.89
+      - N81 104.20.30.58
   - name: 自动选择
     type: url-test
     url: "https://www.gstatic.com/generate_204"
@@ -1005,16 +983,16 @@ proxy-groups:
       - N62 xray-ikmqcro3-rapid-river-6.cloady.io
       - N64 5.255.113.177
       - N68 202.50.253.27
-      - N72 saas.sin.fan
-      - N73 vless3.gem-audio2.us.ci
-      - N74 200.102.179.179
-      - N75 104.20.22.159
-      - N76 172.66.1.12
-      - N77 www.vmware.com
-      - N78 172.64.152.52
-      - N79 192.99.151.230
-      - N80 149.40.57.138
-      - N81 162.251.62.31
+      - N72 200.102.179.179
+      - N73 192.99.151.230
+      - N74 149.40.57.138
+      - N75 162.251.62.31
+      - N76 38.128.66.32
+      - N77 198.98.53.130
+      - N78 216.106.178.169
+      - N79 162.251.61.46
+      - N80 104.17.127.89
+      - N81 104.20.30.58
   - name: ③ 免费池
     type: fallback
     url: "https://www.gstatic.com/generate_204"
@@ -1091,16 +1069,16 @@ proxy-groups:
       - N69 114.244.208.65
       - N70 137.31.54.52
       - N71 159.195.110.240
-      - N72 saas.sin.fan
-      - N73 vless3.gem-audio2.us.ci
-      - N74 200.102.179.179
-      - N75 104.20.22.159
-      - N76 172.66.1.12
-      - N77 www.vmware.com
-      - N78 172.64.152.52
-      - N79 192.99.151.230
-      - N80 149.40.57.138
-      - N81 162.251.62.31
+      - N72 200.102.179.179
+      - N73 192.99.151.230
+      - N74 149.40.57.138
+      - N75 162.251.62.31
+      - N76 38.128.66.32
+      - N77 198.98.53.130
+      - N78 216.106.178.169
+      - N79 162.251.61.46
+      - N80 104.17.127.89
+      - N81 104.20.30.58
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
