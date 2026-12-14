@@ -11031,6 +11031,20 @@
  },
  {
   "proto": "hysteria2",
+  "server": "48.102.166.185",
+  "port": 443,
+  "name": "🇫🇮 Helsinki",
+  "source": "tg:@wxdy666→sub",
+  "password": "aa1277571258a76e3274aa6bb30e38aa",
+  "sni": "",
+  "skipCertVerify": false,
+  "fp": "45a9e52cefcc633a",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "hysteria2",
   "server": "5.175.249.174",
   "port": 35000,
   "password": "b4bd0613-ff7c-4f2f-954d-185915e6ddad",
@@ -19169,6 +19183,19 @@
  },
  {
   "proto": "ss",
+  "server": "136.148.77.250",
+  "port": 8388,
+  "cipher": "aes-256-gcm",
+  "password": "itzvpn@321",
+  "name": "canfingV2rayNG-74",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "83a6e86b615cb356",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "ss",
   "server": "136.176.66.193",
   "port": 443,
   "cipher": "chacha20-ietf-poly1305",
@@ -20366,6 +20393,19 @@
   "fp": "c598480f37402d56",
   "sources": [
    "tg:@byxiaoxi→blog"
+  ]
+ },
+ {
+  "proto": "ss",
+  "server": "15.237.142.154",
+  "port": 443,
+  "cipher": "2022-blake3-chacha20-poly1305",
+  "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=",
+  "name": "filembad-5",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "72602e77b0197c81",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -24507,7 +24547,8 @@
    "xinshoucun",
    "oneclash",
    "clashnode",
-   "tg:@byxiaoxi→blog"
+   "tg:@byxiaoxi→blog",
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -24541,7 +24582,8 @@
    "xinshoucun",
    "oneclash",
    "clashnode",
-   "tg:@byxiaoxi→blog"
+   "tg:@byxiaoxi→blog",
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -24574,7 +24616,8 @@
    "go4sharing/arch",
    "xinshoucun",
    "clashnode",
-   "tg:@byxiaoxi→blog"
+   "tg:@byxiaoxi→blog",
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -24609,7 +24652,8 @@
    "oneclash",
    "clashnode",
    "tg:@byxiaoxi→blog",
-   "Pawdroid/Free-servers"
+   "Pawdroid/Free-servers",
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -24643,7 +24687,8 @@
    "oneclash",
    "clashnode",
    "tg:@byxiaoxi→blog",
-   "Pawdroid/Free-servers"
+   "Pawdroid/Free-servers",
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -24676,7 +24721,8 @@
    "xinshoucun",
    "oneclash",
    "clashnode",
-   "tg:@byxiaoxi→blog"
+   "tg:@byxiaoxi→blog",
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -24710,7 +24756,8 @@
    "xinshoucun",
    "oneclash",
    "clashnode",
-   "tg:@byxiaoxi→blog"
+   "tg:@byxiaoxi→blog",
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -24744,7 +24791,8 @@
    "xinshoucun",
    "oneclash",
    "clashnode",
-   "tg:@byxiaoxi→blog"
+   "tg:@byxiaoxi→blog",
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -24778,7 +24826,8 @@
    "xinshoucun",
    "oneclash",
    "clashnode",
-   "tg:@byxiaoxi→blog"
+   "tg:@byxiaoxi→blog",
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -24812,7 +24861,8 @@
    "xinshoucun",
    "oneclash",
    "clashnode",
-   "tg:@byxiaoxi→blog"
+   "tg:@byxiaoxi→blog",
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -34019,7 +34069,8 @@
    "ermaozi",
    "mahdibland",
    "go4sharing/arch",
-   "xinshoucun"
+   "xinshoucun",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -34076,7 +34127,8 @@
    "mahdibland",
    "go4sharing/arch",
    "xinshoucun",
-   "tg:@byxiaoxi→blog"
+   "tg:@byxiaoxi→blog",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -45316,6 +45368,23 @@
  },
  {
   "proto": "trojan",
+  "server": "185.220.238.77",
+  "port": 11543,
+  "password": "HutaoCloud",
+  "sni": "185.220.238.77",
+  "network": "ws",
+  "path": "/api",
+  "host": "",
+  "skipCertVerify": false,
+  "name": "🇯🇵_JP_日本_IPV4",
+  "source": "tg:@wxdy666→sub",
+  "fp": "25afe14aa2956167",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "trojan",
   "server": "185.221.163.129",
   "port": 443,
   "name": "瑞典 - Steninge - 2",
@@ -45568,6 +45637,23 @@
   "sources": [
    "oneclash",
    "clashnode"
+  ]
+ },
+ {
+  "proto": "trojan",
+  "server": "191.44.112.170.sslip.io",
+  "port": 443,
+  "password": "46d221fa-e9b4-748c-4eae-019a88e42991",
+  "sni": "orbylume.my.to",
+  "network": "ws",
+  "path": "/tvpn-trojan/bg",
+  "host": "orbylume.my.to",
+  "skipCertVerify": false,
+  "name": "🇩🇪_DE_德国_IPV4 (2)",
+  "source": "tg:@wxdy666→sub",
+  "fp": "91ddb20f63a2ebeb",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -56856,6 +56942,23 @@
  },
  {
   "proto": "trojan",
+  "server": "t07.emfast.top",
+  "port": 8620,
+  "password": "afb659e0-ffab-471e-b682-696f8c5b3c47",
+  "sni": "t07.emfast.top",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "skipCertVerify": false,
+  "name": "canfingV2rayNG-87",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "56cdad8f11bc2e99",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "trojan",
   "server": "tank.19890604.day",
   "port": 10830,
   "password": "1fce7b14-5ce9-4dfd-aea6-db881d50ec87",
@@ -58407,6 +58510,50 @@
  },
  {
   "proto": "vless",
+  "server": "103.112.70.144",
+  "port": 33813,
+  "uuid": "77fe9ae4-4f51-407e-bfe5-26ea32988f98",
+  "tls": true,
+  "sni": "fr.jetstoreapp.ru",
+  "network": "xhttp",
+  "path": "/b1f0c740e2f7",
+  "host": "103.112.70.144",
+  "flow": "",
+  "pbk": "II6g_b8VD3GRIVy5rsIhui9oc56SRFjq0AfLKqgEYFQ",
+  "sid": "0674c5dab1c736cd",
+  "utls": "",
+  "reality": true,
+  "name": "❇️39@oneclickvpnkeys",
+  "source": "tg:@oneclickvpnkeys",
+  "fp": "19765fc239a79ba4",
+  "sources": [
+   "tg:@oneclickvpnkeys"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "103.112.70.144",
+  "port": 33812,
+  "uuid": "77fe9ae4-4f51-407e-bfe5-26ea32988f98",
+  "tls": true,
+  "sni": "fr.jetstoreapp.ru",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "rOxWgsFwWoacLYnbcetINZwHBWbsQmRNj-swMUaDY2c",
+  "sid": "6fb688b3edeccf54",
+  "utls": "",
+  "reality": true,
+  "name": "❇️44@oneclickvpnkeys",
+  "source": "tg:@oneclickvpnkeys",
+  "fp": "c1ab43f66b8baae9",
+  "sources": [
+   "tg:@oneclickvpnkeys"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "103.116.7.10",
   "port": 2053,
   "name": "🇫🇷FR_33|66KB/s|M003-260806 [1b27e8b700d6]",
@@ -58728,6 +58875,576 @@
  },
  {
   "proto": "vless",
+  "server": "104.16.240.35",
+  "port": 443,
+  "name": "🇸🇬 SG-移动优选 | 01",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-prd2m2.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-prd2m2.pages.dev",
+  "fp": "0120624b3f881cce",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.16.240.47",
+  "port": 443,
+  "name": "🇸🇬 SG-移动优选 | 02",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-5vjkch.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-5vjkch.pages.dev",
+  "fp": "5ce6d20703c818db",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.16.240.57",
+  "port": 443,
+  "name": "🇸🇬 SG-移动优选 | 03",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-qw2rht.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-qw2rht.pages.dev",
+  "fp": "2c230f25e85d3878",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.16.240.59",
+  "port": 443,
+  "name": "🇸🇬 SG-移动优选 | 04",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-usld9z.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-usld9z.pages.dev",
+  "fp": "ad8043f012d7b68b",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.16.241.185",
+  "port": 443,
+  "name": "🇸🇬 SG-移动优选 | 05",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-msva3j.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-msva3j.pages.dev",
+  "fp": "a776f814f8fd8ef4",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.16.241.211",
+  "port": 443,
+  "name": "🇸🇬 SG-移动优选 | 06",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-z2se38.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-z2se38.pages.dev",
+  "fp": "a45d7df5c956d143",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.16.241.212",
+  "port": 443,
+  "name": "🇸🇬 SG-移动优选 | 07",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-zg8qg8.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-zg8qg8.pages.dev",
+  "fp": "df576200e23a7e1a",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.16.241.213",
+  "port": 443,
+  "name": "🇺🇸 US-移动优选 | 01",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-d0tqfk.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-d0tqfk.pages.dev",
+  "fp": "474e8a151d8d456a",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.16.242.72",
+  "port": 443,
+  "name": "🇺🇸 US-移动优选 | 02",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-1oq38y.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-1oq38y.pages.dev",
+  "fp": "79904e732c3bf3ab",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.16.243.130",
+  "port": 443,
+  "name": "🇺🇸 US-移动优选 | 06",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-p46avr.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-p46avr.pages.dev",
+  "fp": "a7fc21b6cb106b06",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.16.243.154",
+  "port": 443,
+  "name": "🇺🇸 US-移动优选 | 07",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-ds9ppr.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-ds9ppr.pages.dev",
+  "fp": "4f76ec3b4ee8e3f6",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.16.243.184",
+  "port": 443,
+  "name": "🇯🇵 JP-移动优选 | 01",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-eznkwg.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-eznkwg.pages.dev",
+  "fp": "93fb123b1ead2bf3",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.16.243.37",
+  "port": 443,
+  "name": "🇺🇸 US-移动优选 | 03",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-v21k4x.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-v21k4x.pages.dev",
+  "fp": "6efd76d443b6b6ba",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.16.243.52",
+  "port": 443,
+  "name": "🇺🇸 US-移动优选 | 04",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-8efn5y.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-8efn5y.pages.dev",
+  "fp": "5b6409a7d8266303",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.16.243.62",
+  "port": 443,
+  "name": "🇺🇸 US-移动优选 | 05",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-572hnr.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-572hnr.pages.dev",
+  "fp": "7170c38f444f8dbe",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.16.244.253",
+  "port": 443,
+  "name": "🇯🇵 JP-移动优选 | 02",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-mr5cay.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-mr5cay.pages.dev",
+  "fp": "d46bb772653db722",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.16.246.101",
+  "port": 443,
+  "name": "🇯🇵 JP-移动优选 | 03",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-qhtqmr.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-qhtqmr.pages.dev",
+  "fp": "fc08f7929c5170ae",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.16.246.121",
+  "port": 443,
+  "name": "🇯🇵 JP-移动优选 | 04",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-bwi392.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-bwi392.pages.dev",
+  "fp": "9c5374657e7b49bf",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.16.246.132",
+  "port": 443,
+  "name": "🇯🇵 JP-移动优选 | 05",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-ks438z.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-ks438z.pages.dev",
+  "fp": "7de7149154f9ddf6",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.16.246.147",
+  "port": 443,
+  "name": "🇯🇵 JP-移动优选 | 06",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-irfn69.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-irfn69.pages.dev",
+  "fp": "1fdfa717a2d5a9ca",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.16.246.173",
+  "port": 443,
+  "name": "🇯🇵 JP-移动优选 | 07",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-66fnh3.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-66fnh3.pages.dev",
+  "fp": "0fcc1031babb1850",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.16.246.188",
+  "port": 443,
+  "name": "🇯🇵 JP-移动优选 | 08",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-86rj98.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-86rj98.pages.dev",
+  "fp": "613c067e36e4940a",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.16.246.248",
+  "port": 443,
+  "name": "🇭🇰 HK-移动优选 | 01",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-id69yf.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-id69yf.pages.dev",
+  "fp": "52f62f38608d2f34",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.16.248.114",
+  "port": 443,
+  "name": "🇭🇰 HK-移动优选 | 03",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-2de91d.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-2de91d.pages.dev",
+  "fp": "ec9bea95175e81fd",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.16.248.191",
+  "port": 443,
+  "name": "🇭🇰 HK-移动优选 | 04",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-1hkndw.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-1hkndw.pages.dev",
+  "fp": "3c637dd1235f4c4f",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.16.248.58",
+  "port": 443,
+  "name": "🇭🇰 HK-移动优选 | 02",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-qzvkhg.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-qzvkhg.pages.dev",
+  "fp": "7b1e23f409465465",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.16.249.115",
+  "port": 443,
+  "name": "🇭🇰 HK-移动优选 | 05",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-85obl8.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-85obl8.pages.dev",
+  "fp": "19453be0bb6f6435",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.16.249.174",
+  "port": 443,
+  "name": "🇭🇰 HK-移动优选 | 06",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-qf59k5.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-qf59k5.pages.dev",
+  "fp": "0e0d405908cde476",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.16.249.207",
+  "port": 443,
+  "name": "🇭🇰 HK-移动优选 | 07",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-2lre7k.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-2lre7k.pages.dev",
+  "fp": "ced5ae105466cf7a",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.16.249.246",
+  "port": 443,
+  "name": "🇭🇰 HK-移动优选 | 08",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-mhn45m.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-mhn45m.pages.dev",
+  "fp": "2e3bec954e86adde",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "104.16.250.204",
   "port": 8443,
   "name": "🇫🇷FR_30|189KB/s|M003-260806 [ed8acb4ef88d]",
@@ -58762,6 +59479,234 @@
   "fp": "433c4a86d5688409",
   "sources": [
    "go4sharing/arch"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.16.250.228",
+  "port": 443,
+  "name": "🇭🇰 HK-移动优选 | 09",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-3g39sp.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-3g39sp.pages.dev",
+  "fp": "6bc03663007746b6",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.16.251.14",
+  "port": 443,
+  "name": "🇭🇰 HK-移动优选 | 10",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-rc8ni8.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-rc8ni8.pages.dev",
+  "fp": "d85bddb867e3bf7d",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.16.251.154",
+  "port": 443,
+  "name": "🇭🇰 HK-移动优选 | 11",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-dyj8jo.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-dyj8jo.pages.dev",
+  "fp": "c619efd49eaaea11",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.16.251.157",
+  "port": 443,
+  "name": "🇭🇰 HK-移动优选 | 12",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-m4ysd9.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-m4ysd9.pages.dev",
+  "fp": "78f01d183cc31255",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.16.251.164",
+  "port": 443,
+  "name": "🇭🇰 HK-移动优选 | 13",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-6fsn9b.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-6fsn9b.pages.dev",
+  "fp": "3dff677ca532065f",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.16.252.131",
+  "port": 443,
+  "name": "🇭🇰 HK-移动优选 | 14",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-pipkxs.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-pipkxs.pages.dev",
+  "fp": "c2e55d0b886c7b21",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.16.253.24",
+  "port": 443,
+  "name": "🇭🇰 HK-移动优选 | 15",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-3mhj3k.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-3mhj3k.pages.dev",
+  "fp": "e8ce355954c0b01a",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.16.253.59",
+  "port": 443,
+  "name": "🇭🇰 HK-移动优选 | 16",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-pdq82z.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-pdq82z.pages.dev",
+  "fp": "29496fe35cb918f3",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.16.253.83",
+  "port": 443,
+  "name": "🇭🇰 HK-移动优选 | 17",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-eefkn8.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-eefkn8.pages.dev",
+  "fp": "4edfca5bbc1a7651",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.16.254.199",
+  "port": 443,
+  "name": "🇭🇰 HK-移动优选 | 19",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-08gxpi.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-08gxpi.pages.dev",
+  "fp": "32ff7d2aa0121117",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.16.254.211",
+  "port": 443,
+  "name": "🇭🇰 HK-移动优选 | 20",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-xir7tw.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-xir7tw.pages.dev",
+  "fp": "bb4d1485002b5350",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.16.254.75",
+  "port": 443,
+  "name": "🇭🇰 HK-移动优选 | 18",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-s7a3wx.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-s7a3wx.pages.dev",
+  "fp": "cc0902524b994666",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -59145,6 +60090,25 @@
   "fp": "8f092bdbbd7b0b09",
   "sources": [
    "tg:@wxdy666"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.17.145.145",
+  "port": 443,
+  "name": "CF 电信优选 | 06",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-z2se38.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-z2se38.pages.dev",
+  "fp": "31d1fcc7c9833aed",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -59737,6 +60701,44 @@
   "fp": "ab48af0ae00b70ee",
   "sources": [
    "go4sharing/arch"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.18.32.195",
+  "port": 443,
+  "name": "Gslege优选 | 【测速 Nodes】70.45MB/s | 104.18.32.195",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-2de91d.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-2de91d.pages.dev",
+  "fp": "8f0803d9f73c2fc4",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "104.18.32.252",
+  "port": 443,
+  "name": "Gslege优选 | 【测速 Nodes】68.36MB/s | 104.18.32.252",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-3g39sp.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-3g39sp.pages.dev",
+  "fp": "b67ceb8979a5af2b",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -60610,6 +61612,25 @@
  },
  {
   "proto": "vless",
+  "server": "104.224.170.55",
+  "port": 443,
+  "name": "U​S​ ​T​G​:​@​M​i​a​C​h​a​t​C​h​a​n​n​e​l | 03",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-id69yf.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-id69yf.pages.dev",
+  "fp": "09a916af11874ffe",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "104.233.251.221",
   "port": 443,
   "name": "马来西亚(mibei77.com 米贝节点分享) (2)",
@@ -61332,6 +62353,28 @@
  },
  {
   "proto": "vless",
+  "server": "109.172.54.170",
+  "port": 8443,
+  "uuid": "9f195b92-1122-51ce-84de-13f339786fed",
+  "tls": true,
+  "sni": "fi.illusion-vpn.ru",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "4ZZ8wkNxaBDq2Y9DhPFg9tK3JUGX4Oo2xZGsMIe-xAc",
+  "sid": "36a7c1d53916950c",
+  "utls": "",
+  "reality": true,
+  "name": "❇️35@oneclickvpnkeys",
+  "source": "tg:@oneclickvpnkeys",
+  "fp": "b9021d610d67ff99",
+  "sources": [
+   "tg:@oneclickvpnkeys"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "109.66.98.63",
   "port": 443,
   "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
@@ -61433,6 +62476,25 @@
   "fp": "36aea15536e28474",
   "sources": [
    "clashnode"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "118.166.9.114",
+  "port": 443,
+  "name": "T​W​ ​T​G​:​@​M​i​a​C​h​a​t​C​h​a​n​n​e​l | 03",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-572hnr.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-572hnr.pages.dev",
+  "fp": "9baba95c70aa1f1b",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -62562,6 +63624,25 @@
  },
  {
   "proto": "vless",
+  "server": "138.128.193.148",
+  "port": 443,
+  "name": "U​S​ ​T​G​:​@​M​i​a​C​h​a​t​C​h​a​n​n​e​l | 04",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-qzvkhg.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-qzvkhg.pages.dev",
+  "fp": "c23830dc0b5e5c46",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "139.162.91.137",
   "port": 443,
   "uuid": "5e6575a1-459c-4077-ac3d-92dea966ad7c",
@@ -62651,6 +63732,44 @@
   "fp": "2dadd7a9dd4bdd56",
   "sources": [
    "Auto_proxy"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "14.53.223.159",
+  "port": 12238,
+  "name": "K​R​ ​T​G​:​@​M​i​a​C​h​a​t​C​h​a​n​n​e​l | 01",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-bwi392.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-bwi392.pages.dev",
+  "fp": "cf3090d90e1007b2",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "140.115.53.51",
+  "port": 443,
+  "name": "T​W​ ​T​G​:​@​M​i​a​C​h​a​t​C​h​a​n​n​e​l | 04",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-p46avr.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-p46avr.pages.dev",
+  "fp": "39137846bfed356a",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -62875,6 +63994,25 @@
   "fp": "7970f37dfba1dafa",
   "sources": [
    "tg:@byxiaoxi→blog"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "142.248.139.23",
+  "port": 51983,
+  "name": "J​P​ ​T​G​:​@​M​i​a​C​h​a​t​C​h​a​n​n​e​l | 03",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-mr5cay.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-mr5cay.pages.dev",
+  "fp": "0b4ce489397d6e3f",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -64681,6 +65819,146 @@
  },
  {
   "proto": "vless",
+  "server": "157.22.192.233",
+  "port": 443,
+  "name": "8c69nwlk",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "235235d8-698d-4d1e-8174-f81d8ec0991d",
+  "tls": true,
+  "sni": "www.wildberries.ru",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI",
+  "sid": "843f1527bf032568",
+  "fp": "6f34772adde86285",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "157.22.192.234",
+  "port": 443,
+  "name": "litv",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "d96d4e3a-a2ff-4f63-979e-632b79d16fcb",
+  "tls": true,
+  "sni": "www.lamoda.ru",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "0QKHNeUlTml7kO4c7nGYQTs8za2_lG1S4m3aRcR0yWg",
+  "sid": "14b06766e0c1d3b2",
+  "fp": "78592d920710fffc",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "157.22.192.245",
+  "port": 443,
+  "name": "0hjkank2",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "4be8501a-0739-4009-86b4-6e45716e78ae",
+  "tls": true,
+  "sni": "hh.ru",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "gMxdr_IGOh3ZT0P3yV_NbEhwTnf10KcANZzf0O_W0Vo",
+  "sid": "65cdd933a34fbbf5",
+  "fp": "202d7137012675e4",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "157.22.192.25",
+  "port": 443,
+  "name": "neth",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "d4683ba9-767a-46b6-a520-99cd637881f5",
+  "tls": true,
+  "sni": "www.lamoda.ru",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "HwNYQ2jBY8dMoGXEYd50ZtT5prUjBOCyjVW5p08rGDA",
+  "sid": "5bf1d7c08b7bdae4",
+  "fp": "932fbe3ab3367756",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "157.22.193.158",
+  "port": 443,
+  "name": "Trier",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "aba8b053-9752-469d-b442-465bf53879ad",
+  "tls": true,
+  "sni": "www.wildberries.ru",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "cj8hWnEAzdEKkyxiCcS1AErz4aBHTMeDhglF6tEHkn0",
+  "sid": "980859fdfea0d4d4",
+  "fp": "5a09c58f8a73683d",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "157.22.193.82",
+  "port": 443,
+  "name": "vhwxejxd",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "f06ac5fb-1ecc-467b-8f7a-d171d3d7332d",
+  "tls": true,
+  "sni": "www.ozon.ru",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "AEQlFLR11TrMsjRFfF7fgTjiowjtWj5sR8XLSN35YlE",
+  "sid": "1337cef7b938ac92",
+  "fp": "ef4824efec8f3b4e",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "157.22.203.73",
+  "port": 443,
+  "name": "barc",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "78be2637-75aa-4574-9431-8f1d89f1cb20",
+  "tls": true,
+  "sni": "www.asus.com",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "pa0mC6volS13hfJRTLFrwQ90kYBpxuFcslA78lRC91c",
+  "sid": "65c9629e7aff55dd",
+  "fp": "8ddf034e0bc6b869",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "159.112.235.14",
   "port": 8443,
   "uuid": "f775978b-6e22-41a8-ae5e-5f9779e6745f",
@@ -65031,6 +66309,44 @@
  },
  {
   "proto": "vless",
+  "server": "162.159.197.1",
+  "port": 443,
+  "name": "Gslege优选 | 分享免费优选网 BestCF.pages.dev",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-dyj8jo.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-dyj8jo.pages.dev",
+  "fp": "07ba87dea7c03fc2",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "162.159.198.1",
+  "port": 443,
+  "name": "Gslege优选 Speed | 12-14 05:00 | BestCF.pages.dev",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-86rj98.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-86rj98.pages.dev",
+  "fp": "24dbdcf394f9abe9",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "162.159.236.176",
   "port": 2053,
   "name": "HK香港(mibei77.com 米贝节点分享) (10)",
@@ -65242,6 +66558,25 @@
   "fp": "795e3623fd56b625",
   "sources": [
    "tg:@byxiaoxi→blog"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "162.4.194.70",
+  "port": 443,
+  "name": "J​P​ ​T​G​:​@​M​i​a​C​h​a​t​C​h​a​n​n​e​l | 04",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-qhtqmr.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-qhtqmr.pages.dev",
+  "fp": "0021b0765edcec53",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -66056,6 +67391,44 @@
  },
  {
   "proto": "vless",
+  "server": "172.64.144.141",
+  "port": 443,
+  "name": "Gslege优选 | 【测速 Nodes】71.30MB/s | 172.64.144.141",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-qzvkhg.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-qzvkhg.pages.dev",
+  "fp": "5f54f15cc5d33300",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "172.64.146.234",
+  "port": 443,
+  "name": "Gslege优选 | 【测速 Nodes】67.47MB/s | 172.64.146.234",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-rc8ni8.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-rc8ni8.pages.dev",
+  "fp": "a19d9960959d249f",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "172.64.146.39",
   "port": 2096,
   "name": "US美国(mibei77.com 米贝节点分享) (44)",
@@ -66071,6 +67444,44 @@
   "fp": "9b605d9b66f87fd9",
   "sources": [
    "clashnode"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "172.64.147.243",
+  "port": 443,
+  "name": "Gslege优选 | 【测速 Nodes】69.31MB/s | 172.64.147.243",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-qf59k5.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-qf59k5.pages.dev",
+  "fp": "75c3886c777df3b9",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "172.64.148.21",
+  "port": 443,
+  "name": "Gslege优选 | 【测速 Nodes】69.97MB/s | 172.64.148.21",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-1hkndw.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-1hkndw.pages.dev",
+  "fp": "2c232bd3ed30e7e9",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -66135,6 +67546,25 @@
  },
  {
   "proto": "vless",
+  "server": "172.64.151.22",
+  "port": 443,
+  "name": "Gslege优选 | 【测速 Nodes】68.53MB/s | 172.64.151.22",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-2lre7k.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-2lre7k.pages.dev",
+  "fp": "4c28fc6250925c50",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "172.64.151.3",
   "port": 2087,
   "name": "US美国(mibei77.com 米贝节点分享) (49)",
@@ -66192,6 +67622,25 @@
  },
  {
   "proto": "vless",
+  "server": "172.64.153.159",
+  "port": 443,
+  "name": "Gslege优选 | 【测速 Nodes】68.42MB/s | 172.64.153.159",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-mhn45m.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-mhn45m.pages.dev",
+  "fp": "4b8f0558ce724d96",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "172.64.153.41",
   "port": 2096,
   "name": "🇫🇷FR_12|247KB/s|B006-260618 [ebb1e1eda5d2]",
@@ -66207,6 +67656,44 @@
   "fp": "08ab115faffac3c4",
   "sources": [
    "clashnode"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "172.64.158.189",
+  "port": 443,
+  "name": "Gslege优选 | 【测速 Nodes】72.82MB/s | 172.64.158.189",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-id69yf.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-id69yf.pages.dev",
+  "fp": "097d7185ca167552",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "172.64.159.204",
+  "port": 443,
+  "name": "Gslege优选 | 【测速 Nodes】69.59MB/s | 172.64.159.204",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-85obl8.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-85obl8.pages.dev",
+  "fp": "1e3199d673e91dd2",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -66382,6 +67869,25 @@
  },
  {
   "proto": "vless",
+  "server": "172.66.0.118",
+  "port": 443,
+  "name": "CF 电信优选 | 02",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-5vjkch.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-5vjkch.pages.dev",
+  "fp": "c8bb8ce36e16eed0",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "172.66.0.172",
   "port": 443,
   "name": "🇫🇷FR_25|355KB/s|M003-260806 [459eb9e7a5c7]",
@@ -66397,6 +67903,44 @@
   "fp": "bcee14a229a87677",
   "sources": [
    "clashnode"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "172.66.0.172",
+  "port": 443,
+  "name": "CF 电信优选 | 01",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-prd2m2.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-prd2m2.pages.dev",
+  "fp": "0bd0b69854ca17ea",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "172.66.1.250",
+  "port": 443,
+  "name": "CF 电信优选 | 03",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-qw2rht.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-qw2rht.pages.dev",
+  "fp": "4a7e143e7e51702c",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -67203,6 +68747,26 @@
  },
  {
   "proto": "vless",
+  "server": "176.12.70.130",
+  "port": 443,
+  "name": "🇲🇾 MY-debian-4gb-nbg1-2 2",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "66ca75eb-60ea-4bf5-8f48-ac46981494c0",
+  "tls": true,
+  "sni": "www.lenovo.com",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "SM6hbiPWXdbTamYFX8bNsbFxoc597oEvRuJsIhD41TY",
+  "sid": "23b63340a3cb274b",
+  "fp": "ad0782518a882ccd",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "176.122.158.11",
   "port": 2087,
   "uuid": "154c54e0-028d-4c8a-9512-7ad1588cce2a",
@@ -67240,6 +68804,28 @@
   "fp": "d35d835915b97f56",
   "sources": [
    "clashnode"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "177.3.252.240",
+  "port": 8443,
+  "uuid": "5ea74f77-96e6-447e-9f7a-4d7e6d370d3e",
+  "tls": true,
+  "sni": "hub.zadonat.net",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "SL9omNDVpeF6vWnbTPI5mN6ATl1L1eiMIKYx9XF7IVI",
+  "sid": "a1ab5a56bccba12e",
+  "utls": "",
+  "reality": true,
+  "name": "❇️33@oneclickvpnkeys",
+  "source": "tg:@oneclickvpnkeys",
+  "fp": "25de37fd3740fb25",
+  "sources": [
+   "tg:@oneclickvpnkeys"
   ]
  },
  {
@@ -67319,6 +68905,26 @@
   "fp": "f361ee37a3f40553",
   "sources": [
    "clashnode"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "178.130.46.77",
+  "port": 443,
+  "name": "nd2ya1g9\u0010\u0010\u0010\u0010\u0010\u0010\u0010\u0010\u0010\u0010\u0010\u0010\u0010\u0010\u0010\u0010",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "f4e6c89d-42e8-4a96-9a29-99645f97f755",
+  "tls": true,
+  "sni": "www.netlify.com",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "3Z5GjsUKeiLet6VwOQAGtOWJIad-XDEfFXu58HBc6Do",
+  "sid": "a0965d38b04e",
+  "fp": "e201424e5ecafbcb",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -68547,6 +70153,28 @@
  },
  {
   "proto": "vless",
+  "server": "185.190.55.160",
+  "port": 54088,
+  "uuid": "05b3a0c5-0524-43ae-bb06-6db190baf64d",
+  "tls": false,
+  "sni": "",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "",
+  "reality": false,
+  "name": "filembad-100",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "336babab93b69832",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "185.193.29.123",
   "port": 443,
   "name": "🇺🇸US美國丨yoyapai.com (10)",
@@ -68731,6 +70359,26 @@
  },
  {
   "proto": "vless",
+  "server": "185.246.65.167",
+  "port": 443,
+  "name": "te469ucw",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "09fafe72-2938-43ce-b701-55846302adb5",
+  "tls": true,
+  "sni": "www.wildberries.ru",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "SxW5l7ZXvJlf4twmjKzrYD2nzZfZtuHeyCjTD8dgI2s",
+  "sid": "dd984a7811f174d1",
+  "fp": "789ef1d430896ae9",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "185.34.52.197",
   "port": 443,
   "name": "立陶宛(mibei77.com 米贝节点分享)",
@@ -68768,6 +70416,26 @@
   "fp": "ad889a00c198795f",
   "sources": [
    "tg:@oneclickvpnkeys"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "185.43.7.212",
+  "port": 443,
+  "name": "xrgk7yc2",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "c6d278fa-99a0-4787-a595-ae078b1ebe99",
+  "tls": true,
+  "sni": "www.dell.com",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "Eghz2nrgP--OIf8AD_m8Jda1aOAmls9cqov4QYg77Co",
+  "sid": "499e81dca686645a",
+  "fp": "ef3726fb33d4ae28",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -69398,6 +71066,86 @@
  },
  {
   "proto": "vless",
+  "server": "188.120.242.166",
+  "port": 443,
+  "name": "kmufaaiw",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "dc301e6f-ab3a-404e-9115-933d892442ac",
+  "tls": true,
+  "sni": "www.logitech.com",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "IwFWDwQfAFATBXon7fD0SzSN3pXTzdth2exDZy_oATY",
+  "sid": "053d4400cdb79642",
+  "fp": "8cee9cd19ff9a2f8",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "188.120.250.121",
+  "port": 443,
+  "name": "Mainz 2",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "2f50905e-e9a7-4593-93d6-e9c4e8d18f11",
+  "tls": true,
+  "sni": "www.asus.com",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "ukJb1wFr6WnPwL2PT4eIW93lGE2-O9EKtYbD8ivXDyA",
+  "sid": "1ecc12817511df58",
+  "fp": "5332203118b9487d",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "188.120.253.25",
+  "port": 443,
+  "name": "neth 2",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "87f2eb60-db67-41a4-951d-ae9e65ac8086",
+  "tls": true,
+  "sni": "www.logitech.com",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "vQwZGktkG8aUGwCaLBEdbUh3m1Bjk2ws_kKsYJIVoAg",
+  "sid": "8c83f72dbb07d862",
+  "fp": "e0932bf2a67f8573",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "188.120.253.5",
+  "port": 443,
+  "name": "5czc2gvq 2",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "03eddb6b-e3cf-4c4f-8e79-fc1e5c3aeb1a",
+  "tls": true,
+  "sni": "www.intel.com",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "0LCWSQCwuLd2XgijA_I73U5NRLPTzwjTeOTomN4Z8C0",
+  "sid": "fd13b67ff4498c47",
+  "fp": "8fb7f53c050e45fa",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "188.132.174.92",
   "port": 443,
   "name": "土耳其(mibei77.com 米贝节点分享)",
@@ -69454,6 +71202,44 @@
   "fp": "8f40e8cc40128df7",
   "sources": [
    "tg:@wxdy666"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "188.164.248.143",
+  "port": 443,
+  "name": "CF 电信优选 | 05",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-msva3j.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-msva3j.pages.dev",
+  "fp": "e1fb79aed4cd3da1",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "188.164.248.18",
+  "port": 443,
+  "name": "CF 电信优选 | 04",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-usld9z.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-usld9z.pages.dev",
+  "fp": "b6f1bb1b49e5097c",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -69621,6 +71407,25 @@
   "fp": "7f8ef3d06e5f3c25",
   "sources": [
    "tg:@byxiaoxi→blog"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "191.222.219.124",
+  "port": 47261,
+  "name": "H​K​ ​T​G​:​@​M​i​a​C​h​a​t​C​h​a​n​n​e​l | 03",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-1oq38y.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-1oq38y.pages.dev",
+  "fp": "fb5f302b8face8e4",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -70464,6 +72269,28 @@
  },
  {
   "proto": "vless",
+  "server": "196.196.203.58",
+  "port": 443,
+  "uuid": "a7db48c8-f072-4dac-ac17-32eb6f04d11d",
+  "tls": true,
+  "sni": "a7db48c8.adhara.sarl",
+  "network": "xhttp",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "firefox",
+  "reality": false,
+  "name": "❇️42@oneclickvpnkeys",
+  "source": "tg:@oneclickvpnkeys",
+  "fp": "f52abff91b0d30ad",
+  "sources": [
+   "tg:@oneclickvpnkeys"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "196.198.111.138",
   "port": 8443,
   "name": "爱沙尼亚 - 塔林 - 2",
@@ -70519,6 +72346,28 @@
   "name": "📶38@oneclickvpnkeys",
   "source": "tg:@oneclickvpnkeys",
   "fp": "18ac685708617b35",
+  "sources": [
+   "tg:@oneclickvpnkeys"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "196.198.111.229",
+  "port": 8443,
+  "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25",
+  "tls": true,
+  "sni": "6b128932-v4.cervantes.org.uk",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "",
+  "sid": "",
+  "utls": "edge",
+  "reality": false,
+  "name": "❇️45@oneclickvpnkeys",
+  "source": "tg:@oneclickvpnkeys",
+  "fp": "1b04d920aef3c864",
   "sources": [
    "tg:@oneclickvpnkeys"
   ]
@@ -71322,6 +73171,25 @@
  },
  {
   "proto": "vless",
+  "server": "20.6.11.38",
+  "port": 443,
+  "name": "S​G​ ​T​G​:​@​M​i​a​C​h​a​t​C​h​a​n​n​e​l",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-irfn69.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-irfn69.pages.dev",
+  "fp": "e5892f1e60b4c9a2",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "200.102.179.69",
   "port": 443,
   "uuid": "7592ca5c-b352-4562-8856-a9c936a3331b",
@@ -71779,6 +73647,106 @@
  },
  {
   "proto": "vless",
+  "server": "212.109.196.181",
+  "port": 443,
+  "name": "y98d83vd",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "3372309d-1ac4-4cb6-8749-043cd90c99c2",
+  "tls": true,
+  "sni": "www.avito.ru",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "1K_8JGNLvZl7Qe6lAy60iDqK3YwmUwmyNoWO-qL1pnQ",
+  "sid": "156e4e2e59b76d9d",
+  "fp": "fdc632b376d6611a",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "212.109.198.231",
+  "port": 443,
+  "name": "vps-f0588c5a 2",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "439787ca-def0-4f4e-b443-b0da4e253da2",
+  "tls": true,
+  "sni": "www.samsung.com",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "2i9gFS3Gyn1n_0H2wTd5_9MWXnBftyrriO1DhEE8YS8",
+  "sid": "cab8be067a179b8b",
+  "fp": "3d75943981364045",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "212.109.198.77",
+  "port": 443,
+  "name": "ams 2",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "38628524-0ca1-4a9d-ab7c-5a8b5dfc7685",
+  "tls": true,
+  "sni": "www.python.org",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "NyMcACbWjlCVu6Ow-VfzrOs1OtxJjaRLjEyCHR5Idjs",
+  "sid": "7225452286d5824c",
+  "fp": "a8ba796bef53d533",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "212.109.218.177",
+  "port": 443,
+  "name": "🇫🇮 Helsinki 2",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "0105e288-c605-4534-823a-9309b59a5ea8",
+  "tls": true,
+  "sni": "www.intel.com",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "W6DqgFJYo9UtJ7itrPbuOd0Vva33k4cCXcbfLtHxeTA",
+  "sid": "70c81bf75e909b23",
+  "fp": "daf684afc5dac4a1",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "212.109.218.189",
+  "port": 443,
+  "name": "8c69nwlk 2",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "83c44052-7b61-4b4e-8e23-7f7e27c6ce16",
+  "tls": true,
+  "sni": "www.lenovo.com",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "HptpbUtBYzM5JPdWO-wbN9oyv8_J9xkI_f7kU75E0RE",
+  "sid": "0c203e78519eb899",
+  "fp": "dd3943fb837cedb6",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "212.17.225.65",
   "port": 443,
   "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
@@ -71844,6 +73812,66 @@
   "fp": "5c156a3b67bcd163",
   "sources": [
    "tg:@byxiaoxi→blog"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "212.57.115.255",
+  "port": 443,
+  "name": "litv2",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "f89bf5d5-7928-4e87-9067-472f5c9445b3",
+  "tls": true,
+  "sni": "www.mvideo.ru",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "yVeneA9F3rPYqLf0UimYrkdnAZvvizg7zL33Nfh0lCo",
+  "sid": "68ea887afaa475fb",
+  "fp": "4219e208cb7649d9",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "212.57.127.165",
+  "port": 443,
+  "name": "8vvpsk5i 2",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "c79102ca-702e-4913-b8f5-e7f3134c4b04",
+  "tls": true,
+  "sni": "www.dell.com",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "Fe6uwTOELCiJw9lxVZ5Y6GBAPJJ-dKD0-yvf9KFA5Qk",
+  "sid": "7c4cde5aa232ab87",
+  "fp": "70e60892323fa545",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "212.57.127.65",
+  "port": 443,
+  "name": "to8p2110",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "5194c9a8-116f-476c-8944-e43722c80c8b",
+  "tls": true,
+  "sni": "www.samsung.com",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "lAcWtHEZ_6dksfhN4Lq6PB4cixv-GxixAu9RXsUAGBQ",
+  "sid": "93e8cc5cab915d7e",
+  "fp": "6ecc4e3a59d5d8f1",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -72151,6 +74179,28 @@
  },
  {
   "proto": "vless",
+  "server": "217.60.52.102",
+  "port": 3747,
+  "uuid": "16df1de4-c945-4978-acc0-29e37d6b3ce5",
+  "tls": true,
+  "sni": "bg47.static-s3.org",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "i5bWgodU_XBuQ6ZkAuq0OJvy7UPzkn2gHY8wiQfRgwM",
+  "sid": "06b075f8f33e69fa",
+  "utls": "firefox",
+  "reality": true,
+  "name": "canfingV2rayNG-118",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "42935bbd8b7af505",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "217.60.57.76",
   "port": 8443,
   "uuid": "d6f86ea2-e932-4ee8-aa54-e5203d42c173",
@@ -72228,6 +74278,25 @@
   "fp": "52a1d932914080bb",
   "sources": [
    "clashnode"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "218.158.12.192",
+  "port": 12229,
+  "name": "K​R​ ​T​G​:​@​M​i​a​C​h​a​t​C​h​a​n​n​e​l | 02",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-ks438z.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-ks438z.pages.dev",
+  "fp": "f392ab989de57071",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -72515,6 +74584,25 @@
   "fp": "d1d188e05f7a989c",
   "sources": [
    "clashnode"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "278vd.cc",
+  "port": 443,
+  "name": "🇸🇬 SG | 01",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-6fsn9b.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-6fsn9b.pages.dev",
+  "fp": "f96b01b1935626fe",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -72829,6 +74917,46 @@
  },
  {
   "proto": "vless",
+  "server": "31.77.10.49",
+  "port": 443,
+  "name": "to8p2110\u0005\u0005\u0005\u0005\u0005",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "ec602fad-a5af-4b6f-91d0-977bf97b1d2f",
+  "tls": true,
+  "sni": "www.nvidia.com",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "Gpu6RSskXPDvAR1aCfo8BZigbsdofWjP2oP_nmq0TnE",
+  "sid": "b7f1063a40",
+  "fp": "ece5452f652d9c86",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "31.77.129.187",
+  "port": 443,
+  "name": "y98d83vd\u0004\u0004\u0004\u0004",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "600ad87c-a7ac-4f5f-af54-77c488bdbf37",
+  "tls": true,
+  "sni": "www.arm.com",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "byVs3WcIhJEHbHm1TV8NtwmmELscoxSTxRA26Azu03k",
+  "sid": "fafeb7d1fb8c",
+  "fp": "d115d3a81fc56b1d",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "31.77.144.255",
   "port": 8444,
   "uuid": "95580a09-cce7-4b62-af74-a514083ba9e4",
@@ -72914,6 +75042,28 @@
  },
  {
   "proto": "vless",
+  "server": "33446.cdn.digitaldashcloud.com",
+  "port": 2376,
+  "uuid": "32ef06ac-b5ba-4b6a-9fd7-a9b486c657ac",
+  "tls": true,
+  "sni": "a0.awsstatic.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "ZozQd5Nlt_cF-xYZgUmGeYR4c-NpwK4eWTjh8lNpVWs",
+  "sid": "8d71dabb94f88b30",
+  "utls": "",
+  "reality": true,
+  "name": "❇️40@oneclickvpnkeys",
+  "source": "tg:@oneclickvpnkeys",
+  "fp": "c5425f20689a1ec4",
+  "sources": [
+   "tg:@oneclickvpnkeys"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "34.254.224.37",
   "port": 48056,
   "name": "爱尔兰 - 都柏林 - Amazon Technologies Inc. - 1",
@@ -72948,6 +75098,44 @@
   "fp": "f1a6d69def83be7f",
   "sources": [
    "clashnode"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "34.81.27.246",
+  "port": 443,
+  "name": "T​W​ ​T​G​:​@​M​i​a​C​h​a​t​C​h​a​n​n​e​l | 01",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-v21k4x.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-v21k4x.pages.dev",
+  "fp": "fbbc7f289dd69323",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "35.221.213.37",
+  "port": 8444,
+  "name": "T​W​ ​T​G​:​@​M​i​a​C​h​a​t​C​h​a​n​n​e​l | 02",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-8efn5y.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-8efn5y.pages.dev",
+  "fp": "e8cccaab472e511d",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -73102,6 +75290,44 @@
   "fp": "93998142dd732e33",
   "sources": [
    "tg:@byxiaoxi→blog"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "38.207.133.163",
+  "port": 17989,
+  "name": "🇭🇰 HK | 04",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-j79isl.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-j79isl.pages.dev",
+  "fp": "95dc700dd1386cad",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "38.207.133.36",
+  "port": 14391,
+  "name": "🇭🇰 HK | 03",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-hft9fo.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-hft9fo.pages.dev",
+  "fp": "a9f816d6ab4fd5e4",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -73341,6 +75567,25 @@
  },
  {
   "proto": "vless",
+  "server": "43.159.4.43",
+  "port": 443,
+  "name": "H​K​ ​T​G​:​@​M​i​a​C​h​a​t​C​h​a​n​n​e​l | 02",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-d0tqfk.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-d0tqfk.pages.dev",
+  "fp": "2adfd10594e64edf",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "43.161.254.121",
   "port": 443,
   "name": "中国 - 香港 - Cloudflare, Inc. - 72",
@@ -73375,6 +75620,25 @@
   "fp": "d37f365075d464ae",
   "sources": [
    "clashnode"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "43.165.181.146",
+  "port": 443,
+  "name": "J​P​ ​T​G​:​@​M​i​a​C​h​a​t​C​h​a​n​n​e​l | 01",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-ds9ppr.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-ds9ppr.pages.dev",
+  "fp": "e222afeb2f6e7be7",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -73481,6 +75745,25 @@
  },
  {
   "proto": "vless",
+  "server": "43.229.154.227",
+  "port": 51827,
+  "name": "🇭🇰 HK | 05",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-uhc0gl.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-uhc0gl.pages.dev",
+  "fp": "a5115ff0303ff5fd",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "43.229.254.71",
   "port": 443,
   "name": "IN印度(mibei77.com 米贝节点分享)",
@@ -73496,6 +75779,86 @@
   "fp": "b8ac89df68871500",
   "sources": [
    "clashnode"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "45.130.169.41",
+  "port": 443,
+  "name": "vps-f0588c5a",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "3b41bc0c-cd9c-4f1b-8f41-70860f75c080",
+  "tls": true,
+  "sni": "www.python.org",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "dQLiXkiz_bp1cGZOBGshtrzJWqZ79mBAtd0ly2ahnxY",
+  "sid": "7d917ccf0ac8ae1d",
+  "fp": "ff87a77b29778913",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "45.130.169.46",
+  "port": 443,
+  "name": "zgkbjvmeyd 2",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "c2f385ad-de99-4e8d-bcc7-573950739c0f",
+  "tls": true,
+  "sni": "www.lenovo.com",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "W3fFgOIn1ujrv9PCHTk4g2kErZgeDHb7jHHTfinpnEc",
+  "sid": "fa2df73d5b40fc9d",
+  "fp": "6dcefbd5c6ef7979",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "45.130.169.47",
+  "port": 443,
+  "name": "debian-4gb-fsn1-1",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "40316d81-3862-4223-bce4-7026706e82f0",
+  "tls": true,
+  "sni": "www.lenovo.com",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "SbilHUNSR0boev0k3Qu0xZLmuhon3VssSMv7AGAhGxQ",
+  "sid": "282e2d50a4001847",
+  "fp": "0dbce18543757137",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "45.130.169.48",
+  "port": 443,
+  "name": "mcpo7mjz 2",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "04ebf222-73ed-4d41-95c2-b8a2b56a70c7",
+  "tls": true,
+  "sni": "www.asus.com",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "tAn2mXJV06eaKmYyhlgs1Q1cS_YNUa65HrjWd2KQqB0",
+  "sid": "b893bb4d430a62e2",
+  "fp": "01e688a6b75e6087",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -73932,6 +76295,28 @@
  },
  {
   "proto": "vless",
+  "server": "45.198.0.190",
+  "port": 8446,
+  "uuid": "a6730fb5-a88f-4e9d-992d-e11d19c370d9",
+  "tls": true,
+  "sni": "www.nvidia.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "w4olXG-0Yac614n5CMtBO34TDu3jov6FYNKxYqhaSV8",
+  "sid": "a1b2c3d4e5f646",
+  "utls": "",
+  "reality": true,
+  "name": "❇️34@oneclickvpnkeys",
+  "source": "tg:@oneclickvpnkeys",
+  "fp": "5de170ca5f804824",
+  "sources": [
+   "tg:@oneclickvpnkeys"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "45.198.87.173",
   "port": 8443,
   "name": "🇭🇺HU匈牙利丨yoyapai.com",
@@ -74100,6 +76485,286 @@
   "fp": "34653e758b6a4898",
   "sources": [
    "Auto_proxy"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "45.8.144.75",
+  "port": 443,
+  "name": "9etx4ha0",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "90e2fbf9-eb16-4fe8-9130-a8b6b3b801ce",
+  "tls": true,
+  "sni": "www.ozon.ru",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "FIkCUSm5xawFHjJ0uG6nja-wkiIelWBpHxles7IgXUI",
+  "sid": "944c78c55f0f80b2",
+  "fp": "9aa7eaa84d0389ec",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "45.8.146.165",
+  "port": 443,
+  "name": "nd2ya1g9",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "c6426968-9b63-4681-b8fe-2731fe0b1025",
+  "tls": true,
+  "sni": "hh.ru",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "MPcEilmOtUmA7ifVMIvWRHrmvdUemmUMVIWlKX8CVTs",
+  "sid": "92e3faef8b100487",
+  "fp": "439c25c4e4d3505a",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "45.8.146.172",
+  "port": 443,
+  "name": "Mainz",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "75c597e2-f34e-41b0-acf9-5b6bc05f7ec7",
+  "tls": true,
+  "sni": "www.logitech.com",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg",
+  "sid": "f78bf48629ccc913",
+  "fp": "6c975599a04b8d42",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "45.8.146.174",
+  "port": 443,
+  "name": "0hjkank2 3",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "912cf112-56c3-4bef-a7a1-afa537d2a316",
+  "tls": true,
+  "sni": "www.logitech.com",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "8v0Uut1rCj6ZYXFAVaj3o-S2O4p45rfF7xwOiLvqnBs",
+  "sid": "461546adbfb4c803",
+  "fp": "8c7285ed0b9803e5",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "45.8.146.176",
+  "port": 443,
+  "name": "9etx4ha0 2",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "1bc3d11d-2b62-441c-a690-eeecbb77a267",
+  "tls": true,
+  "sni": "www.sony.com",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "y5gpu9gkUFfikZxeGwJ-pvc1AANHn2Jbz0qYwI2LGF0",
+  "sid": "480ab638f6abafe9",
+  "fp": "a94530b1012ad5cf",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "45.8.146.177",
+  "port": 443,
+  "name": "n73yak8r 3",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "93a2996c-3ed4-4cde-ac4f-8e572d1784de",
+  "tls": true,
+  "sni": "www.asus.com",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "WJJOWMMAIw5h6I_fCCQkykQmznqMNxVJyNq0jTPtY3E",
+  "sid": "db94f53f3d83b8a0",
+  "fp": "2a7d8b1449e93be5",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "45.8.146.178",
+  "port": 443,
+  "name": "te469ucw 2",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "d4d09080-7071-4ba0-b794-f72c921e8206",
+  "tls": true,
+  "sni": "www.nvidia.com",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "hzLQZwnhZGaRVi-k-iTAQO_nMy8si3RdX4vf2qa8QDk",
+  "sid": "3b5d9cdeadc69e26",
+  "fp": "c5e31bfb1d4763bd",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "45.8.147.102",
+  "port": 443,
+  "name": "zbntc2dv 2",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "399b0a3d-68be-43d9-a3ba-fe08ca0b2e08",
+  "tls": true,
+  "sni": "www.intel.com",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "JAb8j9blc2pB3-v5ivoL7cj7mt8hpmKym6YMojrt-hY",
+  "sid": "12e4c6eb41ea6b94",
+  "fp": "c4dfcaedbdf397ac",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "45.8.147.103",
+  "port": 443,
+  "name": "ro6frucf 2",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "ddf72314-736b-4824-bb47-5a6deca0490a",
+  "tls": true,
+  "sni": "www.python.org",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "3gtmNFxbZXed9h5HJg_a-DtT8vIxQ76hZOpIv12vGQ0",
+  "sid": "ae7ccaf2e685f210",
+  "fp": "72a9addf0dfe39a1",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "45.8.147.155",
+  "port": 443,
+  "name": "xrgk7yc2 2",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "ea773469-7fe9-42fb-9373-a4587bcd29ed",
+  "tls": true,
+  "sni": "www.asus.com",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "jcB3MqFtGVXmofVa9--aw6gXowR-GkyBUlynqLlBbQA",
+  "sid": "66b0cc1f14a27ff9",
+  "fp": "317b68102d3c4d73",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "45.8.147.165",
+  "port": 443,
+  "name": "Trier 2",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "f70688e2-c1f0-4d9b-a356-0a05b1248189",
+  "tls": true,
+  "sni": "www.intel.com",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "qiKp_wjlqaB-tXbLBRaIQYf5vD9Uf5uGi6d8BH02-00",
+  "sid": "54001ac796cdab4a",
+  "fp": "17573a667dda5c92",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "45.8.147.166",
+  "port": 443,
+  "name": "vhwxejxd 2",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "4e5a95f5-f105-4497-be3a-b2ec8d5b11a1",
+  "tls": true,
+  "sni": "www.sony.com",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "cokDC1SqtzdUku-ED1YrEp5Ln80kCmtisXiIzzmRjV4",
+  "sid": "f78ad9e552076c7c",
+  "fp": "8d69fa46f0b12f7e",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "45.8.147.192",
+  "port": 443,
+  "name": "Gdansk 2",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "528e364c-f003-45cd-a233-e9f3cade05b4",
+  "tls": true,
+  "sni": "www.dell.com",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "Ur9vZF4NaU8OGbb978BTm4Aqt_lejYPHc4TCSdEXQGk",
+  "sid": "ca098d0503a9d0f3",
+  "fp": "4d7e9e3ff61b685d",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "45.8.147.216",
+  "port": 443,
+  "name": "0hjkank2 2",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "3af7049d-4fba-4a37-9896-442ded3d8043",
+  "tls": true,
+  "sni": "www.asus.com",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "y2XUR2ou62M3lutrmysNPlifaWwSwQyxTzqbGAQVREI",
+  "sid": "006c98340eea08b9",
+  "fp": "bdd282fc741c1551",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -74320,6 +76985,25 @@
  },
  {
   "proto": "vless",
+  "server": "46.3.105.69",
+  "port": 22899,
+  "name": "🇭🇰 HK | 01 2",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-arfoc4.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-arfoc4.pages.dev",
+  "fp": "60a9862775f88304",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "46.33.9.244",
   "port": 443,
   "uuid": "6bdb99f8-ff57-48de-bc83-f81339e95337",
@@ -74360,6 +77044,25 @@
   "fp": "c716756b34420e67",
   "sources": [
    "Auto_proxy"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "47.242.145.136",
+  "port": 8001,
+  "name": "🇭🇰 HK | 06",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-e9q9ny.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-e9q9ny.pages.dev",
+  "fp": "61c153e22ba4e321",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -74489,6 +77192,25 @@
   "fp": "6747b1ee640c2cf0",
   "sources": [
    "Auto_proxy"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "47.75.104.211",
+  "port": 443,
+  "name": "U​S​ ​T​G​:​@​M​i​a​C​h​a​t​C​h​a​n​n​e​l | 01",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-66fnh3.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-66fnh3.pages.dev",
+  "fp": "9f5c417e500cbb6d",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -74660,6 +77382,26 @@
  },
  {
   "proto": "vless",
+  "server": "48.102.167.68",
+  "port": 443,
+  "name": "8vvpsk5i",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "9f6cb107-93db-4b1a-baf8-8b557d9f0921",
+  "tls": true,
+  "sni": "www.asus.com",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "JU4raPtQVSMnDE7qcak9XI4Eo4DHOfqtT8Gef43uQV8",
+  "sid": "b79e34c67850ba15",
+  "fp": "f5db6257ac455634",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "48.102.204.17",
   "port": 2083,
   "name": "DE德国(mibei77.com 米贝节点分享) (8)",
@@ -74755,6 +77497,86 @@
   "fp": "fec3e59bb6929632",
   "sources": [
    "clashnode"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "5.161.16.83",
+  "port": 443,
+  "name": "zgkbjvmeyd",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "d2147855-9cea-445e-9e04-16e29f5cdbdb",
+  "tls": true,
+  "sni": "www.oracle.com",
+  "network": "tcp",
+  "flow": "",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4",
+  "sid": "bec997b2f7",
+  "fp": "addd274acca903e7",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "5.161.18.186",
+  "port": 443,
+  "name": "n73yak8r 2",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "3c86ce8d-764e-4268-8271-2b6315919a4c",
+  "tls": true,
+  "sni": "www.ya.ru",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M",
+  "sid": "82ac653a007b1ae8",
+  "fp": "5bf2f81cf68d1be5",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "5.161.29.23",
+  "port": 443,
+  "name": "ro6frucf",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "cdb5ab76-8610-45d9-b22d-dbb351e2b135",
+  "tls": true,
+  "sni": "www.python.org",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk",
+  "sid": "f79125b987dc2e81",
+  "fp": "13329b27b296abc2",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "5.161.29.49",
+  "port": 443,
+  "name": "zbntc2dv",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "653d2378-9db4-4f40-af14-09eafb1184e2",
+  "tls": true,
+  "sni": "www.python.org",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "yuyIHof7MFxLH0k_aCua0fOFBLVsG1ZNqVbpm5cgZ08",
+  "sid": "93caf788e27c0962",
+  "fp": "1bc8752d05ca1e47",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -75673,6 +78495,46 @@
  },
  {
   "proto": "vless",
+  "server": "62.109.10.98",
+  "port": 443,
+  "name": "6mngjhyf 2",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "52dd910a-4cd1-42d6-88c3-bd7fc6b2e5dd",
+  "tls": true,
+  "sni": "www.logitech.com",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "cMqKDPkC9pUOzSDUgJ5Zq3iOKA8VLmYe09W4JgyyFh0",
+  "sid": "f9161ee5ceeaf9de",
+  "fp": "ff66e749ac72761e",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "62.109.25.192",
+  "port": 443,
+  "name": "n73yak8r",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "cf91be8a-89ae-4cf0-8a3d-552d4c6ba806",
+  "tls": true,
+  "sni": "www.python.org",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "eWazTVmXS2SLTeMs_bfJdBVK5invWWS3V_aJy6ShhnU",
+  "sid": "7b85f2b00fb5d216",
+  "fp": "ba1b9f37d9c63259",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "62.169.28.4",
   "port": 443,
   "name": "DE德国(mibei77.com 米贝节点分享) (4)",
@@ -76386,6 +79248,28 @@
  },
  {
   "proto": "vless",
+  "server": "77.73.135.69",
+  "port": 443,
+  "uuid": "cc0057ef-b6db-447b-afcc-3a4f97f77dad",
+  "tls": true,
+  "sni": "googlecommerce.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "l8_MR8n8uGxd6dbI5jEYF4dLk45rs7cOI562q69xYUE",
+  "sid": "c013bae25924",
+  "utls": "",
+  "reality": true,
+  "name": "❇️38@oneclickvpnkeys",
+  "source": "tg:@oneclickvpnkeys",
+  "fp": "4349ee71e0dc17d6",
+  "sources": [
+   "tg:@oneclickvpnkeys"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "77.83.198.35",
   "port": 443,
   "uuid": "69c4d58e-b232-4668-97d7-b43d96b739fb",
@@ -76516,6 +79400,26 @@
  },
  {
   "proto": "vless",
+  "server": "78.47.57.251",
+  "port": 443,
+  "name": "debian-4gb-fsn1-1\b\b\b\b\b\b\b\b",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "df51af29-7422-4aa7-84ce-6b3a02f06572",
+  "tls": true,
+  "sni": "www.asus.com",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "XlmKBwO7OHMchXlNNntDNZ9de946d3_2ot8R-mPZmXE",
+  "sid": "a7eaa85e1caf87f3",
+  "fp": "1448f62bd447c422",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "79.182.72.1",
   "port": 443,
   "name": "EE爱沙尼亚(mibei77.com 米贝节点分享) (2)",
@@ -76599,6 +79503,44 @@
   "fp": "e06a35b1c3d7b525",
   "sources": [
    "ermaozi"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "8.217.123.91",
+  "port": 443,
+  "name": "H​K​ ​T​G​:​@​M​i​a​C​h​a​t​C​h​a​n​n​e​l | 01",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-zg8qg8.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-zg8qg8.pages.dev",
+  "fp": "3ac5734db83b454b",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "8.217.149.233",
+  "port": 39738,
+  "name": "🇭🇰 HK | 02 2",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-wtn80g.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-wtn80g.pages.dev",
+  "fp": "6698098df25870bb",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -76880,6 +79822,28 @@
  },
  {
   "proto": "vless",
+  "server": "81.90.17.116",
+  "port": 777,
+  "uuid": "3716f057-f2d3-4924-8998-7a5729af7304",
+  "tls": true,
+  "sni": "it.nvidia.com",
+  "network": "grpc",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "gZOtLZfYWKRYVhsOy4Ks9-mxZRxRyQ3BTpSUOsKafyU",
+  "sid": "8a0cce76",
+  "utls": "chrome",
+  "reality": true,
+  "name": "canfingV2rayNG-159",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "4bc2c460720d5906",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "81.90.20.200",
   "port": 443,
   "name": "波兰 - 华沙 - 1",
@@ -76962,6 +79926,46 @@
   "sources": [
    "NoMoreWalls",
    "ermaozi"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "82.146.46.92",
+  "port": 443,
+  "name": "eyg",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "788d0762-911f-4664-9305-b8d9733f969d",
+  "tls": true,
+  "sni": "www.wildberries.ru",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "4JCyqc90dOl2Qno4mBAyNZja30VGg7XOy0Q-6e2vnlk",
+  "sid": "9e52c6f65f11ee91",
+  "fp": "d35c2e6923caf33e",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "82.146.57.148",
+  "port": 443,
+  "name": "6mngjhyf",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "1eb3e1d0-7353-49c3-88a1-6ad4df6069cd",
+  "tls": true,
+  "sni": "www.intel.com",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "SJoePLhAjW6T2ZiaQH7bn42km2P3xxj5kyBkc1lErg4",
+  "sid": "0ea7f578a10eda83",
+  "fp": "dafbbe0faba3c848",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -77051,6 +80055,26 @@
   "fp": "85a4f38cfe6b4a5b",
   "sources": [
    "tg:@byxiaoxi→blog"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "83.220.172.43",
+  "port": 443,
+  "name": "🇲🇾 MY-debian-4gb-nbg1-2",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "72a5e1ec-62f3-4f09-8a9c-3b3cfc9aa05a",
+  "tls": true,
+  "sni": "www.lamoda.ru",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "51WpEmaB0kVCWO26BnffqUrhHNGMyoZk-wDDs2DaciU",
+  "sid": "596cf9a01136c94a",
+  "fp": "b79acfd1b55c78de",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -77243,6 +80267,25 @@
   "fp": "1a1b03cf9aff2edb",
   "sources": [
    "ermaozi"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "859ct.cc",
+  "port": 443,
+  "name": "🇯🇵 JP | 01",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-m4ysd9.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-m4ysd9.pages.dev",
+  "fp": "85347509efc3fe43",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -77584,7 +80627,8 @@
   "source": "tg:@oneclickvpnkeys",
   "fp": "d71e550f58c3f63a",
   "sources": [
-   "tg:@oneclickvpnkeys"
+   "tg:@oneclickvpnkeys",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -77785,6 +80829,26 @@
   "fp": "cd81b0535088593c",
   "sources": [
    "tg:@byxiaoxi→blog"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "91.132.190.191",
+  "port": 443,
+  "name": "ams",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "86fc90d5-67de-46cb-b1b9-c98067c80df9",
+  "tls": true,
+  "sni": "www.wildberries.ru",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "vWMmS5PpMYt2jF5Y8b2pABi0tkCUvN5SaHMOi8uMHjs",
+  "sid": "793396d68d218397",
+  "fp": "26dc547ca17219f9",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -78121,6 +81185,85 @@
  },
  {
   "proto": "vless",
+  "server": "91.98.98.152",
+  "port": 443,
+  "name": "mcpo7mjz",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "e3861ee2-1512-496c-bd5f-c49ca2608776",
+  "tls": true,
+  "sni": "www.asus.com",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk",
+  "sid": "158e0d07275f5969",
+  "fp": "0f794c65c69763a4",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "92.113.124.137",
+  "port": 8443,
+  "name": "J​P​ ​T​G​:​@​M​i​a​C​h​a​t​C​h​a​n​n​e​l | 02",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-eznkwg.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-eznkwg.pages.dev",
+  "fp": "d323a9dd82339954",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "92.118.88.6",
+  "port": 443,
+  "name": "5czc2gvq",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "401829bf-9f20-4cca-b2b1-a42dc21a272b",
+  "tls": true,
+  "sni": "www.lamoda.ru",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "cGckLDKra-lfy3s9flYbwt64kevacu6FAHpZwURNm1k",
+  "sid": "19b577116591b2df",
+  "fp": "da3b31b791ef7aa7",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "92.118.91.210",
+  "port": 443,
+  "name": "Gdansk",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "603c0edc-3294-44b0-a0aa-f1c95317f1a4",
+  "tls": true,
+  "sni": "www.wildberries.ru",
+  "network": "tcp",
+  "flow": "xtls-rprx-vision",
+  "utls": "firefox",
+  "reality": true,
+  "pbk": "BojXXh7aFgaDB4oFgXVIeWb9UshB2z6fyY89TJWfEHM",
+  "sid": "8909e97587c45649",
+  "fp": "87263171589482fa",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "92.222.230.117",
   "port": 8443,
   "name": "FR法国(mibei77.com 米贝节点分享) (2)",
@@ -78136,6 +81279,28 @@
   "fp": "1226ee6024974654",
   "sources": [
    "clashnode"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "92.223.124.62",
+  "port": 443,
+  "uuid": "0f6dc823-0cb9-4885-8430-e751dae65b07",
+  "tls": true,
+  "sni": "newgcore.elecclinic.com",
+  "network": "xhttp",
+  "path": "/",
+  "host": "newgcore.elecclinic.com",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "filembad-111",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "23b51d7aa7701f3f",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -78538,6 +81703,25 @@
  },
  {
   "proto": "vless",
+  "server": "95.169.8.159",
+  "port": 443,
+  "name": "U​S​ ​T​G​:​@​M​i​a​C​h​a​t​C​h​a​n​n​e​l | 02",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-86rj98.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-86rj98.pages.dev",
+  "fp": "ba7c2b42f0e65097",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "95.174.68.188",
   "port": 14430,
   "uuid": "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0",
@@ -78558,6 +81742,28 @@
    "NoMoreWalls",
    "ermaozi",
    "clashnode"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "95.216.27.15",
+  "port": 2054,
+  "uuid": "68015e8f-7a89-458d-88e0-fb31d607c3e0",
+  "tls": true,
+  "sni": "www.google.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM",
+  "sid": "abc0f18b2c98bc7e",
+  "utls": "",
+  "reality": true,
+  "name": "❇️37@oneclickvpnkeys",
+  "source": "tg:@oneclickvpnkeys",
+  "fp": "3c4456383d9eb5ff",
+  "sources": [
+   "tg:@oneclickvpnkeys"
   ]
  },
  {
@@ -79075,6 +82281,28 @@
  },
  {
   "proto": "vless",
+  "server": "bd09cbr.nl10.hopnode.icu",
+  "port": 25360,
+  "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9",
+  "tls": true,
+  "sni": "bd09cbr.nl10.hopnode.icu",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "pOneLCbZEMoNbjX2nPkckxRb0xRCH2IbFB7VW3iOc1k",
+  "sid": "4a32765e4de4cfc9",
+  "utls": "",
+  "reality": true,
+  "name": "❇️43@oneclickvpnkeys",
+  "source": "tg:@oneclickvpnkeys",
+  "fp": "b903e2040b993959",
+  "sources": [
+   "tg:@oneclickvpnkeys"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "bdc5a0t.lt3.h1clayd.click",
   "port": 443,
   "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
@@ -79311,6 +82539,25 @@
  },
  {
   "proto": "vless",
+  "server": "cdn.262832.xyz",
+  "port": 443,
+  "name": "🇭🇰 HK | 01",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-arfoc4.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-arfoc4.pages.dev",
+  "fp": "5d88740038d2b716",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "cdn.664667.xyz",
   "port": 443,
   "uuid": "fa9e2f53-e59c-44c6-8799-c33bb59aa42f",
@@ -79410,6 +82657,44 @@
  },
  {
   "proto": "vless",
+  "server": "cdns.doon.eu.org",
+  "port": 443,
+  "name": "🇸🇬 SG | 07",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-wtn80g.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-wtn80g.pages.dev",
+  "fp": "d7a1731441dbdab0",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "cf.008500.xyz",
+  "port": 443,
+  "name": "🇸🇬 SG | 04",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-s7a3wx.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-s7a3wx.pages.dev",
+  "fp": "64aefc015588dcb4",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "cf.090227.xyz",
   "port": 2095,
   "name": "新加坡 - 新加坡 - Cloudflare, Inc. - 9",
@@ -79448,6 +82733,25 @@
  },
  {
   "proto": "vless",
+  "server": "cf.090227.xyz",
+  "port": 443,
+  "name": "🇸🇬 SG | 05",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-08gxpi.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-08gxpi.pages.dev",
+  "fp": "b71a6b129837f5f1",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "cf.130519.xyz",
   "port": 443,
   "name": "FR法國丨yoyapai.com (4)",
@@ -79463,6 +82767,25 @@
   "fp": "1b55b8f7a3e74fd3",
   "sources": [
    "clashnode"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "cf.130519.xyz",
+  "port": 443,
+  "name": "🇸🇬 SG | 03",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-eefkn8.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-eefkn8.pages.dev",
+  "fp": "2d90b9291fa29ea5",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -79501,6 +82824,44 @@
   "fp": "c64504fd1471985b",
   "sources": [
    "clashnode"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "cf.877774.xyz",
+  "port": 443,
+  "name": "🇸🇬 SG | 06",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-xir7tw.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-xir7tw.pages.dev",
+  "fp": "82b6969641af126a",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "cf.zhetengsha.eu.org",
+  "port": 443,
+  "name": "🇯🇵 JP | 05",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-uhc0gl.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-uhc0gl.pages.dev",
+  "fp": "7c45befe3637c570",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -79659,6 +83020,25 @@
   "fp": "55a29d5f7008e2d5",
   "sources": [
    "go4sharing/arch"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "cloudflare.cfgo.cc",
+  "port": 443,
+  "name": "🇸🇬 SG | 08",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-e9q9ny.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-e9q9ny.pages.dev",
+  "fp": "8975616fc3b0e2e1",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -80347,6 +83727,28 @@
  },
  {
   "proto": "vless",
+  "server": "fd1.netbazshop.ir",
+  "port": 80,
+  "uuid": "84fb12e3-9068-4e90-b923-0667c184053b",
+  "tls": false,
+  "sni": "",
+  "network": "tcp",
+  "path": "",
+  "host": "tgju.org/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "",
+  "reality": false,
+  "name": "filembad-282",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "6924d4f6b8e1a460",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "fi-hel-1.opentun.net",
   "port": 8443,
   "uuid": "faf1e445-794c-4c2d-8838-ccd886c99e8b",
@@ -80387,6 +83789,28 @@
   "fp": "4dd1d156fd9761d6",
   "sources": [
    "tg:@byxiaoxi→blog"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "fj0pb6480s.carthor.ir",
+  "port": 350,
+  "uuid": "dd84eebe-22f2-4468-8541-7d8eae9388a1",
+  "tls": true,
+  "sni": "tun.berfexa.ir",
+  "network": "ws",
+  "path": "/",
+  "host": "tun.berfexa.ir",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "filembad-448",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "579fb204e8d4451a",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -80601,6 +84025,28 @@
  },
  {
   "proto": "vless",
+  "server": "ge.eclipsecore.is",
+  "port": 443,
+  "uuid": "04bceda2-98aa-4de4-bdf5-868773e552bb",
+  "tls": true,
+  "sni": "cdn.external.exit78.eclipsecore.is",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "7WtZjosrp6dAmqpzHkxXhFY74GyRxY83BHIKCBwh-xw",
+  "sid": "f9fa6cd4cd545ba9",
+  "utls": "firefox",
+  "reality": true,
+  "name": "filembad-98",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "8e9959f50c536bec",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "ger10.starmy.store",
   "port": 443,
   "name": "DE德国(mibei77.com 米贝节点分享) (5)",
@@ -80720,6 +84166,28 @@
   "name": "📶4@oneclickvpnkeys",
   "source": "tg:@oneclickvpnkeys",
   "fp": "d6de8ace46b1ec45",
+  "sources": [
+   "tg:@oneclickvpnkeys"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "hl.xueshanlink.ca",
+  "port": 443,
+  "uuid": "e3839a91-5fce-4148-a194-7a742c555c5e",
+  "tls": true,
+  "sni": "s0.awsstatic.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "cMB0tAmD6scVvjRbLVm1IjryKtXM6SDtceLiz_qF6iw",
+  "sid": "",
+  "utls": "",
+  "reality": true,
+  "name": "❇️36@oneclickvpnkeys",
+  "source": "tg:@oneclickvpnkeys",
+  "fp": "6642b4403aa8c661",
   "sources": [
    "tg:@oneclickvpnkeys"
   ]
@@ -81069,6 +84537,28 @@
  },
  {
   "proto": "vless",
+  "server": "login.arakphone.ir",
+  "port": 9742,
+  "uuid": "9a3fd9aa-f257-4531-85be-54369aa10f41",
+  "tls": true,
+  "sni": "aparat.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "9vk1BvnZqHWrUlnzhW1YaVMXc1XJDnLYxvcyokwOUWU",
+  "sid": "525bcd72a73d3776",
+  "utls": "chrome",
+  "reality": true,
+  "name": "canfingV2rayNG-323",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "74812d7d47392224",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "lond-1.turbo-tunnel.com",
   "port": 443,
   "uuid": "afaa13a7-f578-4d29-9396-caf1cc7fe49b",
@@ -81131,6 +84621,47 @@
   "fp": "277e0bff738263cd",
   "sources": [
    "tg:@byxiaoxi→blog"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "lve.chick-chirik.com",
+  "port": 443,
+  "uuid": "fe46a700-2331-4940-9b05-21c9d5ae87b1",
+  "tls": true,
+  "sni": "lv-forward-test.chick-chirik.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "OO9Wo9lS8krZGRCqE7LfulT1ge4yUvWL18npqlswynI",
+  "sid": "14cb261561314187",
+  "utls": "firefox",
+  "reality": true,
+  "name": "filembad-490",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "b0bd5cfccf968acf",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "mfa.gov.ua",
+  "port": 443,
+  "name": "🇯🇵 JP | 02",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-pipkxs.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-pipkxs.pages.dev",
+  "fp": "bec122bd6280e28b",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -81619,6 +85150,28 @@
  },
  {
   "proto": "vless",
+  "server": "perm.gosgenarchive.com",
+  "port": 443,
+  "uuid": "d6e9109b-582b-49f4-8e58-535520698b27",
+  "tls": false,
+  "sni": "",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "",
+  "reality": false,
+  "name": "canfingV2rayNG-439",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "0bd830cbf09066e9",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "perplexity.ai",
   "port": 443,
   "uuid": "c0a76bfb-d1b4-41a5-84bc-36d608a80934",
@@ -81679,6 +85232,28 @@
   "name": "filembad-469",
   "source": "tg:@vpnfail_v2ray",
   "fp": "72919fab8d61df83",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "play.rivenbrook.com",
+  "port": 25565,
+  "uuid": "696811aa-dd70-00ff-83e8-fd1215cc62c0",
+  "tls": false,
+  "sni": "",
+  "network": "tcp",
+  "path": "",
+  "host": "chatgpt.com",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "",
+  "reality": false,
+  "name": "filembad-246",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "f880113184495eba",
   "sources": [
    "tg:@vpnfail_v2ray"
   ]
@@ -82065,6 +85640,25 @@
  },
  {
   "proto": "vless",
+  "server": "saas.sin.fan",
+  "port": 443,
+  "name": "🇸🇬 SG | 02",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-3mhj3k.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-3mhj3k.pages.dev",
+  "fp": "f4e630bde4446c13",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "sc-thenetherlands1.09vpn.com",
   "port": 80,
   "uuid": "40cc9b52-25b8-4cd5-8b45-715ae26e6baf",
@@ -82106,6 +85700,28 @@
   "fp": "9c87347285b425a5",
   "sources": [
    "tg:@oneclickvpnkeys"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "se.shahankhan.ir",
+  "port": 443,
+  "uuid": "3a01987c-3c82-410f-aee8-73a839456dfe",
+  "tls": true,
+  "sni": "www.cloudflare.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "WIglzuPsw6FmC--NB7eQ-KcSvYEFSF-y_iMn7WxYMWQ",
+  "sid": "48f26c013f",
+  "utls": "chrome",
+  "reality": true,
+  "name": "canfingV2rayNG-162",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "bea3a21e6aba69f9",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -82245,6 +85861,44 @@
   "fp": "1e1299cdf8e0638e",
   "sources": [
    "clashnode"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "store.ubi.com",
+  "port": 443,
+  "name": "🇯🇵 JP | 03",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-pdq82z.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-pdq82z.pages.dev",
+  "fp": "b5926a467a3ae479",
+  "sources": [
+   "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "sub.danfeng.eu.org",
+  "port": 443,
+  "name": "🇯🇵 JP | 04",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-j79isl.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-j79isl.pages.dev",
+  "fp": "a402ce518c4b9a66",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -83921,6 +87575,25 @@
   "sources": [
    "NoMoreWalls",
    "ermaozi"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "xin.usfox.qzz.io",
+  "port": 443,
+  "name": "🇭🇰 HK | 02",
+  "source": "tg:@wxdy666→sub",
+  "uuid": "43da38b6-16fa-47ee-a872-c225f6d7121c",
+  "tls": true,
+  "sni": "senflarelink-node-hft9fo.pages.dev",
+  "network": "ws",
+  "flow": "",
+  "utls": "chrome",
+  "path": "/",
+  "host": "senflarelink-node-hft9fo.pages.dev",
+  "fp": "fe21bf9f1c133f44",
+  "sources": [
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -88884,7 +92557,8 @@
   "fp": "515d19b3c689953d",
   "sources": [
    "oneclash",
-   "clashnode"
+   "clashnode",
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -88926,7 +92600,8 @@
    "xinshoucun",
    "oneclash",
    "clashnode",
-   "tg:@byxiaoxi→blog"
+   "tg:@byxiaoxi→blog",
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -89405,7 +93080,8 @@
   "fp": "91c8c5bf97dfa29b",
   "sources": [
    "oneclash",
-   "clashnode"
+   "clashnode",
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -92495,7 +96171,8 @@
   "sources": [
    "go4sharing/arch",
    "oneclash",
-   "clashnode"
+   "clashnode",
+   "tg:@wxdy666→sub"
   ]
  },
  {
@@ -104446,6 +108123,25 @@
   "fp": "5e081eb717ffb26e",
   "sources": [
    "go4sharing/arch"
+  ]
+ },
+ {
+  "proto": "vmess",
+  "server": "leviko-at8016.shopingggg.ir",
+  "port": 1270,
+  "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+  "alterId": 0,
+  "cipher": "auto",
+  "tls": false,
+  "sni": "xmfhlpy.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "name": "filembad-536",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "bf9134c44a2cae8e",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
