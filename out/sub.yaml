@@ -1,4 +1,4 @@
-# nodepool  生成于 2026-12-17 11:06:39 (北京时间)
+# nodepool  生成于 2026-12-18 02:59:25 (北京时间)
 # 节点数 92  (自建 0 / 免费额度 0 / 免费池 92)
 # 节点选择 = select, 下设"自动选择"(url-test, 每 120s 全测一遍, 取延迟最低)
 # 想改成按顺序降级, 在节点选择里切到「③ 免费池」(fallback, 成员相同)
@@ -886,118 +886,96 @@ proxies:
     server: 111.201.126.87
     port: 8888
     udp: false
-  - name: N83 138.199.35.199
-    type: http
-    server: 138.199.35.199
-    port: 9002
-    udp: false
-    tls: true
-    skip-cert-verify: true
-  - name: N84 173.244.56.6
+  - name: N83 173.244.56.6
     type: ss
     server: 173.244.56.6
     port: 443
     cipher: aes-128-gcm
     password: shadowsocks
     udp: true
-  - name: N85 173.244.56.9
+  - name: N84 154.9.249.77
+    type: vmess
+    server: 154.9.249.77
+    port: 20244
+    uuid: b085d8e6-42c1-4d24-9d88-f55ec5b68842
+    alterId: 0
+    cipher: auto
+    udp: true
+    ws-opts:
+      path: /b085d8e6
+      headers:
+        Host: 154.9.249.77
+    network: ws
+  - name: N85 137.184.89.151
     type: ss
-    server: 173.244.56.9
+    server: 137.184.89.151
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: N86 107.158.254.10
+    type: ss
+    server: 107.158.254.10
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: N87 107.158.254.10
+    type: vless
+    server: 107.158.254.10
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    udp: true
+    skipCertVerify: true
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    client-fingerprint: random
+  - name: N88 107.158.254.10
+    type: vless
+    server: 107.158.254.10
+    port: 8443
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    udp: true
+    skipCertVerify: true
+    flow: xtls-rprx-vision
+    tls: true
+    servername: adfstat.yandex.ru
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    client-fingerprint: random
+  - name: N89 149.40.57.134
+    type: ss
+    server: 149.40.57.134
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: N90 216.106.178.169
+    type: ss
+    server: 216.106.178.169
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: N91 198.98.53.130
+    type: ss
+    server: 198.98.53.130
     port: 443
-    cipher: aes-128-gcm
-    password: shadowsocks
+    cipher: chacha20-ietf-poly1305
+    password: eDfN7SODQceIOmIAbtJJtK
     udp: true
-  - name: N86 138.199.35.212
-    type: http
-    server: 138.199.35.212
-    port: 9002
-    udp: false
-    tls: true
-    skip-cert-verify: true
-  - name: N87 104.16.82.253
-    type: vless
-    server: 104.16.82.253
-    port: 2087
-    uuid: d21d1bf2-206a-41c6-a40c-49bdd1f6f3be
+  - name: N92 38.64.138.135
+    type: ss
+    server: 38.64.138.135
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-    skipCertVerify: true
-    tls: true
-    servername: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
-    ws-opts:
-      path: /c216a10ece89acba
-      headers:
-        Host: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
-    network: ws
-  - name: N88 104.26.7.214
-    type: vless
-    server: 104.26.7.214
-    port: 2096
-    uuid: 619266a9-9278-4727-8608-e6927b3d4afc
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: mp4hrxzwokfdt8e5z9.7gdi7bdlmm.workers.dev
-    ws-opts:
-      path: /
-      headers:
-        Host: mp4hrxzwokfdt8e5z9.7gdi7bdlmm.workers.dev
-    network: ws
-  - name: N89 172.66.157.141
-    type: vless
-    server: 172.66.157.141
-    port: 2083
-    uuid: d21d1bf2-206a-41c6-a40c-49bdd1f6f3be
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
-    ws-opts:
-      path: /c216a10ece89acba
-      headers:
-        Host: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
-    network: ws
-  - name: N90 172.67.68.132
-    type: vless
-    server: 172.67.68.132
-    port: 2083
-    uuid: f72a1c13-8f4d-41f8-b481-4b1f753b1f8f
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: CP48btUgNxQVhX0Yn.d3kVLCx9b2.wOrKERs.dev
-    ws-opts:
-      path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-      headers:
-        Host: CP48btUgNxQVhX0Yn.d3kVLCx9b2.wOrKERs.dev
-    network: ws
-  - name: N91 23.227.38.74
-    type: vless
-    server: 23.227.38.74
-    port: 443
-    uuid: ffbeec7a-1651-4c66-9805-9ae1458a12b4
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: w893x0ww2xv6w.7lhe8hsggq.workers.dev
-    ws-opts:
-      path: /
-      headers:
-        Host: w893x0ww2xv6w.7lhe8hsggq.workers.dev
-    network: ws
-  - name: N92 172.67.235.78
-    type: vless
-    server: 172.67.235.78
-    port: 443
-    uuid: 775c9d67-2ef3-47e8-8e23-656b68333da8
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: web-flow-263808-gw.poryya22o.workers.dev
-    ws-opts:
-      path: /1e0b190b5bbf9d36
-      headers:
-        Host: web-flow-263808-gw.poryya22o.workers.dev
-    network: ws
 proxy-groups:
   - name: 节点选择
     type: select
@@ -1086,16 +1064,16 @@ proxy-groups:
       - N80 114.246.193.173
       - N81 162.4.194.70
       - N82 111.201.126.87
-      - N83 138.199.35.199
-      - N84 173.244.56.6
-      - N85 173.244.56.9
-      - N86 138.199.35.212
-      - N87 104.16.82.253
-      - N88 104.26.7.214
-      - N89 172.66.157.141
-      - N90 172.67.68.132
-      - N91 23.227.38.74
-      - N92 172.67.235.78
+      - N83 173.244.56.6
+      - N84 154.9.249.77
+      - N85 137.184.89.151
+      - N86 107.158.254.10
+      - N87 107.158.254.10
+      - N88 107.158.254.10
+      - N89 149.40.57.134
+      - N90 216.106.178.169
+      - N91 198.98.53.130
+      - N92 38.64.138.135
   - name: 自动选择
     type: url-test
     url: "https://www.gstatic.com/generate_204"
@@ -1158,14 +1136,16 @@ proxy-groups:
       - N71 5.255.113.177
       - N78 202.50.253.27
       - N81 162.4.194.70
-      - N84 173.244.56.6
-      - N85 173.244.56.9
-      - N87 104.16.82.253
-      - N88 104.26.7.214
-      - N89 172.66.157.141
-      - N90 172.67.68.132
-      - N91 23.227.38.74
-      - N92 172.67.235.78
+      - N83 173.244.56.6
+      - N84 154.9.249.77
+      - N85 137.184.89.151
+      - N86 107.158.254.10
+      - N87 107.158.254.10
+      - N88 107.158.254.10
+      - N89 149.40.57.134
+      - N90 216.106.178.169
+      - N91 198.98.53.130
+      - N92 38.64.138.135
   - name: ③ 免费池
     type: fallback
     url: "https://www.gstatic.com/generate_204"
@@ -1253,16 +1233,16 @@ proxy-groups:
       - N80 114.246.193.173
       - N81 162.4.194.70
       - N82 111.201.126.87
-      - N83 138.199.35.199
-      - N84 173.244.56.6
-      - N85 173.244.56.9
-      - N86 138.199.35.212
-      - N87 104.16.82.253
-      - N88 104.26.7.214
-      - N89 172.66.157.141
-      - N90 172.67.68.132
-      - N91 23.227.38.74
-      - N92 172.67.235.78
+      - N83 173.244.56.6
+      - N84 154.9.249.77
+      - N85 137.184.89.151
+      - N86 107.158.254.10
+      - N87 107.158.254.10
+      - N88 107.158.254.10
+      - N89 149.40.57.134
+      - N90 216.106.178.169
+      - N91 198.98.53.130
+      - N92 38.64.138.135
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
