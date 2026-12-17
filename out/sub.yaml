@@ -1,4 +1,4 @@
-# nodepool  生成于 2026-12-18 02:59:25 (北京时间)
+# nodepool  生成于 2026-12-18 07:34:19 (北京时间)
 # 节点数 92  (自建 0 / 免费额度 0 / 免费池 92)
 # 节点选择 = select, 下设"自动选择"(url-test, 每 120s 全测一遍, 取延迟最低)
 # 想改成按顺序降级, 在节点选择里切到「③ 免费池」(fallback, 成员相同)
@@ -886,14 +886,7 @@ proxies:
     server: 111.201.126.87
     port: 8888
     udp: false
-  - name: N83 173.244.56.6
-    type: ss
-    server: 173.244.56.6
-    port: 443
-    cipher: aes-128-gcm
-    password: shadowsocks
-    udp: true
-  - name: N84 154.9.249.77
+  - name: N83 154.9.249.77
     type: vmess
     server: 154.9.249.77
     port: 20244
@@ -906,21 +899,21 @@ proxies:
       headers:
         Host: 154.9.249.77
     network: ws
-  - name: N85 137.184.89.151
+  - name: N84 137.184.89.151
     type: ss
     server: 137.184.89.151
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: N86 107.158.254.10
+  - name: N85 107.158.254.10
     type: ss
     server: 107.158.254.10
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: N87 107.158.254.10
+  - name: N86 107.158.254.10
     type: vless
     server: 107.158.254.10
     port: 52014
@@ -934,7 +927,7 @@ proxies:
       public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
       short-id: d4b7e8c1a9f2b3e5
     client-fingerprint: random
-  - name: N88 107.158.254.10
+  - name: N87 107.158.254.10
     type: vless
     server: 107.158.254.10
     port: 8443
@@ -948,30 +941,37 @@ proxies:
       public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
       short-id: d4b7e8c1a9f2b3e5
     client-fingerprint: random
-  - name: N89 149.40.57.134
+  - name: N88 149.40.57.134
     type: ss
     server: 149.40.57.134
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: N90 216.106.178.169
+  - name: N89 216.106.178.169
     type: ss
     server: 216.106.178.169
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: N91 198.98.53.130
+  - name: N90 198.98.53.130
     type: ss
     server: 198.98.53.130
     port: 443
     cipher: chacha20-ietf-poly1305
     password: eDfN7SODQceIOmIAbtJJtK
     udp: true
-  - name: N92 38.64.138.135
+  - name: N91 38.64.138.135
     type: ss
     server: 38.64.138.135
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: N92 149.40.57.138
+    type: ss
+    server: 149.40.57.138
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1064,16 +1064,16 @@ proxy-groups:
       - N80 114.246.193.173
       - N81 162.4.194.70
       - N82 111.201.126.87
-      - N83 173.244.56.6
-      - N84 154.9.249.77
-      - N85 137.184.89.151
+      - N83 154.9.249.77
+      - N84 137.184.89.151
+      - N85 107.158.254.10
       - N86 107.158.254.10
       - N87 107.158.254.10
-      - N88 107.158.254.10
-      - N89 149.40.57.134
-      - N90 216.106.178.169
-      - N91 198.98.53.130
-      - N92 38.64.138.135
+      - N88 149.40.57.134
+      - N89 216.106.178.169
+      - N90 198.98.53.130
+      - N91 38.64.138.135
+      - N92 149.40.57.138
   - name: 自动选择
     type: url-test
     url: "https://www.gstatic.com/generate_204"
@@ -1136,16 +1136,16 @@ proxy-groups:
       - N71 5.255.113.177
       - N78 202.50.253.27
       - N81 162.4.194.70
-      - N83 173.244.56.6
-      - N84 154.9.249.77
-      - N85 137.184.89.151
+      - N83 154.9.249.77
+      - N84 137.184.89.151
+      - N85 107.158.254.10
       - N86 107.158.254.10
       - N87 107.158.254.10
-      - N88 107.158.254.10
-      - N89 149.40.57.134
-      - N90 216.106.178.169
-      - N91 198.98.53.130
-      - N92 38.64.138.135
+      - N88 149.40.57.134
+      - N89 216.106.178.169
+      - N90 198.98.53.130
+      - N91 38.64.138.135
+      - N92 149.40.57.138
   - name: ③ 免费池
     type: fallback
     url: "https://www.gstatic.com/generate_204"
@@ -1233,16 +1233,16 @@ proxy-groups:
       - N80 114.246.193.173
       - N81 162.4.194.70
       - N82 111.201.126.87
-      - N83 173.244.56.6
-      - N84 154.9.249.77
-      - N85 137.184.89.151
+      - N83 154.9.249.77
+      - N84 137.184.89.151
+      - N85 107.158.254.10
       - N86 107.158.254.10
       - N87 107.158.254.10
-      - N88 107.158.254.10
-      - N89 149.40.57.134
-      - N90 216.106.178.169
-      - N91 198.98.53.130
-      - N92 38.64.138.135
+      - N88 149.40.57.134
+      - N89 216.106.178.169
+      - N90 198.98.53.130
+      - N91 38.64.138.135
+      - N92 149.40.57.138
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
