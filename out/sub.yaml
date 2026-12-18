@@ -1,219 +1,9 @@
-# nodepool  生成于 2026-12-18 07:34:19 (北京时间)
-# 节点数 92  (自建 0 / 免费额度 0 / 免费池 92)
+# nodepool  生成于 2026-12-18 15:44:05 (北京时间)
+# 节点数 47  (自建 0 / 免费额度 0 / 免费池 47)
 # 节点选择 = select, 下设"自动选择"(url-test, 每 120s 全测一遍, 取延迟最低)
 # 想改成按顺序降级, 在节点选择里切到「③ 免费池」(fallback, 成员相同)
 proxies:
-  - name: N01 162.159.138.108
-    type: vless
-    server: 162.159.138.108
-    port: 2053
-    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: hi-4tp.pages.dev
-    ws-opts:
-      path: /topic/films/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-      headers:
-        Host: hi-4tp.pages.dev
-    network: ws
-  - name: N02 162.159.148.170
-    type: vless
-    server: 162.159.148.170
-    port: 443
-    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: hi-4tp.pages.dev
-    ws-opts:
-      path: /dload/f/thread/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-      headers:
-        Host: hi-4tp.pages.dev
-    network: ws
-  - name: N03 172.66.208.95
-    type: vless
-    server: 172.66.208.95
-    port: 2053
-    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: hi-4tp.pages.dev
-    ws-opts:
-      path: /jp/f/cp/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-      headers:
-        Host: hi-4tp.pages.dev
-    network: ws
-  - name: N04 162.159.152.199
-    type: vless
-    server: 162.159.152.199
-    port: 2087
-    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: hi-4tp.pages.dev
-    ws-opts:
-      path: /items/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-      headers:
-        Host: hi-4tp.pages.dev
-    network: ws
-  - name: N05 172.66.129.131
-    type: vless
-    server: 172.66.129.131
-    port: 8443
-    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: hi-4tp.pages.dev
-    ws-opts:
-      path: /collect/search/app/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-      headers:
-        Host: hi-4tp.pages.dev
-    network: ws
-  - name: N06 104.18.35.147
-    type: vless
-    server: 104.18.35.147
-    port: 2053
-    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: hi-4tp.pages.dev
-    ws-opts:
-      path: /jump.php/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-      headers:
-        Host: hi-4tp.pages.dev
-    network: ws
-  - name: N07 172.64.159.55
-    type: vless
-    server: 172.64.159.55
-    port: 8443
-    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: hi-4tp.pages.dev
-    ws-opts:
-      path: /china/mobile/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-      headers:
-        Host: hi-4tp.pages.dev
-    network: ws
-  - name: N08 172.64.150.205
-    type: vless
-    server: 172.64.150.205
-    port: 2053
-    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: hi-4tp.pages.dev
-    ws-opts:
-      path: /hot/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-      headers:
-        Host: hi-4tp.pages.dev
-    network: ws
-  - name: N09 172.64.153.140
-    type: vless
-    server: 172.64.153.140
-    port: 2053
-    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: hi-4tp.pages.dev
-    ws-opts:
-      path: /member/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-      headers:
-        Host: hi-4tp.pages.dev
-    network: ws
-  - name: N10 172.64.159.127
-    type: vless
-    server: 172.64.159.127
-    port: 2083
-    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: hi-4tp.pages.dev
-    ws-opts:
-      path: /travel/events/items/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-      headers:
-        Host: hi-4tp.pages.dev
-    network: ws
-  - name: N11 104.18.42.42
-    type: vless
-    server: 104.18.42.42
-    port: 8443
-    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: hi-4tp.pages.dev
-    ws-opts:
-      path: /china/link/feedback/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-      headers:
-        Host: hi-4tp.pages.dev
-    network: ws
-  - name: N12 104.19.57.225
-    type: vless
-    server: 104.19.57.225
-    port: 8443
-    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: hi-4tp.pages.dev
-    ws-opts:
-      path: /code/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-      headers:
-        Host: hi-4tp.pages.dev
-    network: ws
-  - name: N13 104.19.46.239
-    type: vless
-    server: 104.19.46.239
-    port: 8443
-    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: hi-4tp.pages.dev
-    ws-opts:
-      path: /mall/htm/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-      headers:
-        Host: hi-4tp.pages.dev
-    network: ws
-  - name: N14 172.64.153.241
-    type: vless
-    server: 172.64.153.241
-    port: 8443
-    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: hi-4tp.pages.dev
-    ws-opts:
-      path: /photos/downloads/season/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-      headers:
-        Host: hi-4tp.pages.dev
-    network: ws
-  - name: N15 104.18.47.208
-    type: vless
-    server: 104.18.47.208
-    port: 2053
-    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: hi-4tp.pages.dev
-    ws-opts:
-      path: /version/ask/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-      headers:
-        Host: hi-4tp.pages.dev
-    network: ws
-  - name: N16 172.64.153.159
+  - name: N01 172.64.153.159
     type: vless
     server: 172.64.153.159
     port: 443
@@ -227,35 +17,7 @@ proxies:
       headers:
         Host: senflarelink-node-mhn45m.pages.dev
     network: ws
-  - name: N17 104.16.147.106
-    type: vless
-    server: 104.16.147.106
-    port: 2087
-    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: hi-4tp.pages.dev
-    ws-opts:
-      path: /directory/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-      headers:
-        Host: hi-4tp.pages.dev
-    network: ws
-  - name: N18 104.17.23.230
-    type: vless
-    server: 104.17.23.230
-    port: 8443
-    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: hi-4tp.pages.dev
-    ws-opts:
-      path: /new/pic/detail/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-      headers:
-        Host: hi-4tp.pages.dev
-    network: ws
-  - name: N19 sub.danfeng.eu.org
+  - name: N02 sub.danfeng.eu.org
     type: vless
     server: sub.danfeng.eu.org
     port: 443
@@ -269,77 +31,7 @@ proxies:
       headers:
         Host: senflarelink-node-j79isl.pages.dev
     network: ws
-  - name: N20 172.64.159.185
-    type: vless
-    server: 172.64.159.185
-    port: 8443
-    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: hi-4tp.pages.dev
-    ws-opts:
-      path: /blogs/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-      headers:
-        Host: hi-4tp.pages.dev
-    network: ws
-  - name: N21 104.19.35.37
-    type: vless
-    server: 104.19.35.37
-    port: 2083
-    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: hi-4tp.pages.dev
-    ws-opts:
-      path: /music/setting/events/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-      headers:
-        Host: hi-4tp.pages.dev
-    network: ws
-  - name: N22 104.19.46.1
-    type: vless
-    server: 104.19.46.1
-    port: 2053
-    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: hi-4tp.pages.dev
-    ws-opts:
-      path: /p/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-      headers:
-        Host: hi-4tp.pages.dev
-    network: ws
-  - name: N23 172.64.153.236
-    type: vless
-    server: 172.64.153.236
-    port: 2083
-    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: hi-4tp.pages.dev
-    ws-opts:
-      path: /source/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-      headers:
-        Host: hi-4tp.pages.dev
-    network: ws
-  - name: N24 104.16.245.164
-    type: vless
-    server: 104.16.245.164
-    port: 2083
-    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: hi-4tp.pages.dev
-    ws-opts:
-      path: /data/article/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-      headers:
-        Host: hi-4tp.pages.dev
-    network: ws
-  - name: N25 33446.cdn.digitaldashcloud.com
+  - name: N03 33446.cdn.digitaldashcloud.com
     type: vless
     server: 33446.cdn.digitaldashcloud.com
     port: 2376
@@ -353,147 +45,7 @@ proxies:
       public-key: ZozQd5Nlt_cF-xYZgUmGeYR4c-NpwK4eWTjh8lNpVWs
       short-id: 8d71dabb94f88b30
     client-fingerprint: chrome
-  - name: N26 104.16.148.250
-    type: vless
-    server: 104.16.148.250
-    port: 8443
-    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: hi-4tp.pages.dev
-    ws-opts:
-      path: /go.php/playlist/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-      headers:
-        Host: hi-4tp.pages.dev
-    network: ws
-  - name: N27 162.159.236.124
-    type: vless
-    server: 162.159.236.124
-    port: 2053
-    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: hi-4tp.pages.dev
-    ws-opts:
-      path: /tech/docs/team/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-      headers:
-        Host: hi-4tp.pages.dev
-    network: ws
-  - name: N28 172.67.154.48
-    type: vless
-    server: 172.67.154.48
-    port: 2083
-    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: hi-4tp.pages.dev
-    ws-opts:
-      path: /team/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-      headers:
-        Host: hi-4tp.pages.dev
-    network: ws
-  - name: N29 104.19.46.251
-    type: vless
-    server: 104.19.46.251
-    port: 2083
-    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: hi-4tp.pages.dev
-    ws-opts:
-      path: /thread/htm/seasons/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-      headers:
-        Host: hi-4tp.pages.dev
-    network: ws
-  - name: N30 104.19.2.43
-    type: vless
-    server: 104.19.2.43
-    port: 2087
-    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: hi-4tp.pages.dev
-    ws-opts:
-      path: /map/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-      headers:
-        Host: hi-4tp.pages.dev
-    network: ws
-  - name: N31 104.16.205.124
-    type: vless
-    server: 104.16.205.124
-    port: 2087
-    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: hi-4tp.pages.dev
-    ws-opts:
-      path: /product/movie/rank/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-      headers:
-        Host: hi-4tp.pages.dev
-    network: ws
-  - name: N32 104.19.46.28
-    type: vless
-    server: 104.19.46.28
-    port: 2096
-    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: hi-4tp.pages.dev
-    ws-opts:
-      path: /readme/ja/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-      headers:
-        Host: hi-4tp.pages.dev
-    network: ws
-  - name: N33 172.64.83.34
-    type: vless
-    server: 172.64.83.34
-    port: 2053
-    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: hi-4tp.pages.dev
-    ws-opts:
-      path: /seller/shop/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-      headers:
-        Host: hi-4tp.pages.dev
-    network: ws
-  - name: N34 104.17.136.126
-    type: vless
-    server: 104.17.136.126
-    port: 8443
-    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: hi-4tp.pages.dev
-    ws-opts:
-      path: /archives/go.php/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-      headers:
-        Host: hi-4tp.pages.dev
-    network: ws
-  - name: N35 free.fugui.lol
-    type: vless
-    server: free.fugui.lol
-    port: 38741
-    uuid: e9506a45-7e61-4a60-8a58-24023180b6fd
-    udp: true
-    skipCertVerify: true
-    flow: xtls-rprx-vision
-    tls: true
-    servername: swdist.apple.com
-    reality-opts:
-      public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-      short-id: fa514b83
-    client-fingerprint: ios
-  - name: N36 brd.superproxy.io
+  - name: N04 brd.superproxy.io
     type: http
     server: brd.superproxy.io
     port: 44445
@@ -502,49 +54,7 @@ proxies:
     password: wxm83mqupmpl
     tls: true
     skip-cert-verify: true
-  - name: N37 104.19.57.80
-    type: vless
-    server: 104.19.57.80
-    port: 8443
-    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: hi-4tp.pages.dev
-    ws-opts:
-      path: /sort/m/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-      headers:
-        Host: hi-4tp.pages.dev
-    network: ws
-  - name: N38 104.16.150.94
-    type: vless
-    server: 104.16.150.94
-    port: 2053
-    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: hi-4tp.pages.dev
-    ws-opts:
-      path: /club/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-      headers:
-        Host: hi-4tp.pages.dev
-    network: ws
-  - name: N39 31.58.212.76
-    type: vless
-    server: 31.58.212.76
-    port: 8443
-    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-    udp: true
-    skipCertVerify: true
-    flow: xtls-rprx-vision
-    tls: true
-    servername: frames.larchstatic.com
-    reality-opts:
-      public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
-      short-id: 8c5d1aac44870976
-    client-fingerprint: chrome
-  - name: N40 guangzhou.ednovas.life
+  - name: N05 guangzhou.ednovas.life
     type: vmess
     server: guangzhou.ednovas.life
     port: 22222
@@ -552,21 +62,7 @@ proxies:
     alterId: 0
     cipher: auto
     udp: true
-  - name: N41 104.17.117.107
-    type: vless
-    server: 104.17.117.107
-    port: 8443
-    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-    udp: true
-    skipCertVerify: true
-    tls: true
-    servername: hi-4tp.pages.dev
-    ws-opts:
-      path: /ad/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-      headers:
-        Host: hi-4tp.pages.dev
-    network: ws
-  - name: N42 45.15.179.54
+  - name: N06 45.15.179.54
     type: vless
     server: 45.15.179.54
     port: 443
@@ -579,7 +75,7 @@ proxies:
       public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
       short-id: 0b7a02ad3ef5b4e3
     client-fingerprint: firefox
-  - name: N43 157.22.192.234
+  - name: N07 157.22.192.234
     type: vless
     server: 157.22.192.234
     port: 443
@@ -593,12 +89,7 @@ proxies:
       public-key: 0QKHNeUlTml7kO4c7nGYQTs8za2_lG1S4m3aRcR0yWg
       short-id: 14b06766e0c1d3b2
     client-fingerprint: firefox
-  - name: N44 176.111.37.5
-    type: http
-    server: 176.111.37.5
-    port: 39811
-    udp: false
-  - name: N45 sclass-c2.catcat321.com
+  - name: N08 sclass-c2.catcat321.com
     type: trojan
     server: sclass-c2.catcat321.com
     port: 20003
@@ -606,7 +97,7 @@ proxies:
     udp: true
     skipCertVerify: true
     sni: hk.catxstar.com
-  - name: N46 ger10.starmy.store
+  - name: N09 ger10.starmy.store
     type: vless
     server: ger10.starmy.store
     port: 443
@@ -620,37 +111,18 @@ proxies:
       public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
       short-id: 7a0120ca0e48b68d
     client-fingerprint: chrome
-  - name: N47 edge.bookmai.com
-    type: vless
-    server: edge.bookmai.com
-    port: 443
-    uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-    udp: true
-    skipCertVerify: true
-    flow: xtls-rprx-vision
-    tls: true
-    servername: mother-earth.fyi
-    reality-opts:
-      public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-      short-id: ""
-    client-fingerprint: chrome
-  - name: N48 121.169.46.116
+  - name: N10 121.169.46.116
     type: socks5
     server: 121.169.46.116
     port: 1090
     udp: false
     username: "Og%3D%3D"
-  - name: N49 114.249.211.7
-    type: http
-    server: 114.249.211.7
-    port: 8888
-    udp: false
-  - name: N50 103.88.234.239
+  - name: N11 103.88.234.239
     type: http
     server: 103.88.234.239
     port: 40011
     udp: false
-  - name: N51 172.67.190.164
+  - name: N12 172.67.190.164
     type: vmess
     server: 172.67.190.164
     port: 443
@@ -666,7 +138,7 @@ proxies:
       headers:
         Host: guanwang.awsno.com
     network: ws
-  - name: N52 172.64.145.93
+  - name: N13 172.64.145.93
     type: vmess
     server: 172.64.145.93
     port: 443
@@ -682,7 +154,7 @@ proxies:
       headers:
         Host: guanwang.awsno.com
     network: ws
-  - name: N53 xray-fqer2v7f-workspace-v5kuc1.cloady.io
+  - name: N14 xray-fqer2v7f-workspace-v5kuc1.cloady.io
     type: vless
     server: xray-fqer2v7f-workspace-v5kuc1.cloady.io
     port: 443
@@ -694,24 +166,24 @@ proxies:
     ws-opts:
       path: /ffeb22b7540ede98
     network: ws
-  - name: N54 180.104.39.169
+  - name: N15 180.104.39.169
     type: http
     server: 180.104.39.169
     port: 8081
     udp: false
-  - name: N55 202.50.253.81
+  - name: N16 202.50.253.81
     type: ss
     server: 202.50.253.81
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: N56 123.115.230.109
+  - name: N17 123.115.230.109
     type: http
     server: 123.115.230.109
     port: 8888
     udp: false
-  - name: N57 twmoon1-cdn-route.couldflare-cdn.com
+  - name: N18 twmoon1-cdn-route.couldflare-cdn.com
     type: http
     server: twmoon1-cdn-route.couldflare-cdn.com
     port: 1443
@@ -720,46 +192,36 @@ proxies:
     password: mrwdfNTD8M79LCukCieldrqZWqs=
     tls: true
     skip-cert-verify: true
-  - name: N58 123.121.105.195
-    type: http
-    server: 123.121.105.195
-    port: 8888
-    udp: false
-  - name: N59 114.246.206.158
+  - name: N19 114.246.206.158
     type: http
     server: 114.246.206.158
     port: 8888
     udp: false
-  - name: N60 114.246.194.159
-    type: http
-    server: 114.246.194.159
-    port: 8888
-    udp: false
-  - name: N61 114.246.206.185
+  - name: N20 114.246.206.185
     type: http
     server: 114.246.206.185
     port: 8888
     udp: false
-  - name: N62 111.201.121.67
+  - name: N21 111.201.121.67
     type: http
     server: 111.201.121.67
     port: 8888
     udp: false
-  - name: N63 fan.365747.xyz
+  - name: N22 fan.365747.xyz
     type: http
     server: fan.365747.xyz
     port: 443
     udp: false
     tls: true
     skip-cert-verify: true
-  - name: N64 fan.596189.xyz
+  - name: N23 fan.596189.xyz
     type: http
     server: fan.596189.xyz
     port: 443
     udp: false
     tls: true
     skip-cert-verify: true
-  - name: N65 xray-dmr3b3hy-calm-maple-7.cloady.io
+  - name: N24 xray-dmr3b3hy-calm-maple-7.cloady.io
     type: vless
     server: xray-dmr3b3hy-calm-maple-7.cloady.io
     port: 443
@@ -771,19 +233,14 @@ proxies:
     ws-opts:
       path: /0175469f14317d82
     network: ws
-  - name: N66 fan.226278.xyz
+  - name: N25 fan.226278.xyz
     type: http
     server: fan.226278.xyz
     port: 443
     udp: false
     tls: true
     skip-cert-verify: true
-  - name: N67 114.246.198.238
-    type: http
-    server: 114.246.198.238
-    port: 8888
-    udp: false
-  - name: N68 153.56.231.178
+  - name: N26 153.56.231.178
     type: vless
     server: 153.56.231.178
     port: 443
@@ -796,12 +253,12 @@ proxies:
       public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
       short-id: 5d790b096b251cd7
     client-fingerprint: chrome
-  - name: N69 114.249.220.123
+  - name: N27 114.249.220.123
     type: http
     server: 114.249.220.123
     port: 8888
     udp: false
-  - name: N70 xray-ikmqcro3-rapid-river-6.cloady.io
+  - name: N28 xray-ikmqcro3-rapid-river-6.cloady.io
     type: vless
     server: xray-ikmqcro3-rapid-river-6.cloady.io
     port: 443
@@ -813,61 +270,46 @@ proxies:
     ws-opts:
       path: /c54a815e676d9acc
     network: ws
-  - name: N71 5.255.113.177
-    type: socks5
-    server: 5.255.113.177
-    port: 1080
-    udp: false
-  - name: N72 114.246.170.131
+  - name: N29 114.246.170.131
     type: http
     server: 114.246.170.131
     port: 8888
     udp: false
-  - name: N73 114.249.220.219
-    type: http
-    server: 114.249.220.219
-    port: 8888
-    udp: false
-  - name: N74 111.119.162.248
+  - name: N30 111.119.162.248
     type: http
     server: 111.119.162.248
     port: 10910
     udp: false
-  - name: N75 154.26.192.123
+  - name: N31 154.26.192.123
     type: http
     server: 154.26.192.123
     port: 10988
     udp: false
     username: fQ67Dpe5dU
     password: gs4BXwT6SW
-  - name: N76 111.119.162.248
+  - name: N32 111.119.162.248
     type: http
     server: 111.119.162.248
     port: 10909
     udp: false
-  - name: N77 111.119.162.248
+  - name: N33 111.119.162.248
     type: http
     server: 111.119.162.248
     port: 10924
     udp: false
-  - name: N78 202.50.253.27
+  - name: N34 202.50.253.27
     type: ss
     server: 202.50.253.27
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: N79 114.244.208.65
-    type: http
-    server: 114.244.208.65
-    port: 8888
-    udp: false
-  - name: N80 114.246.193.173
+  - name: N35 114.246.193.173
     type: http
     server: 114.246.193.173
     port: 8888
     udp: false
-  - name: N81 162.4.194.70
+  - name: N36 162.4.194.70
     type: vless
     server: 162.4.194.70
     port: 443
@@ -881,368 +323,290 @@ proxies:
       headers:
         Host: senflarelink-node-qhtqmr.pages.dev
     network: ws
-  - name: N82 111.201.126.87
+  - name: N37 111.201.126.87
     type: http
     server: 111.201.126.87
     port: 8888
     udp: false
-  - name: N83 154.9.249.77
-    type: vmess
-    server: 154.9.249.77
-    port: 20244
-    uuid: b085d8e6-42c1-4d24-9d88-f55ec5b68842
-    alterId: 0
-    cipher: auto
+  - name: N38 172.66.208.95
+    type: vless
+    server: 172.66.208.95
+    port: 2053
+    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
     udp: true
+    skipCertVerify: true
+    tls: true
+    servername: hi-4tp.pages.dev
     ws-opts:
-      path: /b085d8e6
+      path: /jp/f/cp/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
       headers:
-        Host: 154.9.249.77
+        Host: hi-4tp.pages.dev
     network: ws
-  - name: N84 137.184.89.151
-    type: ss
-    server: 137.184.89.151
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-  - name: N85 107.158.254.10
-    type: ss
-    server: 107.158.254.10
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-  - name: N86 107.158.254.10
+  - name: N39 172.66.129.131
     type: vless
-    server: 107.158.254.10
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    udp: true
-    skipCertVerify: true
-    flow: xtls-rprx-vision
-    tls: true
-    servername: cloudflare.com
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-    client-fingerprint: random
-  - name: N87 107.158.254.10
-    type: vless
-    server: 107.158.254.10
+    server: 172.66.129.131
     port: 8443
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
     udp: true
     skipCertVerify: true
-    flow: xtls-rprx-vision
     tls: true
-    servername: adfstat.yandex.ru
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-    client-fingerprint: random
-  - name: N88 149.40.57.134
-    type: ss
-    server: 149.40.57.134
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    servername: hi-4tp.pages.dev
+    ws-opts:
+      path: /collect/search/app/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
+      headers:
+        Host: hi-4tp.pages.dev
+    network: ws
+  - name: N40 104.18.35.147
+    type: vless
+    server: 104.18.35.147
+    port: 2053
+    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
     udp: true
-  - name: N89 216.106.178.169
-    type: ss
-    server: 216.106.178.169
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    skipCertVerify: true
+    tls: true
+    servername: hi-4tp.pages.dev
+    ws-opts:
+      path: /jump.php/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
+      headers:
+        Host: hi-4tp.pages.dev
+    network: ws
+  - name: N41 172.64.159.55
+    type: vless
+    server: 172.64.159.55
+    port: 8443
+    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
     udp: true
-  - name: N90 198.98.53.130
-    type: ss
-    server: 198.98.53.130
-    port: 443
-    cipher: chacha20-ietf-poly1305
-    password: eDfN7SODQceIOmIAbtJJtK
+    skipCertVerify: true
+    tls: true
+    servername: hi-4tp.pages.dev
+    ws-opts:
+      path: /china/mobile/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
+      headers:
+        Host: hi-4tp.pages.dev
+    network: ws
+  - name: N42 172.64.150.205
+    type: vless
+    server: 172.64.150.205
+    port: 2053
+    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
     udp: true
-  - name: N91 38.64.138.135
-    type: ss
-    server: 38.64.138.135
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    skipCertVerify: true
+    tls: true
+    servername: hi-4tp.pages.dev
+    ws-opts:
+      path: /hot/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
+      headers:
+        Host: hi-4tp.pages.dev
+    network: ws
+  - name: N43 172.64.153.140
+    type: vless
+    server: 172.64.153.140
+    port: 2053
+    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
     udp: true
-  - name: N92 149.40.57.138
-    type: ss
-    server: 149.40.57.138
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    skipCertVerify: true
+    tls: true
+    servername: hi-4tp.pages.dev
+    ws-opts:
+      path: /member/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
+      headers:
+        Host: hi-4tp.pages.dev
+    network: ws
+  - name: N44 172.64.159.127
+    type: vless
+    server: 172.64.159.127
+    port: 2083
+    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
     udp: true
+    skipCertVerify: true
+    tls: true
+    servername: hi-4tp.pages.dev
+    ws-opts:
+      path: /travel/events/items/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
+      headers:
+        Host: hi-4tp.pages.dev
+    network: ws
+  - name: N45 104.18.42.42
+    type: vless
+    server: 104.18.42.42
+    port: 8443
+    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+    udp: true
+    skipCertVerify: true
+    tls: true
+    servername: hi-4tp.pages.dev
+    ws-opts:
+      path: /china/link/feedback/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
+      headers:
+        Host: hi-4tp.pages.dev
+    network: ws
+  - name: N46 104.19.57.225
+    type: vless
+    server: 104.19.57.225
+    port: 8443
+    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+    udp: true
+    skipCertVerify: true
+    tls: true
+    servername: hi-4tp.pages.dev
+    ws-opts:
+      path: /code/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
+      headers:
+        Host: hi-4tp.pages.dev
+    network: ws
+  - name: N47 104.18.47.208
+    type: vless
+    server: 104.18.47.208
+    port: 2053
+    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+    udp: true
+    skipCertVerify: true
+    tls: true
+    servername: hi-4tp.pages.dev
+    ws-opts:
+      path: /version/ask/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
+      headers:
+        Host: hi-4tp.pages.dev
+    network: ws
 proxy-groups:
   - name: 节点选择
     type: select
     proxies:
       - 自动选择
       - ③ 免费池
-      - N01 162.159.138.108
-      - N02 162.159.148.170
-      - N03 172.66.208.95
-      - N04 162.159.152.199
-      - N05 172.66.129.131
-      - N06 104.18.35.147
-      - N07 172.64.159.55
-      - N08 172.64.150.205
-      - N09 172.64.153.140
-      - N10 172.64.159.127
-      - N11 104.18.42.42
-      - N12 104.19.57.225
-      - N13 104.19.46.239
-      - N14 172.64.153.241
-      - N15 104.18.47.208
-      - N16 172.64.153.159
-      - N17 104.16.147.106
-      - N18 104.17.23.230
-      - N19 sub.danfeng.eu.org
-      - N20 172.64.159.185
-      - N21 104.19.35.37
-      - N22 104.19.46.1
-      - N23 172.64.153.236
-      - N24 104.16.245.164
-      - N25 33446.cdn.digitaldashcloud.com
-      - N26 104.16.148.250
-      - N27 162.159.236.124
-      - N28 172.67.154.48
-      - N29 104.19.46.251
-      - N30 104.19.2.43
-      - N31 104.16.205.124
-      - N32 104.19.46.28
-      - N33 172.64.83.34
-      - N34 104.17.136.126
-      - N35 free.fugui.lol
-      - N36 brd.superproxy.io
-      - N37 104.19.57.80
-      - N38 104.16.150.94
-      - N39 31.58.212.76
-      - N40 guangzhou.ednovas.life
-      - N41 104.17.117.107
-      - N42 45.15.179.54
-      - N43 157.22.192.234
-      - N44 176.111.37.5
-      - N45 sclass-c2.catcat321.com
-      - N46 ger10.starmy.store
-      - N47 edge.bookmai.com
-      - N48 121.169.46.116
-      - N49 114.249.211.7
-      - N50 103.88.234.239
-      - N51 172.67.190.164
-      - N52 172.64.145.93
-      - N53 xray-fqer2v7f-workspace-v5kuc1.cloady.io
-      - N54 180.104.39.169
-      - N55 202.50.253.81
-      - N56 123.115.230.109
-      - N57 twmoon1-cdn-route.couldflare-cdn.com
-      - N58 123.121.105.195
-      - N59 114.246.206.158
-      - N60 114.246.194.159
-      - N61 114.246.206.185
-      - N62 111.201.121.67
-      - N63 fan.365747.xyz
-      - N64 fan.596189.xyz
-      - N65 xray-dmr3b3hy-calm-maple-7.cloady.io
-      - N66 fan.226278.xyz
-      - N67 114.246.198.238
-      - N68 153.56.231.178
-      - N69 114.249.220.123
-      - N70 xray-ikmqcro3-rapid-river-6.cloady.io
-      - N71 5.255.113.177
-      - N72 114.246.170.131
-      - N73 114.249.220.219
-      - N74 111.119.162.248
-      - N75 154.26.192.123
-      - N76 111.119.162.248
-      - N77 111.119.162.248
-      - N78 202.50.253.27
-      - N79 114.244.208.65
-      - N80 114.246.193.173
-      - N81 162.4.194.70
-      - N82 111.201.126.87
-      - N83 154.9.249.77
-      - N84 137.184.89.151
-      - N85 107.158.254.10
-      - N86 107.158.254.10
-      - N87 107.158.254.10
-      - N88 149.40.57.134
-      - N89 216.106.178.169
-      - N90 198.98.53.130
-      - N91 38.64.138.135
-      - N92 149.40.57.138
+      - N01 172.64.153.159
+      - N02 sub.danfeng.eu.org
+      - N03 33446.cdn.digitaldashcloud.com
+      - N04 brd.superproxy.io
+      - N05 guangzhou.ednovas.life
+      - N06 45.15.179.54
+      - N07 157.22.192.234
+      - N08 sclass-c2.catcat321.com
+      - N09 ger10.starmy.store
+      - N10 121.169.46.116
+      - N11 103.88.234.239
+      - N12 172.67.190.164
+      - N13 172.64.145.93
+      - N14 xray-fqer2v7f-workspace-v5kuc1.cloady.io
+      - N15 180.104.39.169
+      - N16 202.50.253.81
+      - N17 123.115.230.109
+      - N18 twmoon1-cdn-route.couldflare-cdn.com
+      - N19 114.246.206.158
+      - N20 114.246.206.185
+      - N21 111.201.121.67
+      - N22 fan.365747.xyz
+      - N23 fan.596189.xyz
+      - N24 xray-dmr3b3hy-calm-maple-7.cloady.io
+      - N25 fan.226278.xyz
+      - N26 153.56.231.178
+      - N27 114.249.220.123
+      - N28 xray-ikmqcro3-rapid-river-6.cloady.io
+      - N29 114.246.170.131
+      - N30 111.119.162.248
+      - N31 154.26.192.123
+      - N32 111.119.162.248
+      - N33 111.119.162.248
+      - N34 202.50.253.27
+      - N35 114.246.193.173
+      - N36 162.4.194.70
+      - N37 111.201.126.87
+      - N38 172.66.208.95
+      - N39 172.66.129.131
+      - N40 104.18.35.147
+      - N41 172.64.159.55
+      - N42 172.64.150.205
+      - N43 172.64.153.140
+      - N44 172.64.159.127
+      - N45 104.18.42.42
+      - N46 104.19.57.225
+      - N47 104.18.47.208
   - name: 自动选择
     type: url-test
     url: "https://www.gstatic.com/generate_204"
     interval: 120
     tolerance: 30
     proxies:
-      - N01 162.159.138.108
-      - N02 162.159.148.170
-      - N03 172.66.208.95
-      - N04 162.159.152.199
-      - N05 172.66.129.131
-      - N06 104.18.35.147
-      - N07 172.64.159.55
-      - N08 172.64.150.205
-      - N09 172.64.153.140
-      - N10 172.64.159.127
-      - N11 104.18.42.42
-      - N12 104.19.57.225
-      - N13 104.19.46.239
-      - N14 172.64.153.241
-      - N15 104.18.47.208
-      - N16 172.64.153.159
-      - N17 104.16.147.106
-      - N18 104.17.23.230
-      - N19 sub.danfeng.eu.org
-      - N20 172.64.159.185
-      - N21 104.19.35.37
-      - N22 104.19.46.1
-      - N23 172.64.153.236
-      - N24 104.16.245.164
-      - N25 33446.cdn.digitaldashcloud.com
-      - N26 104.16.148.250
-      - N27 162.159.236.124
-      - N28 172.67.154.48
-      - N29 104.19.46.251
-      - N30 104.19.2.43
-      - N31 104.16.205.124
-      - N32 104.19.46.28
-      - N33 172.64.83.34
-      - N34 104.17.136.126
-      - N35 free.fugui.lol
-      - N37 104.19.57.80
-      - N38 104.16.150.94
-      - N39 31.58.212.76
-      - N40 guangzhou.ednovas.life
-      - N41 104.17.117.107
-      - N42 45.15.179.54
-      - N43 157.22.192.234
-      - N45 sclass-c2.catcat321.com
-      - N46 ger10.starmy.store
-      - N47 edge.bookmai.com
-      - N48 121.169.46.116
-      - N51 172.67.190.164
-      - N52 172.64.145.93
-      - N53 xray-fqer2v7f-workspace-v5kuc1.cloady.io
-      - N55 202.50.253.81
-      - N65 xray-dmr3b3hy-calm-maple-7.cloady.io
-      - N68 153.56.231.178
-      - N70 xray-ikmqcro3-rapid-river-6.cloady.io
-      - N71 5.255.113.177
-      - N78 202.50.253.27
-      - N81 162.4.194.70
-      - N83 154.9.249.77
-      - N84 137.184.89.151
-      - N85 107.158.254.10
-      - N86 107.158.254.10
-      - N87 107.158.254.10
-      - N88 149.40.57.134
-      - N89 216.106.178.169
-      - N90 198.98.53.130
-      - N91 38.64.138.135
-      - N92 149.40.57.138
+      - N01 172.64.153.159
+      - N02 sub.danfeng.eu.org
+      - N03 33446.cdn.digitaldashcloud.com
+      - N05 guangzhou.ednovas.life
+      - N06 45.15.179.54
+      - N07 157.22.192.234
+      - N08 sclass-c2.catcat321.com
+      - N09 ger10.starmy.store
+      - N10 121.169.46.116
+      - N12 172.67.190.164
+      - N13 172.64.145.93
+      - N14 xray-fqer2v7f-workspace-v5kuc1.cloady.io
+      - N16 202.50.253.81
+      - N24 xray-dmr3b3hy-calm-maple-7.cloady.io
+      - N26 153.56.231.178
+      - N28 xray-ikmqcro3-rapid-river-6.cloady.io
+      - N34 202.50.253.27
+      - N36 162.4.194.70
+      - N38 172.66.208.95
+      - N39 172.66.129.131
+      - N40 104.18.35.147
+      - N41 172.64.159.55
+      - N42 172.64.150.205
+      - N43 172.64.153.140
+      - N44 172.64.159.127
+      - N45 104.18.42.42
+      - N46 104.19.57.225
+      - N47 104.18.47.208
   - name: ③ 免费池
     type: fallback
     url: "https://www.gstatic.com/generate_204"
     interval: 600
     proxies:
-      - N01 162.159.138.108
-      - N02 162.159.148.170
-      - N03 172.66.208.95
-      - N04 162.159.152.199
-      - N05 172.66.129.131
-      - N06 104.18.35.147
-      - N07 172.64.159.55
-      - N08 172.64.150.205
-      - N09 172.64.153.140
-      - N10 172.64.159.127
-      - N11 104.18.42.42
-      - N12 104.19.57.225
-      - N13 104.19.46.239
-      - N14 172.64.153.241
-      - N15 104.18.47.208
-      - N16 172.64.153.159
-      - N17 104.16.147.106
-      - N18 104.17.23.230
-      - N19 sub.danfeng.eu.org
-      - N20 172.64.159.185
-      - N21 104.19.35.37
-      - N22 104.19.46.1
-      - N23 172.64.153.236
-      - N24 104.16.245.164
-      - N25 33446.cdn.digitaldashcloud.com
-      - N26 104.16.148.250
-      - N27 162.159.236.124
-      - N28 172.67.154.48
-      - N29 104.19.46.251
-      - N30 104.19.2.43
-      - N31 104.16.205.124
-      - N32 104.19.46.28
-      - N33 172.64.83.34
-      - N34 104.17.136.126
-      - N35 free.fugui.lol
-      - N36 brd.superproxy.io
-      - N37 104.19.57.80
-      - N38 104.16.150.94
-      - N39 31.58.212.76
-      - N40 guangzhou.ednovas.life
-      - N41 104.17.117.107
-      - N42 45.15.179.54
-      - N43 157.22.192.234
-      - N44 176.111.37.5
-      - N45 sclass-c2.catcat321.com
-      - N46 ger10.starmy.store
-      - N47 edge.bookmai.com
-      - N48 121.169.46.116
-      - N49 114.249.211.7
-      - N50 103.88.234.239
-      - N51 172.67.190.164
-      - N52 172.64.145.93
-      - N53 xray-fqer2v7f-workspace-v5kuc1.cloady.io
-      - N54 180.104.39.169
-      - N55 202.50.253.81
-      - N56 123.115.230.109
-      - N57 twmoon1-cdn-route.couldflare-cdn.com
-      - N58 123.121.105.195
-      - N59 114.246.206.158
-      - N60 114.246.194.159
-      - N61 114.246.206.185
-      - N62 111.201.121.67
-      - N63 fan.365747.xyz
-      - N64 fan.596189.xyz
-      - N65 xray-dmr3b3hy-calm-maple-7.cloady.io
-      - N66 fan.226278.xyz
-      - N67 114.246.198.238
-      - N68 153.56.231.178
-      - N69 114.249.220.123
-      - N70 xray-ikmqcro3-rapid-river-6.cloady.io
-      - N71 5.255.113.177
-      - N72 114.246.170.131
-      - N73 114.249.220.219
-      - N74 111.119.162.248
-      - N75 154.26.192.123
-      - N76 111.119.162.248
-      - N77 111.119.162.248
-      - N78 202.50.253.27
-      - N79 114.244.208.65
-      - N80 114.246.193.173
-      - N81 162.4.194.70
-      - N82 111.201.126.87
-      - N83 154.9.249.77
-      - N84 137.184.89.151
-      - N85 107.158.254.10
-      - N86 107.158.254.10
-      - N87 107.158.254.10
-      - N88 149.40.57.134
-      - N89 216.106.178.169
-      - N90 198.98.53.130
-      - N91 38.64.138.135
-      - N92 149.40.57.138
+      - N01 172.64.153.159
+      - N02 sub.danfeng.eu.org
+      - N03 33446.cdn.digitaldashcloud.com
+      - N04 brd.superproxy.io
+      - N05 guangzhou.ednovas.life
+      - N06 45.15.179.54
+      - N07 157.22.192.234
+      - N08 sclass-c2.catcat321.com
+      - N09 ger10.starmy.store
+      - N10 121.169.46.116
+      - N11 103.88.234.239
+      - N12 172.67.190.164
+      - N13 172.64.145.93
+      - N14 xray-fqer2v7f-workspace-v5kuc1.cloady.io
+      - N15 180.104.39.169
+      - N16 202.50.253.81
+      - N17 123.115.230.109
+      - N18 twmoon1-cdn-route.couldflare-cdn.com
+      - N19 114.246.206.158
+      - N20 114.246.206.185
+      - N21 111.201.121.67
+      - N22 fan.365747.xyz
+      - N23 fan.596189.xyz
+      - N24 xray-dmr3b3hy-calm-maple-7.cloady.io
+      - N25 fan.226278.xyz
+      - N26 153.56.231.178
+      - N27 114.249.220.123
+      - N28 xray-ikmqcro3-rapid-river-6.cloady.io
+      - N29 114.246.170.131
+      - N30 111.119.162.248
+      - N31 154.26.192.123
+      - N32 111.119.162.248
+      - N33 111.119.162.248
+      - N34 202.50.253.27
+      - N35 114.246.193.173
+      - N36 162.4.194.70
+      - N37 111.201.126.87
+      - N38 172.66.208.95
+      - N39 172.66.129.131
+      - N40 104.18.35.147
+      - N41 172.64.159.55
+      - N42 172.64.150.205
+      - N43 172.64.153.140
+      - N44 172.64.159.127
+      - N45 104.18.42.42
+      - N46 104.19.57.225
+      - N47 104.18.47.208
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
