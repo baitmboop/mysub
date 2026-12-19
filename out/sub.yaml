@@ -1,5 +1,5 @@
-# nodepool  生成于 2026-12-19 10:02:19 (北京时间)
-# 节点数 232  (自建 0 / 免费额度 0 / 免费池 232)
+# nodepool  生成于 2026-12-19 21:57:00 (北京时间)
+# 节点数 226  (自建 0 / 免费额度 0 / 免费池 226)
 # 节点选择 = select, 下设"自动选择"(url-test, 每 120s 全测一遍, 取延迟最低)
 # 想改成按顺序降级, 在节点选择里切到「③ 免费池」(fallback, 成员相同)
 proxies:
@@ -2152,7 +2152,12 @@ proxies:
     server: 103.186.58.82
     port: 8080
     udp: false
-  - name: N192 212.2.39.52
+  - name: N192 124.128.149.84
+    type: http
+    server: 124.128.149.84
+    port: 8090
+    udp: false
+  - name: N193 212.2.39.52
     type: vless
     server: 212.2.39.52
     port: 443
@@ -2165,7 +2170,7 @@ proxies:
       public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
       short-id: 3c32e1d148f1b29c
     client-fingerprint: chrome
-  - name: N193 173.232.182.15
+  - name: N194 173.232.182.15
     type: vmess
     server: 173.232.182.15
     port: 11371
@@ -2176,7 +2181,7 @@ proxies:
     tls: true
     servername: xmfhlpy.com
     skipCertVerify: true
-  - name: N194 45.43.192.51
+  - name: N195 45.43.192.51
     type: vmess
     server: 45.43.192.51
     port: 11371
@@ -2187,7 +2192,7 @@ proxies:
     tls: true
     servername: xmfhlpy.com
     skipCertVerify: true
-  - name: N195 158.173.6.8
+  - name: N196 158.173.6.8
     type: vmess
     server: 158.173.6.8
     port: 1270
@@ -2198,7 +2203,7 @@ proxies:
     tls: true
     servername: xmfhlpy.com
     skipCertVerify: true
-  - name: N196 104.247.222.15
+  - name: N197 104.247.222.15
     type: vmess
     server: 104.247.222.15
     port: 11371
@@ -2209,7 +2214,7 @@ proxies:
     tls: true
     servername: xmfhlpy.com
     skipCertVerify: true
-  - name: N197 151.242.31.159
+  - name: N198 151.242.31.159
     type: vmess
     server: 151.242.31.159
     port: 11371
@@ -2220,7 +2225,7 @@ proxies:
     tls: true
     servername: xmfhlpy.com
     skipCertVerify: true
-  - name: N198 151.242.31.150
+  - name: N199 151.242.31.150
     type: vmess
     server: 151.242.31.150
     port: 11371
@@ -2231,12 +2236,12 @@ proxies:
     tls: true
     servername: xmfhlpy.com
     skipCertVerify: true
-  - name: N199 114.246.206.158
+  - name: N200 114.246.206.158
     type: http
     server: 114.246.206.158
     port: 8888
     udp: false
-  - name: N200 40.27.216.42
+  - name: N201 40.27.216.42
     type: vmess
     server: 40.27.216.42
     port: 11371
@@ -2247,7 +2252,7 @@ proxies:
     tls: true
     servername: xmfhlpy.com
     skipCertVerify: true
-  - name: N201 158.173.18.8
+  - name: N202 158.173.18.8
     type: vmess
     server: 158.173.18.8
     port: 1270
@@ -2258,17 +2263,17 @@ proxies:
     tls: true
     servername: xmfhlpy.com
     skipCertVerify: true
-  - name: N202 114.246.206.185
+  - name: N203 114.246.206.185
     type: http
     server: 114.246.206.185
     port: 8888
     udp: false
-  - name: N203 218.60.0.214
+  - name: N204 218.60.0.214
     type: http
     server: 218.60.0.214
     port: 80
     udp: false
-  - name: N204 45.88.183.55
+  - name: N205 45.88.183.55
     type: vless
     server: 45.88.183.55
     port: 443
@@ -2281,19 +2286,19 @@ proxies:
       public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
       short-id: 0b7a02ad3ef5b4e3
     client-fingerprint: firefox
-  - name: N205 111.201.121.67
+  - name: N206 111.201.121.67
     type: http
     server: 111.201.121.67
     port: 8888
     udp: false
-  - name: N206 fan.365747.xyz
+  - name: N207 fan.365747.xyz
     type: http
     server: fan.365747.xyz
     port: 443
     udp: false
     tls: true
     skip-cert-verify: true
-  - name: N207 64.204.147.43
+  - name: N208 64.204.147.43
     type: vless
     server: 64.204.147.43
     port: 52014
@@ -2307,21 +2312,21 @@ proxies:
       public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
       short-id: d4b7e8c1a9f2b3e5
     client-fingerprint: random
-  - name: N208 fan.596189.xyz
+  - name: N209 fan.596189.xyz
     type: http
     server: fan.596189.xyz
     port: 443
     udp: false
     tls: true
     skip-cert-verify: true
-  - name: N209 151.242.31.189
+  - name: N210 151.242.31.189
     type: ss
     server: 151.242.31.189
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: N210 xray-dmr3b3hy-calm-maple-7.cloady.io
+  - name: N211 xray-dmr3b3hy-calm-maple-7.cloady.io
     type: vless
     server: xray-dmr3b3hy-calm-maple-7.cloady.io
     port: 443
@@ -2333,19 +2338,19 @@ proxies:
     ws-opts:
       path: /0175469f14317d82
     network: ws
-  - name: N211 fan.226278.xyz
+  - name: N212 fan.226278.xyz
     type: http
     server: fan.226278.xyz
     port: 443
     udp: false
     tls: true
     skip-cert-verify: true
-  - name: N212 160.22.45.78
+  - name: N213 160.22.45.78
     type: http
     server: 160.22.45.78
     port: 8097
     udp: false
-  - name: N213 153.56.231.178
+  - name: N214 153.56.231.178
     type: vless
     server: 153.56.231.178
     port: 443
@@ -2358,17 +2363,17 @@ proxies:
       public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
       short-id: 5d790b096b251cd7
     client-fingerprint: chrome
-  - name: N214 114.249.220.123
+  - name: N215 114.249.220.123
     type: http
     server: 114.249.220.123
     port: 8888
     udp: false
-  - name: N215 201.168.71.162
+  - name: N216 201.168.71.162
     type: http
     server: 201.168.71.162
     port: 999
     udp: false
-  - name: N216 64.204.147.133
+  - name: N217 64.204.147.133
     type: vless
     server: 64.204.147.133
     port: 52014
@@ -2382,7 +2387,7 @@ proxies:
       public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
       short-id: d4b7e8c1a9f2b3e5
     client-fingerprint: random
-  - name: N217 xray-ikmqcro3-rapid-river-6.cloady.io
+  - name: N218 xray-ikmqcro3-rapid-river-6.cloady.io
     type: vless
     server: xray-ikmqcro3-rapid-river-6.cloady.io
     port: 443
@@ -2394,14 +2399,14 @@ proxies:
     ws-opts:
       path: /c54a815e676d9acc
     network: ws
-  - name: N218 151.242.31.135
+  - name: N219 151.242.31.135
     type: ss
     server: 151.242.31.135
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: N219 64.204.147.61
+  - name: N220 64.204.147.61
     type: vless
     server: 64.204.147.61
     port: 52014
@@ -2415,82 +2420,36 @@ proxies:
       public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
       short-id: d4b7e8c1a9f2b3e5
     client-fingerprint: random
-  - name: N220 122.54.166.184
+  - name: N221 122.54.166.184
     type: http
     server: 122.54.166.184
     port: 8082
     udp: false
-  - name: N221 114.246.170.131
+  - name: N222 114.246.170.131
     type: http
     server: 114.246.170.131
     port: 8888
     udp: false
-  - name: N222 119.2.44.152
+  - name: N223 119.2.44.152
     type: http
     server: 119.2.44.152
     port: 8080
     udp: false
-  - name: N223 144.79.181.39
+  - name: N224 144.79.181.39
     type: http
     server: 144.79.181.39
     port: 8090
     udp: false
-  - name: N224 181.39.35.94
+  - name: N225 181.39.35.94
     type: http
     server: 181.39.35.94
     port: 9100
     udp: false
-  - name: N225 111.119.162.248
+  - name: N226 111.119.162.248
     type: http
     server: 111.119.162.248
     port: 10910
     udp: false
-  - name: N226 40.27.216.24
-    type: vmess
-    server: 40.27.216.24
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    udp: true
-    tls: true
-    servername: xmfhlpy.com
-    skipCertVerify: true
-  - name: N227 179.49.115.201
-    type: http
-    server: 179.49.115.201
-    port: 8080
-    udp: false
-  - name: N228 154.26.192.123
-    type: http
-    server: 154.26.192.123
-    port: 10988
-    udp: false
-    username: fQ67Dpe5dU
-    password: gs4BXwT6SW
-  - name: N229 103.157.210.38
-    type: http
-    server: 103.157.210.38
-    port: 8080
-    udp: false
-  - name: N230 109.172.80.158
-    type: http
-    server: 109.172.80.158
-    port: 443
-    udp: false
-  - name: N231 111.119.162.248
-    type: http
-    server: 111.119.162.248
-    port: 10909
-    udp: false
-  - name: N232 fan.240104.xyz
-    type: http
-    server: fan.240104.xyz
-    port: 443
-    udp: false
-    tls: true
-    skip-cert-verify: true
-    sni: fan.240104.xyz
 proxy-groups:
   - name: 节点选择
     type: select
@@ -2688,47 +2647,41 @@ proxy-groups:
       - N189 123.115.230.109
       - N190 twmoon1-cdn-route.couldflare-cdn.com
       - N191 103.186.58.82
-      - N192 212.2.39.52
-      - N193 173.232.182.15
-      - N194 45.43.192.51
-      - N195 158.173.6.8
-      - N196 104.247.222.15
-      - N197 151.242.31.159
-      - N198 151.242.31.150
-      - N199 114.246.206.158
-      - N200 40.27.216.42
-      - N201 158.173.18.8
-      - N202 114.246.206.185
-      - N203 218.60.0.214
-      - N204 45.88.183.55
-      - N205 111.201.121.67
-      - N206 fan.365747.xyz
-      - N207 64.204.147.43
-      - N208 fan.596189.xyz
-      - N209 151.242.31.189
-      - N210 xray-dmr3b3hy-calm-maple-7.cloady.io
-      - N211 fan.226278.xyz
-      - N212 160.22.45.78
-      - N213 153.56.231.178
-      - N214 114.249.220.123
-      - N215 201.168.71.162
-      - N216 64.204.147.133
-      - N217 xray-ikmqcro3-rapid-river-6.cloady.io
-      - N218 151.242.31.135
-      - N219 64.204.147.61
-      - N220 122.54.166.184
-      - N221 114.246.170.131
-      - N222 119.2.44.152
-      - N223 144.79.181.39
-      - N224 181.39.35.94
-      - N225 111.119.162.248
-      - N226 40.27.216.24
-      - N227 179.49.115.201
-      - N228 154.26.192.123
-      - N229 103.157.210.38
-      - N230 109.172.80.158
-      - N231 111.119.162.248
-      - N232 fan.240104.xyz
+      - N192 124.128.149.84
+      - N193 212.2.39.52
+      - N194 173.232.182.15
+      - N195 45.43.192.51
+      - N196 158.173.6.8
+      - N197 104.247.222.15
+      - N198 151.242.31.159
+      - N199 151.242.31.150
+      - N200 114.246.206.158
+      - N201 40.27.216.42
+      - N202 158.173.18.8
+      - N203 114.246.206.185
+      - N204 218.60.0.214
+      - N205 45.88.183.55
+      - N206 111.201.121.67
+      - N207 fan.365747.xyz
+      - N208 64.204.147.43
+      - N209 fan.596189.xyz
+      - N210 151.242.31.189
+      - N211 xray-dmr3b3hy-calm-maple-7.cloady.io
+      - N212 fan.226278.xyz
+      - N213 160.22.45.78
+      - N214 153.56.231.178
+      - N215 114.249.220.123
+      - N216 201.168.71.162
+      - N217 64.204.147.133
+      - N218 xray-ikmqcro3-rapid-river-6.cloady.io
+      - N219 151.242.31.135
+      - N220 64.204.147.61
+      - N221 122.54.166.184
+      - N222 114.246.170.131
+      - N223 119.2.44.152
+      - N224 144.79.181.39
+      - N225 181.39.35.94
+      - N226 111.119.162.248
   - name: 自动选择
     type: url-test
     url: "https://www.gstatic.com/generate_204"
@@ -2914,25 +2867,24 @@ proxy-groups:
       - N186 151.242.31.114
       - N187 108.165.122.252
       - N188 151.242.31.123
-      - N192 212.2.39.52
-      - N193 173.232.182.15
-      - N194 45.43.192.51
-      - N195 158.173.6.8
-      - N196 104.247.222.15
-      - N197 151.242.31.159
-      - N198 151.242.31.150
-      - N200 40.27.216.42
-      - N201 158.173.18.8
-      - N204 45.88.183.55
-      - N207 64.204.147.43
-      - N209 151.242.31.189
-      - N210 xray-dmr3b3hy-calm-maple-7.cloady.io
-      - N213 153.56.231.178
-      - N216 64.204.147.133
-      - N217 xray-ikmqcro3-rapid-river-6.cloady.io
-      - N218 151.242.31.135
-      - N219 64.204.147.61
-      - N226 40.27.216.24
+      - N193 212.2.39.52
+      - N194 173.232.182.15
+      - N195 45.43.192.51
+      - N196 158.173.6.8
+      - N197 104.247.222.15
+      - N198 151.242.31.159
+      - N199 151.242.31.150
+      - N201 40.27.216.42
+      - N202 158.173.18.8
+      - N205 45.88.183.55
+      - N208 64.204.147.43
+      - N210 151.242.31.189
+      - N211 xray-dmr3b3hy-calm-maple-7.cloady.io
+      - N214 153.56.231.178
+      - N217 64.204.147.133
+      - N218 xray-ikmqcro3-rapid-river-6.cloady.io
+      - N219 151.242.31.135
+      - N220 64.204.147.61
   - name: ③ 免费池
     type: fallback
     url: "https://www.gstatic.com/generate_204"
@@ -3129,47 +3081,41 @@ proxy-groups:
       - N189 123.115.230.109
       - N190 twmoon1-cdn-route.couldflare-cdn.com
       - N191 103.186.58.82
-      - N192 212.2.39.52
-      - N193 173.232.182.15
-      - N194 45.43.192.51
-      - N195 158.173.6.8
-      - N196 104.247.222.15
-      - N197 151.242.31.159
-      - N198 151.242.31.150
-      - N199 114.246.206.158
-      - N200 40.27.216.42
-      - N201 158.173.18.8
-      - N202 114.246.206.185
-      - N203 218.60.0.214
-      - N204 45.88.183.55
-      - N205 111.201.121.67
-      - N206 fan.365747.xyz
-      - N207 64.204.147.43
-      - N208 fan.596189.xyz
-      - N209 151.242.31.189
-      - N210 xray-dmr3b3hy-calm-maple-7.cloady.io
-      - N211 fan.226278.xyz
-      - N212 160.22.45.78
-      - N213 153.56.231.178
-      - N214 114.249.220.123
-      - N215 201.168.71.162
-      - N216 64.204.147.133
-      - N217 xray-ikmqcro3-rapid-river-6.cloady.io
-      - N218 151.242.31.135
-      - N219 64.204.147.61
-      - N220 122.54.166.184
-      - N221 114.246.170.131
-      - N222 119.2.44.152
-      - N223 144.79.181.39
-      - N224 181.39.35.94
-      - N225 111.119.162.248
-      - N226 40.27.216.24
-      - N227 179.49.115.201
-      - N228 154.26.192.123
-      - N229 103.157.210.38
-      - N230 109.172.80.158
-      - N231 111.119.162.248
-      - N232 fan.240104.xyz
+      - N192 124.128.149.84
+      - N193 212.2.39.52
+      - N194 173.232.182.15
+      - N195 45.43.192.51
+      - N196 158.173.6.8
+      - N197 104.247.222.15
+      - N198 151.242.31.159
+      - N199 151.242.31.150
+      - N200 114.246.206.158
+      - N201 40.27.216.42
+      - N202 158.173.18.8
+      - N203 114.246.206.185
+      - N204 218.60.0.214
+      - N205 45.88.183.55
+      - N206 111.201.121.67
+      - N207 fan.365747.xyz
+      - N208 64.204.147.43
+      - N209 fan.596189.xyz
+      - N210 151.242.31.189
+      - N211 xray-dmr3b3hy-calm-maple-7.cloady.io
+      - N212 fan.226278.xyz
+      - N213 160.22.45.78
+      - N214 153.56.231.178
+      - N215 114.249.220.123
+      - N216 201.168.71.162
+      - N217 64.204.147.133
+      - N218 xray-ikmqcro3-rapid-river-6.cloady.io
+      - N219 151.242.31.135
+      - N220 64.204.147.61
+      - N221 122.54.166.184
+      - N222 114.246.170.131
+      - N223 119.2.44.152
+      - N224 144.79.181.39
+      - N225 181.39.35.94
+      - N226 111.119.162.248
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
