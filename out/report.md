@@ -1,64 +1,77 @@
 # 节点池日报
 
-- 生成时间: 2026-12-18 23:35:46 (UTC)
-- 国内实测: **3810** 条有效 / 共 11090 条, 最新 2026-12-14 22:45 UTC (4.0 天前)
-- 采集去重: **14920** 个
-- 云端延迟存活: **7283** 个 (本轮送多站点复检的)
-- 免筛放行: **623** 个 (http/socks5 + 国内实测已知, 不送云端复检)
-- 复检通过: **119** 个 (送检 7283)
-- 进候选: **663** 个 (119 复检 + 623 免筛)
+- 生成时间: 2026-12-19 02:02:19 (UTC)
+- 国内实测: **9857** 条有效 / 共 16858 条, 最新 2026-12-18 23:54 UTC (0.1 天前)
+- 采集去重: **15164** 个
+- 云端延迟存活: **7812** 个 (本轮送多站点复检的)
+- 免筛放行: **603** 个 (http/socks5 + 国内实测已知, 不送云端复检)
+- 复检通过: **119** 个 (送检 7812)
+- 进候选: **642** 个 (119 复检 + 603 免筛)
 - 历史池: **300** 个 (含 7 天内可用过的)
-- 最终订阅: **47** 个节点
-- 订阅内可用率: **78.7%** (能传数据 37 / 未测后备 10 / 共 47)
+- 最终订阅: **232** 个节点
+- 订阅内可用率: **100.0%** (能传数据 232 / 未测后备 0 / 共 232)
 
 | # | 协议 | 服务器 | 延迟 | 中国实测 | 速度 | 来源 |
 |---|------|--------|------|----------|------|------|
-| 1 | vless | 172.64.153.159:443 | 1986ms | ✓ 能传数据 | 2503 KB/s | tg:@wxdy666→sub |
-| 2 | vless | sub.danfeng.eu.org:443 | 2155ms | ✓ 能传数据 | 2455 KB/s | tg:@wxdy666→sub |
-| 3 | vless | 33446.cdn.digitaldashcloud.com:2376 | 1096ms | ✓ 能传数据 | 2369 KB/s | tg:@oneclickvpnkeys |
-| 4 | http | brd.superproxy.io:44445 | -ms | ✓ 能传数据 | 2068 KB/s | NoMoreWalls |
-| 5 | vmess | guangzhou.ednovas.life:22222 | 371ms | ✓ 能传数据 | 1841 KB/s | tg:@wxdy666→sub |
-| 6 | vless | 45.15.179.54:443 | 1483ms | ✓ 能传数据 | 1572 KB/s | clashnode |
-| 7 | vless | 157.22.192.234:443 | 4650ms | ✓ 能传数据 | 1258 KB/s | tg:@wxdy666→sub |
-| 8 | trojan | sclass-c2.catcat321.com:20003 | 1268ms | ✓ 能传数据 | 1258 KB/s | NoMoreWalls |
-| 9 | vless | ger10.starmy.store:443 | 754ms | ✓ 能传数据 | 1181 KB/s | tg:@oneclickvpnkeys |
-| 10 | socks5 | 121.169.46.116:1090 | -ms | ✓ 能传数据 | 730 KB/s | go4sharing/arch |
-| 11 | http | 103.88.234.239:40011 | -ms | ✓ 能传数据 | 618 KB/s | extra:raw.githubusercontent.com/http.txt |
-| 12 | vmess | 172.67.190.164:443 | 1778ms | ✓ 能传数据 | 537 KB/s | oneclash |
-| 13 | vmess | 172.64.145.93:443 | 3178ms | ✓ 能传数据 | 526 KB/s | oneclash |
-| 14 | vless | xray-fqer2v7f-workspace-v5kuc1.cloady.io:443 | 4478ms | ✓ 能传数据 | 487 KB/s | clashnode |
-| 15 | http | 180.104.39.169:8081 | -ms | ✓ 能传数据 | 480 KB/s | extra:raw.githubusercontent.com/http.txt |
-| 16 | ss | 202.50.253.81:19999 | 808ms | ✓ 能传数据 | 466 KB/s | NoMoreWalls |
-| 17 | http | 123.115.230.109:8888 | -ms | ✓ 能传数据 | 431 KB/s | extra:raw.githubusercontent.com/http.txt |
-| 18 | http | twmoon1-cdn-route.couldflare-cdn.com:1443 | -ms | ✓ 能传数据 | 430 KB/s | go4sharing/arch |
-| 19 | http | 114.246.206.158:8888 | -ms | ✓ 能传数据 | 380 KB/s | extra:raw.githubusercontent.com/http.txt |
-| 20 | http | 114.246.206.185:8888 | -ms | ✓ 能传数据 | 369 KB/s | extra:raw.githubusercontent.com/http.txt |
-| 21 | http | 111.201.121.67:8888 | -ms | ✓ 能传数据 | 364 KB/s | extra:raw.githubusercontent.com/http.txt |
-| 22 | http | fan.365747.xyz:443 | -ms | ✓ 能传数据 | 358 KB/s | go4sharing/arch |
-| 23 | http | fan.596189.xyz:443 | -ms | ✓ 能传数据 | 341 KB/s | go4sharing/arch |
-| 24 | vless | xray-dmr3b3hy-calm-maple-7.cloady.io:443 | 2465ms | ✓ 能传数据 | 334 KB/s | clashnode |
-| 25 | http | fan.226278.xyz:443 | -ms | ✓ 能传数据 | 333 KB/s | go4sharing/arch |
-| 26 | vless | 153.56.231.178:443 | 1420ms | ✓ 能传数据 | 319 KB/s | tg:@oneclickvpnkeys |
-| 27 | http | 114.249.220.123:8888 | -ms | ✓ 能传数据 | 307 KB/s | extra:raw.githubusercontent.com/http.txt |
-| 28 | vless | xray-ikmqcro3-rapid-river-6.cloady.io:443 | 1616ms | ✓ 能传数据 | 301 KB/s | clashnode |
-| 29 | http | 114.246.170.131:8888 | -ms | ✓ 能传数据 | 272 KB/s | extra:raw.githubusercontent.com/http.txt |
-| 30 | http | 111.119.162.248:10910 | -ms | ✓ 能传数据 | 254 KB/s | extra:raw.githubusercontent.com/http.txt |
-| 31 | http | 154.26.192.123:10988 | 12ms | ✓ 能传数据 | 239 KB/s | go4sharing/arch |
-| 32 | http | 111.119.162.248:10909 | -ms | ✓ 能传数据 | 223 KB/s | extra:raw.githubusercontent.com/http.txt |
-| 33 | http | 111.119.162.248:10924 | -ms | ✓ 能传数据 | 181 KB/s | extra:raw.githubusercontent.com/http.txt |
-| 34 | ss | 202.50.253.27:19999 | 4638ms | ✓ 能传数据 | 176 KB/s | NoMoreWalls |
-| 35 | http | 114.246.193.173:8888 | -ms | ✓ 能传数据 | 127 KB/s | extra:raw.githubusercontent.com/http.txt |
-| 36 | vless | 162.4.194.70:443 | 4265ms | ✓ 能传数据 | 77 KB/s | tg:@wxdy666→sub |
-| 37 | http | 111.201.126.87:8888 | -ms | ✓ 能传数据 | 67 KB/s | extra:raw.githubusercontent.com/http.txt |
-| 38 | vless | 172.66.208.95:2053 | 780ms | 未测 | 2994 KB/s | tg:@freeVPNjd→sub |
-| 39 | vless | 172.66.129.131:8443 | 815ms | 未测 | 2747 KB/s | tg:@wxdy666→sub |
-| 40 | vless | 104.18.35.147:2053 | 418ms | 未测 | 2728 KB/s | tg:@wxdy666→sub |
-| 41 | vless | 172.64.159.55:8443 | 408ms | 未测 | 2683 KB/s | tg:@wxdy666→sub |
-| 42 | vless | 172.64.150.205:2053 | 466ms | 未测 | 2667 KB/s | tg:@freeVPNjd→sub |
-| 43 | vless | 172.64.153.140:2053 | 433ms | 未测 | 2643 KB/s | tg:@wxdy666→sub |
-| 44 | vless | 172.64.159.127:2083 | 491ms | 未测 | 2569 KB/s | tg:@wxdy666→sub |
-| 45 | vless | 104.18.42.42:8443 | 427ms | 未测 | 2568 KB/s | tg:@wxdy666→sub |
-| 46 | vless | 104.19.57.225:8443 | 1078ms | 未测 | 2568 KB/s | tg:@wxdy666→sub |
-| 47 | vless | 104.18.47.208:2053 | 456ms | 未测 | 2528 KB/s | tg:@wxdy666→sub |
+| 1 | vmess | 45.43.206.159:11371 | 700ms | ✓ 能传数据 | 2673 KB/s | tg:@wxdy666→sub |
+| 2 | ss | 151.247.78.72:19999 | 676ms | ✓ 能传数据 | 2650 KB/s | tg:@wxdy666→sub |
+| 3 | vmess | 158.173.140.208:1270 | 743ms | ✓ 能传数据 | 2649 KB/s | tg:@wxdy666→sub |
+| 4 | vmess | 45.43.206.78:11371 | 697ms | ✓ 能传数据 | 2572 KB/s | tg:@wxdy666→sub |
+| 5 | vmess | 45.43.206.132:11371 | 820ms | ✓ 能传数据 | 2542 KB/s | tg:@wxdy666→sub |
+| 6 | vmess | 151.247.78.24:11371 | 823ms | ✓ 能传数据 | 2542 KB/s | tg:@wxdy666→sub |
+| 7 | vless | 217.217.212.7:52014 | 709ms | ✓ 能传数据 | 2503 KB/s | tg:@wxdy666→sub |
+| 8 | vless | 172.64.153.159:443 | 1986ms | ✓ 能传数据 | 2503 KB/s | tg:@wxdy666→sub |
+| 9 | vless | sub.danfeng.eu.org:443 | 2155ms | ✓ 能传数据 | 2455 KB/s | tg:@wxdy666→sub |
+| 10 | vmess | 95.215.201.8:1270 | 784ms | ✓ 能传数据 | 2449 KB/s | tg:@wxdy666→sub |
+| 11 | vmess | 76.9.109.8:1270 | 863ms | ✓ 能传数据 | 2445 KB/s | tg:@wxdy666→sub |
+| 12 | vmess | 173.232.182.159:11371 | 880ms | ✓ 能传数据 | 2427 KB/s | tg:@wxdy666→sub |
+| 13 | vmess | 45.86.49.6:11371 | 693ms | ✓ 能传数据 | 2422 KB/s | tg:@wxdy666→sub |
+| 14 | vmess | 139.64.165.128:1270 | 858ms | ✓ 能传数据 | 2422 KB/s | tg:@wxdy666→sub |
+| 15 | vmess | 76.9.109.6:11371 | 884ms | ✓ 能传数据 | 2420 KB/s | tg:@wxdy666→sub |
+| 16 | vmess | 172.252.128.35:1270 | 809ms | ✓ 能传数据 | 2404 KB/s | tg:@wxdy666→sub |
+| 17 | vmess | 173.232.182.168:11371 | 943ms | ✓ 能传数据 | 2400 KB/s | tg:@wxdy666→sub |
+| 18 | vmess | 173.232.182.96:11371 | 921ms | ✓ 能传数据 | 2382 KB/s | tg:@wxdy666→sub |
+| 19 | vless | 33446.cdn.digitaldashcloud.com:2376 | 1096ms | ✓ 能传数据 | 2369 KB/s | tg:@oneclickvpnkeys |
+| 20 | vmess | 45.43.206.96:11371 | 791ms | ✓ 能传数据 | 2356 KB/s | tg:@wxdy666→sub |
+| 21 | ss | 151.247.78.9:19999 | 748ms | ✓ 能传数据 | 2342 KB/s | tg:@wxdy666→sub |
+| 22 | vmess | 173.232.182.51:11371 | 869ms | ✓ 能传数据 | 2322 KB/s | tg:@wxdy666→sub |
+| 23 | vmess | 107.149.35.17:1270 | 978ms | ✓ 能传数据 | 2319 KB/s | tg:@wxdy666→sub |
+| 24 | vmess | 68.67.199.240:11371 | 1076ms | ✓ 能传数据 | 2305 KB/s | tg:@wxdy666→sub |
+| 25 | vless | 69.10.173.62:8443 | 1302ms | ✓ 能传数据 | 2305 KB/s | tg:@wxdy666→sub |
+| 26 | vmess | 45.43.206.42:11371 | 861ms | ✓ 能传数据 | 2302 KB/s | tg:@wxdy666→sub |
+| 27 | vmess | 173.232.182.132:11371 | 846ms | ✓ 能传数据 | 2299 KB/s | tg:@wxdy666→sub |
+| 28 | vmess | 173.232.182.69:11371 | 869ms | ✓ 能传数据 | 2290 KB/s | tg:@wxdy666→sub |
+| 29 | vless | 64.204.147.52:52014 | 926ms | ✓ 能传数据 | 2288 KB/s | tg:@wxdy666→sub |
+| 30 | vmess | 173.232.182.114:11371 | 934ms | ✓ 能传数据 | 2284 KB/s | tg:@wxdy666→sub |
+| 31 | vmess | 68.67.199.222:11371 | 950ms | ✓ 能传数据 | 2284 KB/s | tg:@wxdy666→sub |
+| 32 | vmess | 45.43.206.69:11371 | 815ms | ✓ 能传数据 | 2278 KB/s | tg:@wxdy666→sub |
+| 33 | vmess | 173.232.182.42:11371 | 855ms | ✓ 能传数据 | 2276 KB/s | tg:@wxdy666→sub |
+| 34 | vmess | 216.122.186.62:1270 | 927ms | ✓ 能传数据 | 2268 KB/s | tg:@wxdy666→sub |
+| 35 | vmess | 173.232.182.60:11371 | 876ms | ✓ 能传数据 | 2266 KB/s | tg:@wxdy666→sub |
+| 36 | vmess | 68.67.199.231:11371 | 957ms | ✓ 能传数据 | 2259 KB/s | tg:@wxdy666→sub |
+| 37 | ss | 151.247.88.54:19999 | 709ms | ✓ 能传数据 | 2251 KB/s | tg:@wxdy666→sub |
+| 38 | vmess | 216.122.186.15:11371 | 970ms | ✓ 能传数据 | 2246 KB/s | tg:@wxdy666→sub |
+| 39 | vmess | 82.110.60.60:11371 | 844ms | ✓ 能传数据 | 2238 KB/s | tg:@wxdy666→sub |
+| 40 | vless | 216.122.186.16:52014 | 1192ms | ✓ 能传数据 | 2236 KB/s | tg:@wxdy666→sub |
+| 41 | vmess | 68.67.199.186:11371 | 955ms | ✓ 能传数据 | 2229 KB/s | tg:@wxdy666→sub |
+| 42 | vmess | 173.232.182.6:11371 | 855ms | ✓ 能传数据 | 2196 KB/s | tg:@wxdy666→sub |
+| 43 | vmess | 68.67.199.42:11371 | 925ms | ✓ 能传数据 | 2188 KB/s | tg:@wxdy666→sub |
+| 44 | vmess | 45.43.206.105:11371 | 834ms | ✓ 能传数据 | 2182 KB/s | tg:@wxdy666→sub |
+| 45 | vless | 64.204.147.187:52014 | 3851ms | ✓ 能传数据 | 2161 KB/s | tg:@wxdy666→sub |
+| 46 | vmess | 158.173.140.8:1270 | 958ms | ✓ 能传数据 | 2150 KB/s | tg:@wxdy666→sub |
+| 47 | vless | 64.204.147.178:52014 | 2345ms | ✓ 能传数据 | 2140 KB/s | tg:@wxdy666→sub |
+| 48 | vmess | 216.122.186.33:11371 | 932ms | ✓ 能传数据 | 2139 KB/s | tg:@wxdy666→sub |
+| 49 | ss | 151.247.88.63:19999 | 667ms | ✓ 能传数据 | 2135 KB/s | tg:@wxdy666→sub |
+| 50 | vmess | 82.110.60.42:11371 | 775ms | ✓ 能传数据 | 2129 KB/s | tg:@wxdy666→sub |
+| 51 | vless | 64.204.147.214:52014 | 959ms | ✓ 能传数据 | 2117 KB/s | tg:@wxdy666→sub |
+| 52 | vmess | 45.43.206.24:11371 | 707ms | ✓ 能传数据 | 2110 KB/s | tg:@wxdy666→sub |
+| 53 | vless | 64.204.147.223:52014 | 951ms | ✓ 能传数据 | 2104 KB/s | tg:@wxdy666→sub |
+| 54 | vless | 64.204.147.79:52014 | 3730ms | ✓ 能传数据 | 2087 KB/s | tg:@wxdy666→sub |
+| 55 | vmess | 69.33.238.33:11371 | 1056ms | ✓ 能传数据 | 2086 KB/s | tg:@wxdy666→sub |
+| 56 | http | brd.superproxy.io:44445 | -ms | ✓ 能传数据 | 2068 KB/s | NoMoreWalls |
+| 57 | vmess | 176.126.194.6:11371 | 1000ms | ✓ 能传数据 | 2065 KB/s | tg:@wxdy666→sub |
+| 58 | vless | 66.163.123.123:52014 | 1241ms | ✓ 能传数据 | 2042 KB/s | tg:@wxdy666→sub |
+| 59 | vmess | 176.126.194.24:11371 | 1272ms | ✓ 能传数据 | 2005 KB/s | tg:@wxdy666→sub |
+| 60 | vless | 64.204.147.160:52014 | 1307ms | ✓ 能传数据 | 1987 KB/s | tg:@wxdy666→sub |
 
 > 排序依据是中国网络实测下载速度; 手机端的 url-test 会在当场再择优一次。
