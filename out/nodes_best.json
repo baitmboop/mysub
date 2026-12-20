@@ -4171,25 +4171,5 @@
   "cn_by": "verify",
   "cn_latency": 1116,
   "cn_speed": 0.4702
- },
- {
-  "proto": "http",
-  "server": "180.104.39.169",
-  "port": 8081,
-  "tls": false,
-  "name": "n14350",
-  "source": "extra:raw.githubusercontent.com/http.txt",
-  "fp": "180.104.39.169:8081:http",
-  "sources": [
-   "extra:raw.githubusercontent.com/http.txt"
-  ],
-  "type": "http",
-  "latency": null,
-  "jitter": null,
-  "score": 0.0,
-  "speed": 0.0,
-  "cn_ok": 1,
-  "cn_by": "verify",
-  "cn_speed": 0.4683
  }
 ]
