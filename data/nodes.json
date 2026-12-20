@@ -13649,6 +13649,19 @@
  },
  {
   "proto": "ss",
+  "server": "1.1.1.1",
+  "port": 1080,
+  "cipher": "chacha20-ietf-poly1305",
+  "password": "989GoftrDH184FiidCikI8g_",
+  "name": "filembad-37",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "6b7944bcbd85394d",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "ss",
   "server": "100.26.47.172",
   "port": 443,
   "name": "美国 - Ashburn - 8",
@@ -20221,6 +20234,19 @@
   "fp": "535e24c639588266",
   "sources": [
    "go4sharing/arch"
+  ]
+ },
+ {
+  "proto": "ss",
+  "server": "13.135.128.55",
+  "port": 443,
+  "cipher": "2022-blake3-chacha20-poly1305",
+  "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=",
+  "name": "filembad-21",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "3638770c927e0a21",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -65329,7 +65355,8 @@
   "fp": "8a5f90fabddfb57d",
   "sources": [
    "clashnode",
-   "tg:@wxdy666→sub"
+   "tg:@wxdy666→sub",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -69485,7 +69512,8 @@
   "sources": [
    "mahdibland",
    "xinshoucun",
-   "clashnode"
+   "clashnode",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -70946,6 +70974,19 @@
   "fp": "cd4d6796980b80f8",
   "sources": [
    "go4sharing/arch"
+  ]
+ },
+ {
+  "proto": "ss",
+  "server": "95.182.87.221",
+  "port": 8080,
+  "cipher": "xchacha20-ietf-poly1305",
+  "password": "nt8umqmbesrpb60r",
+  "name": "filembad-110",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "840523d0bf57f8a8",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -99044,6 +99085,28 @@
  },
  {
   "proto": "vless",
+  "server": "109.70.74.153",
+  "port": 5050,
+  "uuid": "cfdb691b-f0cc-4d95-8d79-d78966436ec9",
+  "tls": false,
+  "sni": "",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "",
+  "reality": false,
+  "name": "filembad-419",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "9221addcb6cee7ee",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "112.168.91.60",
   "port": 18888,
   "uuid": "f775978b-6e22-41a8-ae5e-5f9779e6745f",
@@ -99182,6 +99245,28 @@
   "fp": "052eba07ed551f14",
   "sources": [
    "clashnode"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "129.101.109.102",
+  "port": 443,
+  "uuid": "55d94e9d-f4d7-4aa7-a5c5-3119df1f5bf8",
+  "tls": true,
+  "sni": "inlet.gerqix.online",
+  "network": "xhttp",
+  "path": "/api/de4/preview/",
+  "host": "inlet.gerqix.online",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "firefox",
+  "reality": false,
+  "name": "canfingV2rayNG-224",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "6fba56fe6901ca8f",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -99631,7 +99716,8 @@
   "source": "tg:@byxiaoxi→blog",
   "fp": "566ac73a037d3c5c",
   "sources": [
-   "tg:@byxiaoxi→blog"
+   "tg:@byxiaoxi→blog",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -101908,6 +101994,28 @@
   "fp": "138b6478c0a22fcb",
   "sources": [
    "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "142.214.215.218",
+  "port": 52014,
+  "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+  "tls": true,
+  "sni": "cloudflare.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+  "sid": "d4b7e8c1a9f2b3e5",
+  "utls": "",
+  "reality": true,
+  "name": "🧭72@oneclickvpnkeys",
+  "source": "tg:@oneclickvpnkeys",
+  "fp": "b80d4f5dbc53e5e8",
+  "sources": [
+   "tg:@oneclickvpnkeys"
   ]
  },
  {
@@ -122609,7 +122717,8 @@
   "fp": "78ef7e2b13b504fe",
   "sources": [
    "tg:@wxdy666→sub",
-   "tg:@oneclickvpnkeys"
+   "tg:@oneclickvpnkeys",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -123152,7 +123261,8 @@
   "source": "tg:@oneclickvpnkeys",
   "fp": "22e2f3561763c8a9",
   "sources": [
-   "tg:@oneclickvpnkeys"
+   "tg:@oneclickvpnkeys",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -123820,7 +123930,8 @@
   "fp": "0c8ea6076b08d442",
   "sources": [
    "ermaozi",
-   "tg:@wxdy666→sub"
+   "tg:@wxdy666→sub",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -126405,6 +126516,28 @@
   "fp": "fa98cda51621cf87",
   "sources": [
    "clashnode"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "188.130.139.13",
+  "port": 8506,
+  "uuid": "878df5a3-3743-433b-b8cf-8120fc62000b",
+  "tls": true,
+  "sni": "figuno.karzino-connected.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "",
+  "sid": "",
+  "utls": "firefox",
+  "reality": false,
+  "name": "🧭62@oneclickvpnkeys",
+  "source": "tg:@oneclickvpnkeys",
+  "fp": "d1f2446b07cc31fe",
+  "sources": [
+   "tg:@oneclickvpnkeys"
   ]
  },
  {
@@ -132565,6 +132698,28 @@
   "fp": "a485b9e8e4c7f98b",
   "sources": [
    "tg:@byxiaoxi→blog"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "3642abt.pl4.hopnode.icu",
+  "port": 443,
+  "uuid": "2572194e-39b2-4c45-a0a5-a29d3fb4c722",
+  "tls": true,
+  "sni": "3642abt.pl4.hopnode.icu",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "oazeMWo_lIaz0vLo2S6it1rBCangfIW6Rw3c3O-LAAo",
+  "sid": "1fd40b10222db7e5",
+  "utls": "firefox",
+  "reality": true,
+  "name": "canfingV2rayNG-177",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "78ffa2193eb6a15b",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -152490,7 +152645,8 @@
   "fp": "0b566ec2f28fc42a",
   "sources": [
    "NoMoreWalls",
-   "tg:@wxdy666→sub"
+   "tg:@wxdy666→sub",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -153354,7 +153510,8 @@
   "source": "tg:@wxdy666→sub",
   "fp": "281b49fb9f604d9a",
   "sources": [
-   "tg:@wxdy666→sub"
+   "tg:@wxdy666→sub",
+   "tg:@oneclickvpnkeys"
   ]
  },
  {
@@ -154507,7 +154664,8 @@
   "source": "tg:@wxdy666→sub",
   "fp": "b15d829337f66b5a",
   "sources": [
-   "tg:@wxdy666→sub"
+   "tg:@wxdy666→sub",
+   "tg:@oneclickvpnkeys"
   ]
  },
  {
@@ -156476,6 +156634,28 @@
   "fp": "0dc25040e549dbcb",
   "sources": [
    "clashnode"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "dl.bluemusic.us.ci",
+  "port": 443,
+  "uuid": "d949a1bf-9fd3-4e72-9a4f-50db2d1bade8",
+  "tls": true,
+  "sni": "dl.bluenetdm.dpdns.org",
+  "network": "ws",
+  "path": "/interviews/472306-iran-phone-registry-fee-adjustment/",
+  "host": "dl.bluenetdm.dpdns.org",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "canfingV2rayNG-430",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "c6901df66d441853",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -159065,7 +159245,8 @@
   "utls": "chrome",
   "fp": "3758911f1a25202a",
   "sources": [
-   "clashnode"
+   "clashnode",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -188928,7 +189109,8 @@
    "go4sharing/sub",
    "go4sharing/arch",
    "clashnode",
-   "tg:@wxdy666→sub"
+   "tg:@wxdy666→sub",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -218861,7 +219043,8 @@
   "fp": "615985ff6ab5213c",
   "sources": [
    "clashnode",
-   "tg:@wxdy666→sub"
+   "tg:@wxdy666→sub",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
