@@ -1,5 +1,5 @@
-# nodepool  生成于 2026-12-21 02:19:20 (北京时间)
-# 节点数 179  (自建 0 / 免费额度 0 / 免费池 179)
+# nodepool  生成于 2026-12-21 09:56:06 (北京时间)
+# 节点数 178  (自建 0 / 免费额度 0 / 免费池 178)
 # 节点选择 = select, 下设"自动选择"(url-test, 每 120s 全测一遍, 取延迟最低)
 # 想改成按顺序降级, 在节点选择里切到「③ 免费池」(fallback, 成员相同)
 proxies:
@@ -2035,17 +2035,6 @@ proxies:
     tls: true
     servername: xmfhlpy.com
     skipCertVerify: true
-  - name: N179 40.27.216.69
-    type: vmess
-    server: 40.27.216.69
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    udp: true
-    tls: true
-    servername: xmfhlpy.com
-    skipCertVerify: true
 proxy-groups:
   - name: 节点选择
     type: select
@@ -2230,7 +2219,6 @@ proxy-groups:
       - N176 45.43.192.42
       - N177 xray-fqer2v7f-workspace-v5kuc1.cloady.io
       - N178 151.242.31.96
-      - N179 40.27.216.69
   - name: 自动选择
     type: url-test
     url: "https://www.gstatic.com/generate_204"
@@ -2408,7 +2396,6 @@ proxy-groups:
       - N176 45.43.192.42
       - N177 xray-fqer2v7f-workspace-v5kuc1.cloady.io
       - N178 151.242.31.96
-      - N179 40.27.216.69
   - name: ③ 免费池
     type: fallback
     url: "https://www.gstatic.com/generate_204"
@@ -2592,7 +2579,6 @@ proxy-groups:
       - N176 45.43.192.42
       - N177 xray-fqer2v7f-workspace-v5kuc1.cloady.io
       - N178 151.242.31.96
-      - N179 40.27.216.69
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
