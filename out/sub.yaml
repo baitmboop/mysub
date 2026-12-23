@@ -1,5 +1,5 @@
-# nodepool  生成于 2026-12-23 11:10:20 (北京时间)
-# 节点数 168  (自建 0 / 免费额度 0 / 免费池 168)
+# nodepool  生成于 2026-12-23 20:06:17 (北京时间)
+# 节点数 167  (自建 0 / 免费额度 0 / 免费池 167)
 # 节点选择 = select, 下设"自动选择"(url-test, 每 120s 全测一遍, 取延迟最低)
 # 想改成按顺序降级, 在节点选择里切到「③ 免费池」(fallback, 成员相同)
 proxies:
@@ -1896,17 +1896,6 @@ proxies:
       public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
       short-id: eb3f70d5c2adb308
     client-fingerprint: firefox
-  - name: N168 158.173.6.208
-    type: vmess
-    server: 158.173.6.208
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    udp: true
-    tls: true
-    servername: xmfhlpy.com
-    skipCertVerify: true
 proxy-groups:
   - name: 节点选择
     type: select
@@ -2080,7 +2069,6 @@ proxy-groups:
       - N165 201.165.162.194
       - N166 172.67.190.164
       - N167 151.245.213.121
-      - N168 158.173.6.208
   - name: 自动选择
     type: url-test
     url: "https://www.gstatic.com/generate_204"
@@ -2246,7 +2234,6 @@ proxy-groups:
       - N164 151.242.31.33
       - N166 172.67.190.164
       - N167 151.245.213.121
-      - N168 158.173.6.208
   - name: ③ 免费池
     type: fallback
     url: "https://www.gstatic.com/generate_204"
@@ -2419,7 +2406,6 @@ proxy-groups:
       - N165 201.165.162.194
       - N166 172.67.190.164
       - N167 151.245.213.121
-      - N168 158.173.6.208
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
