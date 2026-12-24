@@ -76,7 +76,7 @@
   "sid": "39f91686f6377b",
   "utls": "chrome",
   "reality": true,
-  "name": "n8835",
+  "name": "n10654",
   "source": "tg:@byxiaoxi→blog",
   "fp": "87191.sdwan.digitaldashcloud.com:50175:vless",
   "sources": [
@@ -456,7 +456,7 @@
   "sid": "9da3779ceafd",
   "utls": "chrome",
   "reality": true,
-  "name": "n8853",
+  "name": "n10672",
   "source": "tg:@byxiaoxi→blog",
   "fp": "08027.sdwan.digitaldashcloud.com:5457:vless",
   "sources": [
@@ -1301,7 +1301,7 @@
   "server": "brd.superproxy.io",
   "port": 44445,
   "tls": true,
-  "name": "n8895",
+  "name": "n10714",
   "source": "NoMoreWalls",
   "username": "brd-customer-hl_4f3e0f76-zone-isp_proxy1-ip-31.204.16.90",
   "password": "wxm83mqupmpl",
@@ -1723,7 +1723,7 @@
   "network": "tcp",
   "path": "",
   "host": "",
-  "name": "n8923",
+  "name": "n10742",
   "source": "tg:@wxdy666→sub",
   "fp": "guangzhou.ednovas.life:22222:vmess",
   "sources": [
@@ -2533,7 +2533,7 @@
   "proto": "http",
   "server": "fireside.bringyour.com",
   "port": 7167,
-  "name": "n8971",
+  "name": "n10786",
   "source": "clashnode",
   "username": "06H2R4OOLSHOVDSV8Q3LSCK4JBG6IKB7P6220JTVLMP9N7JQ4JHIBORMCG",
   "password": "x",
@@ -3189,7 +3189,7 @@
   "server": "78.24.221.106",
   "port": 3128,
   "tls": false,
-  "name": "n9005",
+  "name": "n10818",
   "source": "extra:raw.githubusercontent.com/http.txt",
   "fp": "78.24.221.106:3128:http",
   "sources": [
@@ -3879,7 +3879,7 @@
   "server": "201.165.162.194",
   "port": 999,
   "tls": false,
-  "name": "n9023",
+  "name": "n10850",
   "source": "extra:raw.githubusercontent.com/http.txt",
   "fp": "201.165.162.194:999:http",
   "sources": [
@@ -3923,30 +3923,5 @@
   "cn_by": "verify",
   "cn_latency": 1778,
   "cn_speed": 0.524
- },
- {
-  "proto": "vless",
-  "server": "151.245.213.121",
-  "port": 443,
-  "name": "🇳🇱 NL-Amsterdam-vless_reality@club77999x",
-  "source": "tg:@wxdy666→sub",
-  "uuid": "e9a26cdb-9557-4575-971b-49ce16f905ac",
-  "tls": true,
-  "sni": "anytype.io",
-  "network": "tcp",
-  "flow": "xtls-rprx-vision",
-  "utls": "firefox",
-  "reality": true,
-  "pbk": "1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A",
-  "sid": "eb3f70d5c2adb308",
-  "fp": "151.245.213.121:443:vless",
-  "sources": [
-   "tg:@wxdy666→sub"
-  ],
-  "type": "vless",
-  "cn_ok": 1,
-  "cn_by": "verify",
-  "cn_latency": 1134,
-  "cn_speed": 0.5206
  }
 ]

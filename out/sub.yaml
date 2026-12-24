@@ -1,5 +1,5 @@
-# nodepool  生成于 2026-12-24 03:55:40 (北京时间)
-# 节点数 167  (自建 0 / 免费额度 0 / 免费池 167)
+# nodepool  生成于 2026-12-24 08:10:26 (北京时间)
+# 节点数 166  (自建 0 / 免费额度 0 / 免费池 166)
 # 节点选择 = select, 下设"自动选择"(url-test, 每 120s 全测一遍, 取延迟最低)
 # 想改成按顺序降级, 在节点选择里切到「③ 免费池」(fallback, 成员相同)
 proxies:
@@ -1882,20 +1882,6 @@ proxies:
       headers:
         Host: guanwang.awsno.com
     network: ws
-  - name: N167 151.245.213.121
-    type: vless
-    server: 151.245.213.121
-    port: 443
-    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-    udp: true
-    skipCertVerify: true
-    flow: xtls-rprx-vision
-    tls: true
-    servername: anytype.io
-    reality-opts:
-      public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-      short-id: eb3f70d5c2adb308
-    client-fingerprint: firefox
 proxy-groups:
   - name: 节点选择
     type: select
@@ -2068,7 +2054,6 @@ proxy-groups:
       - N164 151.242.31.33
       - N165 201.165.162.194
       - N166 172.67.190.164
-      - N167 151.245.213.121
   - name: 自动选择
     type: url-test
     url: "https://www.gstatic.com/generate_204"
@@ -2233,7 +2218,6 @@ proxy-groups:
       - N163 151.242.31.168
       - N164 151.242.31.33
       - N166 172.67.190.164
-      - N167 151.245.213.121
   - name: ③ 免费池
     type: fallback
     url: "https://www.gstatic.com/generate_204"
@@ -2405,7 +2389,6 @@ proxy-groups:
       - N164 151.242.31.33
       - N165 201.165.162.194
       - N166 172.67.190.164
-      - N167 151.245.213.121
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
