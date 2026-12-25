@@ -1,5 +1,5 @@
-# nodepool  生成于 2026-12-26 03:40:46 (北京时间)
-# 节点数 166  (自建 0 / 免费额度 0 / 免费池 166)
+# nodepool  生成于 2026-12-26 07:53:00 (北京时间)
+# 节点数 165  (自建 0 / 免费额度 0 / 免费池 165)
 # 节点选择 = select, 下设"自动选择"(url-test, 每 120s 全测一遍, 取延迟最低)
 # 想改成按顺序降级, 在节点选择里切到「③ 免费池」(fallback, 成员相同)
 proxies:
@@ -1866,22 +1866,6 @@ proxies:
     server: 201.165.162.194
     port: 999
     udp: false
-  - name: N166 172.67.190.164
-    type: vmess
-    server: 172.67.190.164
-    port: 443
-    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-    alterId: 0
-    cipher: auto
-    udp: true
-    tls: true
-    servername: guanwang.awsno.com
-    skipCertVerify: true
-    ws-opts:
-      path: /hls/cctv5phd.m3u8
-      headers:
-        Host: guanwang.awsno.com
-    network: ws
 proxy-groups:
   - name: 节点选择
     type: select
@@ -2053,7 +2037,6 @@ proxy-groups:
       - N163 151.242.31.168
       - N164 151.242.31.33
       - N165 201.165.162.194
-      - N166 172.67.190.164
   - name: 自动选择
     type: url-test
     url: "https://www.gstatic.com/generate_204"
@@ -2217,7 +2200,6 @@ proxy-groups:
       - N162 158.173.16.208
       - N163 151.242.31.168
       - N164 151.242.31.33
-      - N166 172.67.190.164
   - name: ③ 免费池
     type: fallback
     url: "https://www.gstatic.com/generate_204"
@@ -2388,7 +2370,6 @@ proxy-groups:
       - N163 151.242.31.168
       - N164 151.242.31.33
       - N165 201.165.162.194
-      - N166 172.67.190.164
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
