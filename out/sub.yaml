@@ -1,5 +1,5 @@
-# nodepool  生成于 2026-12-26 10:53:06 (北京时间)
-# 节点数 162  (自建 0 / 免费额度 0 / 免费池 162)
+# nodepool  生成于 2026-12-26 19:33:46 (北京时间)
+# 节点数 167  (自建 0 / 免费额度 0 / 免费池 167)
 # 节点选择 = select, 下设"自动选择"(url-test, 每 120s 全测一遍, 取延迟最低)
 # 想改成按顺序降级, 在节点选择里切到「③ 免费池」(fallback, 成员相同)
 proxies:
@@ -1468,7 +1468,12 @@ proxies:
     server: 138.252.181.109
     port: 3128
     udp: false
-  - name: N132 40.27.216.69
+  - name: N132 185.146.138.159
+    type: http
+    server: 185.146.138.159
+    port: 8080
+    udp: false
+  - name: N133 40.27.216.69
     type: vmess
     server: 40.27.216.69
     port: 11371
@@ -1479,7 +1484,7 @@ proxies:
     tls: true
     servername: 40.27.216.69
     skipCertVerify: true
-  - name: N133 45.43.192.15
+  - name: N134 45.43.192.15
     type: vmess
     server: 45.43.192.15
     port: 11371
@@ -1487,17 +1492,17 @@ proxies:
     alterId: 0
     cipher: auto
     udp: true
-  - name: N134 153.72.71.133
+  - name: N135 153.72.71.133
     type: http
     server: 153.72.71.133
     port: 8081
     udp: false
-  - name: N135 123.115.236.116
+  - name: N136 123.115.236.116
     type: http
     server: 123.115.236.116
     port: 8888
     udp: false
-  - name: N136 twmoon1-cdn-route.couldflare-cdn.com
+  - name: N137 twmoon1-cdn-route.couldflare-cdn.com
     type: http
     server: twmoon1-cdn-route.couldflare-cdn.com
     port: 1443
@@ -1506,7 +1511,12 @@ proxies:
     password: mrwdfNTD8M79LCukCieldrqZWqs=
     tls: true
     skip-cert-verify: true
-  - name: N137 212.2.39.52
+  - name: N138 103.186.58.82
+    type: http
+    server: 103.186.58.82
+    port: 8080
+    udp: false
+  - name: N139 212.2.39.52
     type: vless
     server: 212.2.39.52
     port: 443
@@ -1515,7 +1525,7 @@ proxies:
     skipCertVerify: true
     tls: true
     servername: 8d3887t.nl25.h1clayd.shop
-  - name: N138 104.247.222.15
+  - name: N140 104.247.222.15
     type: vmess
     server: 104.247.222.15
     port: 11371
@@ -1523,12 +1533,12 @@ proxies:
     alterId: 0
     cipher: auto
     udp: true
-  - name: N139 195.154.176.34
+  - name: N141 195.154.176.34
     type: http
     server: 195.154.176.34
     port: 3128
     udp: false
-  - name: N140 158.173.18.8
+  - name: N142 158.173.18.8
     type: vmess
     server: 158.173.18.8
     port: 1270
@@ -1536,7 +1546,7 @@ proxies:
     alterId: 0
     cipher: auto
     udp: true
-  - name: N141 45.88.183.55
+  - name: N143 45.88.183.55
     type: vless
     server: 45.88.183.55
     port: 443
@@ -1549,39 +1559,49 @@ proxies:
       public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
       short-id: 0b7a02ad3ef5b4e3
     client-fingerprint: firefox
-  - name: N142 fan.596189.xyz
+  - name: N144 fan.596189.xyz
     type: http
     server: fan.596189.xyz
     port: 443
     udp: false
     tls: true
     skip-cert-verify: true
-  - name: N143 103.179.252.137
+  - name: N145 111.199.234.107
+    type: http
+    server: 111.199.234.107
+    port: 9000
+    udp: false
+  - name: N146 103.179.252.137
     type: http
     server: 103.179.252.137
     port: 8181
     udp: false
-  - name: N144 200.62.244.92
+  - name: N147 200.62.244.92
     type: http
     server: 200.62.244.92
     port: 999
     udp: false
-  - name: N145 38.211.24.89
+  - name: N148 38.211.24.89
     type: http
     server: 38.211.24.89
     port: 7777
     udp: false
-  - name: N146 37.230.57.130
+  - name: N149 37.230.57.130
     type: http
     server: 37.230.57.130
     port: 999
     udp: false
-  - name: N147 210.176.114.190
+  - name: N150 8.243.69.144
+    type: http
+    server: 8.243.69.144
+    port: 999
+    udp: false
+  - name: N151 210.176.114.190
     type: http
     server: 210.176.114.190
     port: 8080
     udp: false
-  - name: N148 120.48.133.162
+  - name: N152 120.48.133.162
     type: vmess
     server: 120.48.133.162
     port: 10086
@@ -1592,41 +1612,46 @@ proxies:
     ws-opts:
       path: /
     network: ws
-  - name: N149 49.213.59.106
+  - name: N153 45.177.16.134
+    type: http
+    server: 45.177.16.134
+    port: 999
+    udp: false
+  - name: N154 49.213.59.106
     type: http
     server: 49.213.59.106
     port: 8082
     udp: false
-  - name: N150 103.227.186.254
+  - name: N155 103.227.186.254
     type: http
     server: 103.227.186.254
     port: 6080
     udp: false
-  - name: N151 210.87.93.42
+  - name: N156 210.87.93.42
     type: http
     server: 210.87.93.42
     port: 8899
     udp: false
-  - name: N152 151.158.133.161
+  - name: N157 151.158.133.161
     type: http
     server: 151.158.133.161
     port: 8080
     udp: false
-  - name: N153 138.199.35.195
+  - name: N158 138.199.35.195
     type: http
     server: 138.199.35.195
     port: 9002
     udp: false
     tls: true
     skip-cert-verify: true
-  - name: N154 138.199.35.196
+  - name: N159 138.199.35.196
     type: http
     server: 138.199.35.196
     port: 9002
     udp: false
     tls: true
     skip-cert-verify: true
-  - name: N155 138.199.35.197
+  - name: N160 138.199.35.197
     type: http
     server: 138.199.35.197
     port: 9002
@@ -1635,21 +1660,16 @@ proxies:
     password: None
     tls: true
     skip-cert-verify: true
-  - name: N156 138.199.35.198
+  - name: N161 138.199.35.198
     type: http
     server: 138.199.35.198
     port: 9002
     udp: false
+    username: null
+    password: null
     tls: true
     skip-cert-verify: true
-  - name: N157 138.199.35.199
-    type: http
-    server: 138.199.35.199
-    port: 9002
-    udp: false
-    tls: true
-    skip-cert-verify: true
-  - name: N158 138.199.35.200
+  - name: N162 138.199.35.200
     type: http
     server: 138.199.35.200
     port: 9002
@@ -1658,7 +1678,7 @@ proxies:
     password: null
     tls: true
     skip-cert-verify: true
-  - name: N159 138.199.35.201
+  - name: N163 138.199.35.201
     type: http
     server: 138.199.35.201
     port: 9002
@@ -1667,27 +1687,34 @@ proxies:
     password: None
     tls: true
     skip-cert-verify: true
-  - name: N160 138.199.35.202
+  - name: N164 138.199.35.202
     type: http
     server: 138.199.35.202
     port: 9002
     udp: false
     tls: true
     skip-cert-verify: true
-  - name: N161 138.199.35.205
+  - name: N165 138.199.35.205
     type: http
     server: 138.199.35.205
     port: 9002
     udp: false
     tls: true
     skip-cert-verify: true
-  - name: N162 138.199.35.206
+  - name: N166 138.199.35.206
     type: http
     server: 138.199.35.206
     port: 9002
     udp: false
     username: null
     password: null
+    tls: true
+    skip-cert-verify: true
+  - name: N167 138.199.35.207
+    type: http
+    server: 138.199.35.207
+    port: 9002
+    udp: false
     tls: true
     skip-cert-verify: true
 proxy-groups:
@@ -1827,37 +1854,42 @@ proxy-groups:
       - N129 172.64.145.93
       - N130 153.72.224.160
       - N131 138.252.181.109
-      - N132 40.27.216.69
-      - N133 45.43.192.15
-      - N134 153.72.71.133
-      - N135 123.115.236.116
-      - N136 twmoon1-cdn-route.couldflare-cdn.com
-      - N137 212.2.39.52
-      - N138 104.247.222.15
-      - N139 195.154.176.34
-      - N140 158.173.18.8
-      - N141 45.88.183.55
-      - N142 fan.596189.xyz
-      - N143 103.179.252.137
-      - N144 200.62.244.92
-      - N145 38.211.24.89
-      - N146 37.230.57.130
-      - N147 210.176.114.190
-      - N148 120.48.133.162
-      - N149 49.213.59.106
-      - N150 103.227.186.254
-      - N151 210.87.93.42
-      - N152 151.158.133.161
-      - N153 138.199.35.195
-      - N154 138.199.35.196
-      - N155 138.199.35.197
-      - N156 138.199.35.198
-      - N157 138.199.35.199
-      - N158 138.199.35.200
-      - N159 138.199.35.201
-      - N160 138.199.35.202
-      - N161 138.199.35.205
-      - N162 138.199.35.206
+      - N132 185.146.138.159
+      - N133 40.27.216.69
+      - N134 45.43.192.15
+      - N135 153.72.71.133
+      - N136 123.115.236.116
+      - N137 twmoon1-cdn-route.couldflare-cdn.com
+      - N138 103.186.58.82
+      - N139 212.2.39.52
+      - N140 104.247.222.15
+      - N141 195.154.176.34
+      - N142 158.173.18.8
+      - N143 45.88.183.55
+      - N144 fan.596189.xyz
+      - N145 111.199.234.107
+      - N146 103.179.252.137
+      - N147 200.62.244.92
+      - N148 38.211.24.89
+      - N149 37.230.57.130
+      - N150 8.243.69.144
+      - N151 210.176.114.190
+      - N152 120.48.133.162
+      - N153 45.177.16.134
+      - N154 49.213.59.106
+      - N155 103.227.186.254
+      - N156 210.87.93.42
+      - N157 151.158.133.161
+      - N158 138.199.35.195
+      - N159 138.199.35.196
+      - N160 138.199.35.197
+      - N161 138.199.35.198
+      - N162 138.199.35.200
+      - N163 138.199.35.201
+      - N164 138.199.35.202
+      - N165 138.199.35.205
+      - N166 138.199.35.206
+      - N167 138.199.35.207
   - name: 自动选择
     type: url-test
     url: "https://www.gstatic.com/generate_204"
@@ -1988,13 +2020,13 @@ proxy-groups:
       - N127 158.173.16.208
       - N128 151.245.213.121
       - N129 172.64.145.93
-      - N132 40.27.216.69
-      - N133 45.43.192.15
-      - N137 212.2.39.52
-      - N138 104.247.222.15
-      - N140 158.173.18.8
-      - N141 45.88.183.55
-      - N148 120.48.133.162
+      - N133 40.27.216.69
+      - N134 45.43.192.15
+      - N139 212.2.39.52
+      - N140 104.247.222.15
+      - N142 158.173.18.8
+      - N143 45.88.183.55
+      - N152 120.48.133.162
   - name: ③ 免费池
     type: fallback
     url: "https://www.gstatic.com/generate_204"
@@ -2131,37 +2163,42 @@ proxy-groups:
       - N129 172.64.145.93
       - N130 153.72.224.160
       - N131 138.252.181.109
-      - N132 40.27.216.69
-      - N133 45.43.192.15
-      - N134 153.72.71.133
-      - N135 123.115.236.116
-      - N136 twmoon1-cdn-route.couldflare-cdn.com
-      - N137 212.2.39.52
-      - N138 104.247.222.15
-      - N139 195.154.176.34
-      - N140 158.173.18.8
-      - N141 45.88.183.55
-      - N142 fan.596189.xyz
-      - N143 103.179.252.137
-      - N144 200.62.244.92
-      - N145 38.211.24.89
-      - N146 37.230.57.130
-      - N147 210.176.114.190
-      - N148 120.48.133.162
-      - N149 49.213.59.106
-      - N150 103.227.186.254
-      - N151 210.87.93.42
-      - N152 151.158.133.161
-      - N153 138.199.35.195
-      - N154 138.199.35.196
-      - N155 138.199.35.197
-      - N156 138.199.35.198
-      - N157 138.199.35.199
-      - N158 138.199.35.200
-      - N159 138.199.35.201
-      - N160 138.199.35.202
-      - N161 138.199.35.205
-      - N162 138.199.35.206
+      - N132 185.146.138.159
+      - N133 40.27.216.69
+      - N134 45.43.192.15
+      - N135 153.72.71.133
+      - N136 123.115.236.116
+      - N137 twmoon1-cdn-route.couldflare-cdn.com
+      - N138 103.186.58.82
+      - N139 212.2.39.52
+      - N140 104.247.222.15
+      - N141 195.154.176.34
+      - N142 158.173.18.8
+      - N143 45.88.183.55
+      - N144 fan.596189.xyz
+      - N145 111.199.234.107
+      - N146 103.179.252.137
+      - N147 200.62.244.92
+      - N148 38.211.24.89
+      - N149 37.230.57.130
+      - N150 8.243.69.144
+      - N151 210.176.114.190
+      - N152 120.48.133.162
+      - N153 45.177.16.134
+      - N154 49.213.59.106
+      - N155 103.227.186.254
+      - N156 210.87.93.42
+      - N157 151.158.133.161
+      - N158 138.199.35.195
+      - N159 138.199.35.196
+      - N160 138.199.35.197
+      - N161 138.199.35.198
+      - N162 138.199.35.200
+      - N163 138.199.35.201
+      - N164 138.199.35.202
+      - N165 138.199.35.205
+      - N166 138.199.35.206
+      - N167 138.199.35.207
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
