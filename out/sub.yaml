@@ -1,4 +1,4 @@
-# nodepool  生成于 2026-12-27 10:17:33 (北京时间)
+# nodepool  生成于 2026-12-27 19:41:21 (北京时间)
 # 节点数 177  (自建 0 / 免费额度 0 / 免费池 177)
 # 节点选择 = select, 下设"自动选择"(url-test, 每 120s 全测一遍, 取延迟最低)
 # 想改成按顺序降级, 在节点选择里切到「③ 免费池」(fallback, 成员相同)
@@ -1817,7 +1817,12 @@ proxies:
     alterId: 0
     cipher: auto
     udp: true
-  - name: N170 45.88.183.55
+  - name: N170 114.246.194.159
+    type: http
+    server: 114.246.194.159
+    port: 8888
+    udp: false
+  - name: N171 45.88.183.55
     type: vless
     server: 45.88.183.55
     port: 443
@@ -1830,48 +1835,43 @@ proxies:
       public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
       short-id: 0b7a02ad3ef5b4e3
     client-fingerprint: firefox
-  - name: N171 fan.365747.xyz
+  - name: N172 fan.365747.xyz
     type: http
     server: fan.365747.xyz
     port: 443
     udp: false
     tls: true
     skip-cert-verify: true
-  - name: N172 190.123.83.137
+  - name: N173 190.123.83.137
     type: http
     server: 190.123.83.137
     port: 999
     udp: false
-  - name: N173 fan.596189.xyz
+  - name: N174 fan.596189.xyz
     type: http
     server: fan.596189.xyz
     port: 443
     udp: false
     tls: true
     skip-cert-verify: true
-  - name: N174 151.242.31.189
+  - name: N175 151.242.31.189
     type: ss
     server: 151.242.31.189
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: N175 fan.226278.xyz
+  - name: N176 fan.226278.xyz
     type: http
     server: fan.226278.xyz
     port: 443
     udp: false
     tls: true
     skip-cert-verify: true
-  - name: N176 103.18.145.50
+  - name: N177 103.18.145.50
     type: http
     server: 103.18.145.50
     port: 8080
-    udp: false
-  - name: N177 111.199.234.107
-    type: http
-    server: 111.199.234.107
-    port: 9000
     udp: false
 proxy-groups:
   - name: 节点选择
@@ -2048,14 +2048,14 @@ proxy-groups:
       - N167 195.154.176.34
       - N168 40.27.216.42
       - N169 158.173.18.8
-      - N170 45.88.183.55
-      - N171 fan.365747.xyz
-      - N172 190.123.83.137
-      - N173 fan.596189.xyz
-      - N174 151.242.31.189
-      - N175 fan.226278.xyz
-      - N176 103.18.145.50
-      - N177 111.199.234.107
+      - N170 114.246.194.159
+      - N171 45.88.183.55
+      - N172 fan.365747.xyz
+      - N173 190.123.83.137
+      - N174 fan.596189.xyz
+      - N175 151.242.31.189
+      - N176 fan.226278.xyz
+      - N177 103.18.145.50
   - name: 自动选择
     type: url-test
     url: "https://www.gstatic.com/generate_204"
@@ -2211,8 +2211,8 @@ proxy-groups:
       - N166 151.242.31.159
       - N168 40.27.216.42
       - N169 158.173.18.8
-      - N170 45.88.183.55
-      - N174 151.242.31.189
+      - N171 45.88.183.55
+      - N175 151.242.31.189
   - name: ③ 免费池
     type: fallback
     url: "https://www.gstatic.com/generate_204"
@@ -2387,14 +2387,14 @@ proxy-groups:
       - N167 195.154.176.34
       - N168 40.27.216.42
       - N169 158.173.18.8
-      - N170 45.88.183.55
-      - N171 fan.365747.xyz
-      - N172 190.123.83.137
-      - N173 fan.596189.xyz
-      - N174 151.242.31.189
-      - N175 fan.226278.xyz
-      - N176 103.18.145.50
-      - N177 111.199.234.107
+      - N170 114.246.194.159
+      - N171 45.88.183.55
+      - N172 fan.365747.xyz
+      - N173 190.123.83.137
+      - N174 fan.596189.xyz
+      - N175 151.242.31.189
+      - N176 fan.226278.xyz
+      - N177 103.18.145.50
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
