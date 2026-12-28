@@ -1448,7 +1448,7 @@
   "proto": "vless",
   "server": "5d0319t.nl7.h1clayd.click",
   "port": 443,
-  "name": "NL荷兰(mibei77.com 米贝节点分享) (8)",
+  "name": "n9269",
   "source": "clashnode",
   "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
   "tls": true,
@@ -1465,6 +1465,10 @@
    "tg:@wxdy666→sub"
   ],
   "type": "vless",
+  "latency": null,
+  "jitter": null,
+  "score": 0.0,
+  "speed": 0.0,
   "cn_ok": 1,
   "cn_by": "verify",
   "cn_latency": 909,
@@ -1700,7 +1704,7 @@
   "server": "114.245.53.106",
   "port": 8888,
   "tls": false,
-  "name": "n9368",
+  "name": "n9282",
   "source": "extra:raw.githubusercontent.com/http.txt",
   "fp": "114.245.53.106:8888:http",
   "sources": [
@@ -2808,7 +2812,7 @@
   "proto": "vmess",
   "server": "172.252.128.26",
   "port": 1270,
-  "name": "🇺🇸 US-SantaClara-vmess_tls-172.252.128.26",
+  "name": "n9342",
   "source": "tg:@wxdy666→sub",
   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
   "alterId": 0,
@@ -2821,6 +2825,16 @@
    "tg:@wxdy666→sub"
   ],
   "type": "vmess",
+  "latency": 7,
+  "jitter": 15,
+  "verify_ok": 3,
+  "verify": {
+   "gstatic": "ok",
+   "github": "ok",
+   "cf-trace": "ok"
+  },
+  "score": 0.8444,
+  "speed": 0.0,
   "cn_ok": 1,
   "cn_by": "verify",
   "cn_latency": 760,
@@ -4204,7 +4218,7 @@
   "proto": "http",
   "server": "fan.365747.xyz",
   "port": 443,
-  "name": "美国 - San Jose - 5",
+  "name": "n9407",
   "source": "go4sharing/arch",
   "username": "",
   "password": "",
@@ -4217,6 +4231,16 @@
    "clashnode"
   ],
   "type": "http",
+  "latency": 8,
+  "jitter": 2,
+  "verify_ok": 3,
+  "verify": {
+   "gstatic": "ok",
+   "github": "ok",
+   "cf-trace": "ok"
+  },
+  "score": 0.8222,
+  "speed": 0.0,
   "cn_ok": 1,
   "cn_by": "verify",
   "cn_speed": 0.35
