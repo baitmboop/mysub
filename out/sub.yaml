@@ -1,5 +1,5 @@
-# nodepool  生成于 2026-12-28 10:43:26 (北京时间)
-# 节点数 176  (自建 0 / 免费额度 0 / 免费池 176)
+# nodepool  生成于 2026-12-28 21:58:30 (北京时间)
+# 节点数 177  (自建 0 / 免费额度 0 / 免费池 177)
 # 节点选择 = select, 下设"自动选择"(url-test, 每 120s 全测一遍, 取延迟最低)
 # 想改成按顺序降级, 在节点选择里切到「③ 免费池」(fallback, 成员相同)
 proxies:
@@ -1879,6 +1879,11 @@ proxies:
     udp: false
     tls: true
     skip-cert-verify: true
+  - name: N177 103.18.145.50
+    type: http
+    server: 103.18.145.50
+    port: 8080
+    udp: false
 proxy-groups:
   - name: 节点选择
     type: select
@@ -2061,6 +2066,7 @@ proxy-groups:
       - N174 fan.365747.xyz
       - N175 190.123.83.137
       - N176 fan.596189.xyz
+      - N177 103.18.145.50
   - name: 自动选择
     type: url-test
     url: "https://www.gstatic.com/generate_204"
@@ -2400,6 +2406,7 @@ proxy-groups:
       - N174 fan.365747.xyz
       - N175 190.123.83.137
       - N176 fan.596189.xyz
+      - N177 103.18.145.50
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
