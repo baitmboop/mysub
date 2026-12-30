@@ -1,4 +1,4 @@
-# nodepool  生成于 2026-12-30 20:39:26 (北京时间)
+# nodepool  生成于 2026-12-31 04:43:53 (北京时间)
 # 节点数 155  (自建 0 / 免费额度 0 / 免费池 155)
 # 节点选择 = select, 下设"自动选择"(url-test, 每 120s 全测一遍, 取延迟最低)
 # 想改成按顺序降级, 在节点选择里切到「③ 免费池」(fallback, 成员相同)
@@ -1530,72 +1530,74 @@ proxies:
     ws-opts:
       path: /
     network: ws
-  - name: N146 167.88.62.121
+  - name: N146 172.64.69.89
+    type: http
+    server: 172.64.69.89
+    port: 443
+    udp: false
+    username: null
+    password: null
+    tls: true
+    skip-cert-verify: true
+  - name: N147 142.202.49.106
     type: ss
-    server: 167.88.62.121
+    server: 142.202.49.106
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: N147 167.88.62.4
+  - name: N148 142.202.49.108
     type: ss
-    server: 167.88.62.4
+    server: 142.202.49.108
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: N148 167.88.62.67
+  - name: N149 142.202.49.80
     type: ss
-    server: 167.88.62.67
+    server: 142.202.49.80
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: N149 167.88.62.7
+  - name: N150 142.202.49.85
     type: ss
-    server: 167.88.62.7
+    server: 142.202.49.85
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: N150 173.232.182.108
+  - name: N151 142.202.49.93
     type: ss
-    server: 173.232.182.108
+    server: 142.202.49.93
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: N151 173.232.182.144
+  - name: N152 142.202.49.94
     type: ss
-    server: 173.232.182.144
+    server: 142.202.49.94
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: N152 173.232.182.162
+  - name: N153 172.111.38.129
     type: ss
-    server: 173.232.182.162
+    server: 172.111.38.129
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: N153 173.232.182.180
+  - name: N154 172.111.38.151
     type: ss
-    server: 173.232.182.180
+    server: 172.111.38.151
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: N154 173.232.182.72
+  - name: N155 172.111.38.2
     type: ss
-    server: 173.232.182.72
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-  - name: N155 173.232.182.90
-    type: ss
-    server: 173.232.182.90
+    server: 172.111.38.2
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1751,16 +1753,16 @@ proxy-groups:
       - N143 114.246.205.194
       - N144 190.108.82.244
       - N145 120.48.133.162
-      - N146 167.88.62.121
-      - N147 167.88.62.4
-      - N148 167.88.62.67
-      - N149 167.88.62.7
-      - N150 173.232.182.108
-      - N151 173.232.182.144
-      - N152 173.232.182.162
-      - N153 173.232.182.180
-      - N154 173.232.182.72
-      - N155 173.232.182.90
+      - N146 172.64.69.89
+      - N147 142.202.49.106
+      - N148 142.202.49.108
+      - N149 142.202.49.80
+      - N150 142.202.49.85
+      - N151 142.202.49.93
+      - N152 142.202.49.94
+      - N153 172.111.38.129
+      - N154 172.111.38.151
+      - N155 172.111.38.2
   - name: 自动选择
     type: url-test
     url: "https://www.gstatic.com/generate_204"
@@ -1891,16 +1893,15 @@ proxy-groups:
       - N132 45.88.183.55
       - N142 194.147.173.117
       - N145 120.48.133.162
-      - N146 167.88.62.121
-      - N147 167.88.62.4
-      - N148 167.88.62.67
-      - N149 167.88.62.7
-      - N150 173.232.182.108
-      - N151 173.232.182.144
-      - N152 173.232.182.162
-      - N153 173.232.182.180
-      - N154 173.232.182.72
-      - N155 173.232.182.90
+      - N147 142.202.49.106
+      - N148 142.202.49.108
+      - N149 142.202.49.80
+      - N150 142.202.49.85
+      - N151 142.202.49.93
+      - N152 142.202.49.94
+      - N153 172.111.38.129
+      - N154 172.111.38.151
+      - N155 172.111.38.2
   - name: ③ 免费池
     type: fallback
     url: "https://www.gstatic.com/generate_204"
@@ -2051,16 +2052,16 @@ proxy-groups:
       - N143 114.246.205.194
       - N144 190.108.82.244
       - N145 120.48.133.162
-      - N146 167.88.62.121
-      - N147 167.88.62.4
-      - N148 167.88.62.67
-      - N149 167.88.62.7
-      - N150 173.232.182.108
-      - N151 173.232.182.144
-      - N152 173.232.182.162
-      - N153 173.232.182.180
-      - N154 173.232.182.72
-      - N155 173.232.182.90
+      - N146 172.64.69.89
+      - N147 142.202.49.106
+      - N148 142.202.49.108
+      - N149 142.202.49.80
+      - N150 142.202.49.85
+      - N151 142.202.49.93
+      - N152 142.202.49.94
+      - N153 172.111.38.129
+      - N154 172.111.38.151
+      - N155 172.111.38.2
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
