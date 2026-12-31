@@ -52824,7 +52824,8 @@
   "fp": "e84d3c20d364b3c5",
   "sources": [
    "clashnode",
-   "tg:@wxdy666→sub"
+   "tg:@wxdy666→sub",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -64655,6 +64656,19 @@
  },
  {
   "proto": "ss",
+  "server": "82.38.31.203",
+  "port": 8080232222222222,
+  "cipher": "chacha20-ietf-poly1305",
+  "password": "k1dBOmOB4oqi7Ump37a1bQ",
+  "name": "filembad-62",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "6b1c880106fcf8dd",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "ss",
   "server": "82.38.31.204",
   "port": 8080,
   "name": "🇳🇱NL_10|533KB/s|B007-260618 [df6b04ab854e]",
@@ -64993,7 +65007,8 @@
   "sources": [
    "NoMoreWalls",
    "ermaozi",
-   "clashnode"
+   "clashnode",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -65598,6 +65613,19 @@
   "fp": "6f9513d88e23414d",
   "sources": [
    "go4sharing/arch"
+  ]
+ },
+ {
+  "proto": "ss",
+  "server": "87.107.127.179",
+  "port": 11548,
+  "cipher": "chacha20-ietf-poly1305",
+  "password": "W0ckEnVjfqE0jG6uwCSlqVwxTJqqOoVp",
+  "name": "filembad-46",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "8be41a582a38bf00",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -76626,6 +76654,23 @@
   "fp": "9ca26137ec983987",
   "sources": [
    "go4sharing/arch"
+  ]
+ },
+ {
+  "proto": "trojan",
+  "server": "172.64.152.23",
+  "port": 443,
+  "password": "humanity",
+  "sni": "www.calmlunch.com",
+  "network": "ws",
+  "path": "/assignment",
+  "host": "www.calmlunch.com",
+  "skipCertVerify": false,
+  "name": "v2ray_configs_pool-154",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "5187ece6ff734a35",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -97796,7 +97841,8 @@
   "source": "tg:@oneclickvpnkeys",
   "fp": "99c9411efbd4e74a",
   "sources": [
-   "tg:@oneclickvpnkeys"
+   "tg:@oneclickvpnkeys",
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -102177,6 +102223,28 @@
   "fp": "96a292af78edef32",
   "sources": [
    "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "162.208.127.102",
+  "port": 443,
+  "uuid": "4b0f681b-16c7-449e-a9f3-e2fda6690633",
+  "tls": true,
+  "sni": "addons.mozilla.org",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "xtls-rprx-vision",
+  "pbk": "7yQK1JaLgbVQN0SK9RsE_nlawfYE3L3NPjGqJMTZBRQ",
+  "sid": "f8f4b284",
+  "utls": "chrome",
+  "reality": true,
+  "name": "canfingV2rayNG-234",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "46fc4a803c903b04",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -129363,6 +129431,28 @@
  },
  {
   "proto": "vless",
+  "server": "46.8.69.202",
+  "port": 443,
+  "uuid": "00feda63-87ca-445f-8bcf-504e1bc35629",
+  "tls": true,
+  "sni": "www.cloudflare.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "flow": "",
+  "pbk": "OJr3EQNsB0hf6cU3ePC8viVMDEv9JQx_7edt_qt28ws",
+  "sid": "8aef71c0",
+  "utls": "chrome",
+  "reality": true,
+  "name": "canfingV2rayNG-160",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "bf78d0aa18a34a12",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "47.128.164.52",
   "port": 9999,
   "uuid": "2cd6ed0f-636e-4e6c-9449-5a263d7a0fa5",
@@ -131153,6 +131243,28 @@
   "name": "filembad-443",
   "source": "tg:@vpnfail_v2ray",
   "fp": "ae3350e1b3a45a7c",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "62.238.74.215",
+  "port": 4030,
+  "uuid": "e14a2bb2-bb30-4054-bb62-1a85b834ab7b",
+  "tls": false,
+  "sni": "",
+  "network": "tcp",
+  "path": "",
+  "host": "tgju.org",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "",
+  "reality": false,
+  "name": "filembad-384",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "cab6c172861af03f",
   "sources": [
    "tg:@vpnfail_v2ray"
   ]
@@ -137780,6 +137892,28 @@
  },
  {
   "proto": "vless",
+  "server": "84.21.189.167",
+  "port": 8443,
+  "uuid": "7f2d908f-9773-42fd-be7d-7c7ccc6682d7",
+  "tls": true,
+  "sni": "de3.relaysurf.icu",
+  "network": "xhttp",
+  "path": "/connect",
+  "host": "",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "firefox",
+  "reality": false,
+  "name": "filembad-326",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "63ac2de7f143f273",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "84.32.215.100",
   "port": 443,
   "uuid": "7914b0c4-dbef-437c-8034-13f45ea204ea",
@@ -144383,6 +144517,28 @@
  },
  {
   "proto": "vless",
+  "server": "fastlynews2.zefmul.ir",
+  "port": 443,
+  "uuid": "fa78d69e-93c7-4e0a-a01c-d400afe5060e",
+  "tls": true,
+  "sni": "office.net",
+  "network": "xhttp",
+  "path": "/",
+  "host": "adele.global.ssl.fastly.net",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "firefox",
+  "reality": false,
+  "name": "filembad-443",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "9e3ac32af8325901",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
   "server": "fi1.detectivegame.world",
   "port": 8010,
   "uuid": "43875cea-4940-4e9c-8362-b3858171968f",
@@ -144918,6 +145074,28 @@
   "name": "filembad-169",
   "source": "tg:@vpnfail_v2ray",
   "fp": "db32f06c24a75520",
+  "sources": [
+   "tg:@vpnfail_v2ray"
+  ]
+ },
+ {
+  "proto": "vless",
+  "server": "ip-f2.bntabriz.ir",
+  "port": 443,
+  "uuid": "f035e5f0-2322-0001-a780-42002e56a0d8",
+  "tls": true,
+  "sni": "www.office.net",
+  "network": "xhttp",
+  "path": "/yalda",
+  "host": "arabella.global.ssl.fastly.net",
+  "flow": "",
+  "pbk": "",
+  "sid": "",
+  "utls": "chrome",
+  "reality": false,
+  "name": "filembad-410",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "57d96adbccd4f46f",
   "sources": [
    "tg:@vpnfail_v2ray"
   ]
@@ -157151,6 +157329,25 @@
   "fp": "4ebada8f34125e89",
   "sources": [
    "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vmess",
+  "server": "151.242.31.98",
+  "port": 1270,
+  "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+  "alterId": 0,
+  "cipher": "auto",
+  "tls": false,
+  "sni": "xmfhlpy.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "name": "filembad-464",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "d9e3a1986cdee610",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
@@ -177415,6 +177612,25 @@
   "fp": "cba5efc4549201a1",
   "sources": [
    "tg:@wxdy666→sub"
+  ]
+ },
+ {
+  "proto": "vmess",
+  "server": "216.106.178.233",
+  "port": 1270,
+  "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+  "alterId": 0,
+  "cipher": "auto",
+  "tls": false,
+  "sni": "xmfhlpy.com",
+  "network": "tcp",
+  "path": "",
+  "host": "",
+  "name": "filembad-488",
+  "source": "tg:@vpnfail_v2ray",
+  "fp": "c933d9d6c0c04597",
+  "sources": [
+   "tg:@vpnfail_v2ray"
   ]
  },
  {
