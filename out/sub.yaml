@@ -1,5 +1,5 @@
-# nodepool  生成于 2027-01-01 04:58:57 (北京时间)
-# 节点数 187  (自建 0 / 免费额度 0 / 免费池 187)
+# nodepool  生成于 2027-01-01 09:26:58 (北京时间)
+# 节点数 188  (自建 0 / 免费额度 0 / 免费池 188)
 # 节点选择 = select, 下设"自动选择"(url-test, 每 120s 全测一遍, 取延迟最低)
 # 想改成按顺序降级, 在节点选择里切到「③ 免费池」(fallback, 成员相同)
 proxies:
@@ -1092,9 +1092,6 @@ proxies:
     alterId: 0
     cipher: auto
     udp: true
-    tls: true
-    servername: xmfhlpy.com
-    skipCertVerify: true
   - name: N101 121.169.46.116
     type: socks5
     server: 121.169.46.116
@@ -1565,7 +1562,15 @@ proxies:
     tls: true
     servername: xmfhlpy.com
     skipCertVerify: true
-  - name: N149 40.27.216.42
+  - name: N149 151.242.31.150
+    type: vmess
+    server: 151.242.31.150
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+  - name: N150 40.27.216.42
     type: vmess
     server: 40.27.216.42
     port: 11371
@@ -1576,7 +1581,7 @@ proxies:
     tls: true
     servername: xmfhlpy.com
     skipCertVerify: true
-  - name: N150 158.173.18.8
+  - name: N151 158.173.18.8
     type: vmess
     server: 158.173.18.8
     port: 1270
@@ -1584,12 +1589,12 @@ proxies:
     alterId: 0
     cipher: auto
     udp: true
-  - name: N151 114.246.194.159
+  - name: N152 114.246.194.159
     type: http
     server: 114.246.194.159
     port: 8888
     udp: false
-  - name: N152 45.88.183.55
+  - name: N153 45.88.183.55
     type: vless
     server: 45.88.183.55
     port: 443
@@ -1602,50 +1607,50 @@ proxies:
       public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
       short-id: 0b7a02ad3ef5b4e3
     client-fingerprint: firefox
-  - name: N153 fan.365747.xyz
+  - name: N154 fan.365747.xyz
     type: http
     server: fan.365747.xyz
     port: 443
     udp: false
     tls: true
     skip-cert-verify: true
-  - name: N154 190.123.83.137
+  - name: N155 190.123.83.137
     type: http
     server: 190.123.83.137
     port: 999
     udp: false
-  - name: N155 fan.596189.xyz
+  - name: N156 fan.596189.xyz
     type: http
     server: fan.596189.xyz
     port: 443
     udp: false
     tls: true
     skip-cert-verify: true
-  - name: N156 151.242.31.189
+  - name: N157 151.242.31.189
     type: ss
     server: 151.242.31.189
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: N157 fan.226278.xyz
+  - name: N158 fan.226278.xyz
     type: http
     server: fan.226278.xyz
     port: 443
     udp: false
     tls: true
     skip-cert-verify: true
-  - name: N158 103.18.145.50
+  - name: N159 103.18.145.50
     type: http
     server: 103.18.145.50
     port: 8080
     udp: false
-  - name: N159 103.162.17.203
+  - name: N160 103.162.17.203
     type: http
     server: 103.162.17.203
     port: 8080
     udp: false
-  - name: N160 153.56.231.178
+  - name: N161 153.56.231.178
     type: vless
     server: 153.56.231.178
     port: 443
@@ -1658,44 +1663,44 @@ proxies:
       public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
       short-id: 5d790b096b251cd7
     client-fingerprint: chrome
-  - name: N161 200.62.244.92
+  - name: N162 200.62.244.92
     type: http
     server: 200.62.244.92
     port: 999
     udp: false
-  - name: N162 103.176.96.113
+  - name: N163 103.176.96.113
     type: http
     server: 103.176.96.113
     port: 8082
     udp: false
-  - name: N163 38.211.24.89
+  - name: N164 38.211.24.89
     type: http
     server: 38.211.24.89
     port: 7777
     udp: false
-  - name: N164 151.242.31.135
+  - name: N165 151.242.31.135
     type: ss
     server: 151.242.31.135
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: N165 122.54.166.184
+  - name: N166 122.54.166.184
     type: http
     server: 122.54.166.184
     port: 8082
     udp: false
-  - name: N166 178.156.206.253
+  - name: N167 178.156.206.253
     type: http
     server: 178.156.206.253
     port: 8118
     udp: false
-  - name: N167 181.78.195.136
+  - name: N168 181.78.195.136
     type: http
     server: 181.78.195.136
     port: 999
     udp: false
-  - name: N168 40.27.216.24
+  - name: N169 40.27.216.24
     type: vmess
     server: 40.27.216.24
     port: 11371
@@ -1706,14 +1711,14 @@ proxies:
     tls: true
     servername: xmfhlpy.com
     skipCertVerify: true
-  - name: N169 154.26.192.123
+  - name: N170 154.26.192.123
     type: http
     server: 154.26.192.123
     port: 10988
     udp: false
     username: fQ67Dpe5dU
     password: gs4BXwT6SW
-  - name: N170 194.147.173.117
+  - name: N171 194.147.173.117
     type: vless
     server: 194.147.173.117
     port: 443
@@ -1727,31 +1732,31 @@ proxies:
       headers:
         Host: uk1.connectsuite.org
     network: ws
-  - name: N171 fan.240104.xyz
+  - name: N172 fan.240104.xyz
     type: http
     server: fan.240104.xyz
     port: 443
     udp: false
     tls: true
     skip-cert-verify: true
-  - name: N172 114.246.205.194
+  - name: N173 114.246.205.194
     type: http
     server: 114.246.205.194
     port: 8888
     udp: false
-  - name: N173 202.50.253.27
+  - name: N174 202.50.253.27
     type: ss
     server: 202.50.253.27
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: N174 190.108.82.244
+  - name: N175 190.108.82.244
     type: http
     server: 190.108.82.244
     port: 999
     udp: false
-  - name: N175 120.48.133.162
+  - name: N176 120.48.133.162
     type: vmess
     server: 120.48.133.162
     port: 10086
@@ -1762,7 +1767,7 @@ proxies:
     ws-opts:
       path: /
     network: ws
-  - name: N176 da1c91t.es2.hopnode.icu
+  - name: N177 da1c91t.es2.hopnode.icu
     type: vless
     server: da1c91t.es2.hopnode.icu
     port: 443
@@ -1776,75 +1781,75 @@ proxies:
       public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
       short-id: 495b02e4ce9bacd3
     client-fingerprint: chrome
-  - name: N177 191.97.8.101
+  - name: N178 191.97.8.101
     type: http
     server: 191.97.8.101
     port: 3128
     udp: false
-  - name: N178 167.88.61.163
+  - name: N179 167.88.61.163
     type: ss
     server: 167.88.61.163
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: N179 167.88.61.77
+  - name: N180 167.88.61.77
     type: ss
     server: 167.88.61.77
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: N180 169.197.142.122
+  - name: N181 169.197.142.122
     type: ss
     server: 169.197.142.122
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: N181 198.145.121.225
+  - name: N182 198.145.121.225
     type: ss
     server: 198.145.121.225
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: N182 45.86.49.9
+  - name: N183 45.86.49.9
     type: ss
     server: 45.86.49.9
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: N183 169.197.142.136
+  - name: N184 169.197.142.136
     type: ss
     server: 169.197.142.136
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: N184 169.197.142.196
+  - name: N185 169.197.142.196
     type: ss
     server: 169.197.142.196
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: N185 169.197.142.218
+  - name: N186 169.197.142.218
     type: ss
     server: 169.197.142.218
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: N186 169.197.142.79
+  - name: N187 169.197.142.79
     type: ss
     server: 169.197.142.79
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: N187 169.197.142.84
+  - name: N188 169.197.142.84
     type: ss
     server: 169.197.142.84
     port: 19999
@@ -2005,45 +2010,46 @@ proxy-groups:
       - N146 158.173.6.8
       - N147 200.121.48.105
       - N148 151.242.31.159
-      - N149 40.27.216.42
-      - N150 158.173.18.8
-      - N151 114.246.194.159
-      - N152 45.88.183.55
-      - N153 fan.365747.xyz
-      - N154 190.123.83.137
-      - N155 fan.596189.xyz
-      - N156 151.242.31.189
-      - N157 fan.226278.xyz
-      - N158 103.18.145.50
-      - N159 103.162.17.203
-      - N160 153.56.231.178
-      - N161 200.62.244.92
-      - N162 103.176.96.113
-      - N163 38.211.24.89
-      - N164 151.242.31.135
-      - N165 122.54.166.184
-      - N166 178.156.206.253
-      - N167 181.78.195.136
-      - N168 40.27.216.24
-      - N169 154.26.192.123
-      - N170 194.147.173.117
-      - N171 fan.240104.xyz
-      - N172 114.246.205.194
-      - N173 202.50.253.27
-      - N174 190.108.82.244
-      - N175 120.48.133.162
-      - N176 da1c91t.es2.hopnode.icu
-      - N177 191.97.8.101
-      - N178 167.88.61.163
-      - N179 167.88.61.77
-      - N180 169.197.142.122
-      - N181 198.145.121.225
-      - N182 45.86.49.9
-      - N183 169.197.142.136
-      - N184 169.197.142.196
-      - N185 169.197.142.218
-      - N186 169.197.142.79
-      - N187 169.197.142.84
+      - N149 151.242.31.150
+      - N150 40.27.216.42
+      - N151 158.173.18.8
+      - N152 114.246.194.159
+      - N153 45.88.183.55
+      - N154 fan.365747.xyz
+      - N155 190.123.83.137
+      - N156 fan.596189.xyz
+      - N157 151.242.31.189
+      - N158 fan.226278.xyz
+      - N159 103.18.145.50
+      - N160 103.162.17.203
+      - N161 153.56.231.178
+      - N162 200.62.244.92
+      - N163 103.176.96.113
+      - N164 38.211.24.89
+      - N165 151.242.31.135
+      - N166 122.54.166.184
+      - N167 178.156.206.253
+      - N168 181.78.195.136
+      - N169 40.27.216.24
+      - N170 154.26.192.123
+      - N171 194.147.173.117
+      - N172 fan.240104.xyz
+      - N173 114.246.205.194
+      - N174 202.50.253.27
+      - N175 190.108.82.244
+      - N176 120.48.133.162
+      - N177 da1c91t.es2.hopnode.icu
+      - N178 191.97.8.101
+      - N179 167.88.61.163
+      - N180 167.88.61.77
+      - N181 169.197.142.122
+      - N182 198.145.121.225
+      - N183 45.86.49.9
+      - N184 169.197.142.136
+      - N185 169.197.142.196
+      - N186 169.197.142.218
+      - N187 169.197.142.79
+      - N188 169.197.142.84
   - name: 自动选择
     type: url-test
     url: "https://www.gstatic.com/generate_204"
@@ -2185,27 +2191,28 @@ proxy-groups:
       - N145 45.43.192.51
       - N146 158.173.6.8
       - N148 151.242.31.159
-      - N149 40.27.216.42
-      - N150 158.173.18.8
-      - N152 45.88.183.55
-      - N156 151.242.31.189
-      - N160 153.56.231.178
-      - N164 151.242.31.135
-      - N168 40.27.216.24
-      - N170 194.147.173.117
-      - N173 202.50.253.27
-      - N175 120.48.133.162
-      - N176 da1c91t.es2.hopnode.icu
-      - N178 167.88.61.163
-      - N179 167.88.61.77
-      - N180 169.197.142.122
-      - N181 198.145.121.225
-      - N182 45.86.49.9
-      - N183 169.197.142.136
-      - N184 169.197.142.196
-      - N185 169.197.142.218
-      - N186 169.197.142.79
-      - N187 169.197.142.84
+      - N149 151.242.31.150
+      - N150 40.27.216.42
+      - N151 158.173.18.8
+      - N153 45.88.183.55
+      - N157 151.242.31.189
+      - N161 153.56.231.178
+      - N165 151.242.31.135
+      - N169 40.27.216.24
+      - N171 194.147.173.117
+      - N174 202.50.253.27
+      - N176 120.48.133.162
+      - N177 da1c91t.es2.hopnode.icu
+      - N179 167.88.61.163
+      - N180 167.88.61.77
+      - N181 169.197.142.122
+      - N182 198.145.121.225
+      - N183 45.86.49.9
+      - N184 169.197.142.136
+      - N185 169.197.142.196
+      - N186 169.197.142.218
+      - N187 169.197.142.79
+      - N188 169.197.142.84
   - name: ③ 免费池
     type: fallback
     url: "https://www.gstatic.com/generate_204"
@@ -2359,45 +2366,46 @@ proxy-groups:
       - N146 158.173.6.8
       - N147 200.121.48.105
       - N148 151.242.31.159
-      - N149 40.27.216.42
-      - N150 158.173.18.8
-      - N151 114.246.194.159
-      - N152 45.88.183.55
-      - N153 fan.365747.xyz
-      - N154 190.123.83.137
-      - N155 fan.596189.xyz
-      - N156 151.242.31.189
-      - N157 fan.226278.xyz
-      - N158 103.18.145.50
-      - N159 103.162.17.203
-      - N160 153.56.231.178
-      - N161 200.62.244.92
-      - N162 103.176.96.113
-      - N163 38.211.24.89
-      - N164 151.242.31.135
-      - N165 122.54.166.184
-      - N166 178.156.206.253
-      - N167 181.78.195.136
-      - N168 40.27.216.24
-      - N169 154.26.192.123
-      - N170 194.147.173.117
-      - N171 fan.240104.xyz
-      - N172 114.246.205.194
-      - N173 202.50.253.27
-      - N174 190.108.82.244
-      - N175 120.48.133.162
-      - N176 da1c91t.es2.hopnode.icu
-      - N177 191.97.8.101
-      - N178 167.88.61.163
-      - N179 167.88.61.77
-      - N180 169.197.142.122
-      - N181 198.145.121.225
-      - N182 45.86.49.9
-      - N183 169.197.142.136
-      - N184 169.197.142.196
-      - N185 169.197.142.218
-      - N186 169.197.142.79
-      - N187 169.197.142.84
+      - N149 151.242.31.150
+      - N150 40.27.216.42
+      - N151 158.173.18.8
+      - N152 114.246.194.159
+      - N153 45.88.183.55
+      - N154 fan.365747.xyz
+      - N155 190.123.83.137
+      - N156 fan.596189.xyz
+      - N157 151.242.31.189
+      - N158 fan.226278.xyz
+      - N159 103.18.145.50
+      - N160 103.162.17.203
+      - N161 153.56.231.178
+      - N162 200.62.244.92
+      - N163 103.176.96.113
+      - N164 38.211.24.89
+      - N165 151.242.31.135
+      - N166 122.54.166.184
+      - N167 178.156.206.253
+      - N168 181.78.195.136
+      - N169 40.27.216.24
+      - N170 154.26.192.123
+      - N171 194.147.173.117
+      - N172 fan.240104.xyz
+      - N173 114.246.205.194
+      - N174 202.50.253.27
+      - N175 190.108.82.244
+      - N176 120.48.133.162
+      - N177 da1c91t.es2.hopnode.icu
+      - N178 191.97.8.101
+      - N179 167.88.61.163
+      - N180 167.88.61.77
+      - N181 169.197.142.122
+      - N182 198.145.121.225
+      - N183 45.86.49.9
+      - N184 169.197.142.136
+      - N185 169.197.142.196
+      - N186 169.197.142.218
+      - N187 169.197.142.79
+      - N188 169.197.142.84
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
