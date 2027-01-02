@@ -1,4 +1,4 @@
-# nodepool  生成于 2027-01-02 11:16:06 (北京时间)
+# nodepool  生成于 2027-01-02 20:06:42 (北京时间)
 # 节点数 188  (自建 0 / 免费额度 0 / 免费池 188)
 # 节点选择 = select, 下设"自动选择"(url-test, 每 120s 全测一遍, 取延迟最低)
 # 想改成按顺序降级, 在节点选择里切到「③ 免费池」(fallback, 成员相同)
@@ -1826,58 +1826,34 @@ proxies:
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: N185 104.16.82.253
-    type: vless
-    server: 104.16.82.253
-    port: 2087
-    uuid: d21d1bf2-206a-41c6-a40c-49bdd1f6f3be
+  - name: N185 169.197.142.136
+    type: ss
+    server: 169.197.142.136
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-    skipCertVerify: true
-    tls: true
-    servername: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
-    ws-opts:
-      path: /c216a10ece89acba
-      headers:
-        Host: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
-    network: ws
-  - name: N186 104.19.192.41
-    type: vless
-    server: 104.19.192.41
-    port: 443
-    uuid: 507753ba-d5f4-4f42-94f1-050b3400410f
+  - name: N186 169.197.142.196
+    type: ss
+    server: 169.197.142.196
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-    skipCertVerify: true
-    tls: true
-    servername: god.god-3490e3.workers.dev
-    ws-opts:
-      path: /
-      headers:
-        Host: god.god-3490e3.workers.dev
-    network: ws
-  - name: N187 104.21.227.134
-    type: vless
-    server: 104.21.227.134
-    port: 80
-    uuid: 0991a0c4-0ee5-4213-af89-7ad589f853f3
+  - name: N187 169.197.142.218
+    type: ss
+    server: 169.197.142.218
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-    skipCertVerify: true
-    ws-opts:
-      path: /ELiV2-RAY-—ELiV2-RAY-—ELiV2-RAY-—ELiV2-RAY-—ELiV2-RAY-—ELiV2-RAY
-      headers:
-        Host: elenaaaaaaaaaa.cloudns.pro
-    network: ws
-  - name: N188 188.114.98.112
-    type: vless
-    server: 188.114.98.112
-    port: 80
-    uuid: 0991a0c4-0ee5-4213-af89-7ad589f853f3
+  - name: N188 169.197.142.79
+    type: ss
+    server: 169.197.142.79
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-    skipCertVerify: true
-    ws-opts:
-      path: /ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY
-      headers:
-        Host: elenaaaaaaaaaa.cloudns.pro.
-    network: ws
 proxy-groups:
   - name: 节点选择
     type: select
@@ -2068,10 +2044,10 @@ proxy-groups:
       - N182 198.145.121.225
       - N183 45.86.49.9
       - N184 45.86.50.9
-      - N185 104.16.82.253
-      - N186 104.19.192.41
-      - N187 104.21.227.134
-      - N188 188.114.98.112
+      - N185 169.197.142.136
+      - N186 169.197.142.196
+      - N187 169.197.142.218
+      - N188 169.197.142.79
   - name: 自动选择
     type: url-test
     url: "https://www.gstatic.com/generate_204"
@@ -2231,10 +2207,10 @@ proxy-groups:
       - N182 198.145.121.225
       - N183 45.86.49.9
       - N184 45.86.50.9
-      - N185 104.16.82.253
-      - N186 104.19.192.41
-      - N187 104.21.227.134
-      - N188 188.114.98.112
+      - N185 169.197.142.136
+      - N186 169.197.142.196
+      - N187 169.197.142.218
+      - N188 169.197.142.79
   - name: ③ 免费池
     type: fallback
     url: "https://www.gstatic.com/generate_204"
@@ -2424,10 +2400,10 @@ proxy-groups:
       - N182 198.145.121.225
       - N183 45.86.49.9
       - N184 45.86.50.9
-      - N185 104.16.82.253
-      - N186 104.19.192.41
-      - N187 104.21.227.134
-      - N188 188.114.98.112
+      - N185 169.197.142.136
+      - N186 169.197.142.196
+      - N187 169.197.142.218
+      - N188 169.197.142.79
 rules:
   - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
   - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
